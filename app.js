@@ -1,8 +1,8 @@
-import {evaluateSpelling,updateProgress,selectWords,voiceScore,searchVoices,cleanProgress,createTranscriptGate} from './core.mjs';
-import {learningWord,learningIpa,learningStress,focusText} from './learning.mjs';
-import {compareHeardWords,recordingToWav} from './speech-practice.mjs';
-import {buildDotBrief} from './dot-brief.mjs';
-import {chooseResumeUnit,filterCatalog,requestedUnit,summarizeProgress,unitStoreKey} from './catalog.mjs';
+import {evaluateSpelling,updateProgress,selectWords,voiceScore,searchVoices,cleanProgress,createTranscriptGate} from './core.mjs?v=d23feed813b2';
+import {learningWord,learningIpa,learningStress,focusText} from './learning.mjs?v=d23feed813b2';
+import {compareHeardWords,recordingToWav} from './speech-practice.mjs?v=d23feed813b2';
+import {buildDotBrief} from './dot-brief.mjs?v=d23feed813b2';
+import {chooseResumeUnit,filterCatalog,requestedUnit,summarizeProgress,unitStoreKey} from './catalog.mjs?v=d23feed813b2';
 
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
