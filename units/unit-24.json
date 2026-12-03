@@ -2082,8 +2082,8 @@
         "en": "a baseball hit that lets the batter score and circle all bases",
         "ko": "홈런"
       },
-      "ipa": "/hoʊm rən/",
-      "stress": "hoʊm rən",
+      "ipa": "/ˌhoʊm ˈrʌn/",
+      "stress": "ˌhoʊm ˈrʌn",
       "partOfSpeech": {
         "en": "noun",
         "ko": "명사"
@@ -2098,8 +2098,13 @@
         ],
         "ipa": [
           {
-            "start": 0,
+            "start": 1,
             "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 7,
+            "end": 8,
             "kind": "stress"
           }
         ],
@@ -2107,6 +2112,11 @@
           {
             "start": 0,
             "end": 1,
+            "kind": "stress"
+          },
+          {
+            "start": 6,
+            "end": 7,
             "kind": "stress"
           }
         ]
@@ -2218,8 +2228,8 @@
         "en": "a word said when leaving",
         "ko": "작별 인사"
       },
-      "ipa": "/ˈgʊdˌbaɪ/",
-      "stress": "ˈgʊdˌbaɪ",
+      "ipa": "/ˌɡʊdˈbaɪ/",
+      "stress": "ˌɡʊdˈbaɪ",
       "partOfSpeech": {
         "en": "interjection/noun",
         "ko": "감탄사·명사"
@@ -2235,7 +2245,12 @@
         "ipa": [
           {
             "start": 1,
-            "end": 3,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 5,
+            "end": 6,
             "kind": "stress"
           }
         ],
@@ -2243,6 +2258,11 @@
           {
             "start": 0,
             "end": 1,
+            "kind": "stress"
+          },
+          {
+            "start": 4,
+            "end": 5,
             "kind": "stress"
           }
         ]
@@ -2354,8 +2374,8 @@
         "en": "schoolwork assigned to be done at home",
         "ko": "숙제"
       },
-      "ipa": "/ˈhoʊmˌwərk/",
-      "stress": "ˈhoʊmˌwərk",
+      "ipa": "/ˈhoʊm.wɝːk/",
+      "stress": "ˈhoʊm.wɝːk",
       "partOfSpeech": {
         "en": "noun",
         "ko": "명사"
@@ -2371,7 +2391,7 @@
         "ipa": [
           {
             "start": 1,
-            "end": 3,
+            "end": 2,
             "kind": "stress"
           }
         ],
@@ -2490,8 +2510,8 @@
         "en": "made so water cannot pass through",
         "ko": "방수의"
       },
-      "ipa": "/ˈwɔtərˌpruf/",
-      "stress": "ˈwɔtərˌpruf",
+      "ipa": "/ˈwɑː.t̬ɚ.pruːf/",
+      "stress": "ˈwɑː.t̬ɚ.pruːf",
       "partOfSpeech": {
         "en": "adjective",
         "ko": "형용사"
@@ -2507,7 +2527,7 @@
         "ipa": [
           {
             "start": 1,
-            "end": 3,
+            "end": 2,
             "kind": "stress"
           }
         ],
@@ -2558,8 +2578,8 @@
         "en": "to or on a lower floor",
         "ko": "아래층으로, 아래층에"
       },
-      "ipa": "/ˈdaʊnˈstɛrz/",
-      "stress": "ˈdaʊnˈstɛrz",
+      "ipa": "/ˌdaʊnˈsterz/",
+      "stress": "ˌdaʊnˈsterz",
       "partOfSpeech": {
         "en": "adverb",
         "ko": "부사"
@@ -2575,7 +2595,12 @@
         "ipa": [
           {
             "start": 1,
-            "end": 3,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 6,
+            "end": 7,
             "kind": "stress"
           }
         ],
@@ -2583,6 +2608,11 @@
           {
             "start": 0,
             "end": 1,
+            "kind": "stress"
+          },
+          {
+            "start": 5,
+            "end": 6,
             "kind": "stress"
           }
         ]
@@ -2626,8 +2656,8 @@
         "en": "a plan showing the main points of writing or a presentation",
         "ko": "글이나 발표의 개요"
       },
-      "ipa": "/ˈaʊˌtlaɪn/",
-      "stress": "ˈaʊˌtlaɪn",
+      "ipa": "/ˈaʊt.laɪn/",
+      "stress": "ˈaʊt.laɪn",
       "partOfSpeech": {
         "en": "noun",
         "ko": "명사"
@@ -2643,7 +2673,7 @@
         "ipa": [
           {
             "start": 1,
-            "end": 3,
+            "end": 2,
             "kind": "stress"
           }
         ],
@@ -2694,8 +2724,8 @@
         "en": "that same thing or animal; used when the subject acts on itself",
         "ko": "그것 자신을, 그 자체로"
       },
-      "ipa": "/ˌɪtˈsɛlf/",
-      "stress": "ˌɪtˈsɛlf",
+      "ipa": "/ɪtˈself/",
+      "stress": "ɪtˈself",
       "partOfSpeech": {
         "en": "reflexive pronoun",
         "ko": "재귀대명사"
@@ -2710,15 +2740,15 @@
         ],
         "ipa": [
           {
-            "start": 4,
-            "end": 6,
+            "start": 3,
+            "end": 4,
             "kind": "stress"
           }
         ],
         "stress": [
           {
-            "start": 0,
-            "end": 1,
+            "start": 2,
+            "end": 3,
             "kind": "stress"
           }
         ]
@@ -2762,8 +2792,8 @@
         "en": "a nation with its own government and land",
         "ko": "나라"
       },
-      "ipa": "/ˈkəntri/",
-      "stress": "ˈkəntri",
+      "ipa": "/ˈkʌn.tri/",
+      "stress": "ˈkʌn.tri",
       "partOfSpeech": {
         "en": "noun",
         "ko": "명사"
@@ -2779,7 +2809,7 @@
         "ipa": [
           {
             "start": 1,
-            "end": 3,
+            "end": 2,
             "kind": "stress"
           }
         ],
@@ -2898,8 +2928,8 @@
         "en": "a result produced by a cause",
         "ko": "결과, 영향"
       },
-      "ipa": "/ˈifɛkt/",
-      "stress": "ˈifɛkt",
+      "ipa": "/ɪˈfekt/",
+      "stress": "ɪˈfekt",
       "partOfSpeech": {
         "en": "noun",
         "ko": "명사"
@@ -2914,15 +2944,15 @@
         ],
         "ipa": [
           {
-            "start": 1,
+            "start": 2,
             "end": 3,
             "kind": "stress"
           }
         ],
         "stress": [
           {
-            "start": 0,
-            "end": 1,
+            "start": 1,
+            "end": 2,
             "kind": "stress"
           }
         ]
@@ -3238,8 +3268,8 @@
         "en": "to create a new object, process, or idea",
         "ko": "발명하다"
       },
-      "ipa": "/ˌɪnˈvɛnt/",
-      "stress": "ˌɪnˈvɛnt",
+      "ipa": "/ɪnˈvent/",
+      "stress": "ɪnˈvent",
       "partOfSpeech": {
         "en": "verb",
         "ko": "동사"
@@ -3254,15 +3284,15 @@
         ],
         "ipa": [
           {
-            "start": 4,
-            "end": 6,
+            "start": 3,
+            "end": 4,
             "kind": "stress"
           }
         ],
         "stress": [
           {
-            "start": 0,
-            "end": 1,
+            "start": 2,
+            "end": 3,
             "kind": "stress"
           }
         ]
