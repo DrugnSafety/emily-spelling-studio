@@ -4,6 +4,7 @@ const NAMES = {a:'a',ay:'a',aye:'a',b:'b',bee:'b',be:'b',c:'c',see:'c',sea:'c',d
 export function parseSpelling(raw, mode='typed') {
   const text = String(raw).trim().toLowerCase();
   if (!text || text.length > 200) return {ok:false,reason:'empty'};
+  if (mode === 'typed' && /^[a-z](?:\s+[a-z])+$/.test(text)) return {ok:true,letters:text.replace(/\s+/g,'')};
   if (mode === 'typed' && /^[a-z]+(?:[ -][a-z]+)*$/.test(text)) return {ok:true,letters:text};
   const tokens = text.replace(/double[ -]+u\b/g, 'w').replace(/[.,;:!?'"-]/g,' ').split(/\s+/).filter(Boolean);
   let letters='';

@@ -401,7 +401,8 @@ button.primary, button.secondary, button.subtle, .primary, .secondary, .subtle, 
 .step-dot.active { width: auto; color: #fff; background: var(--violet); }
 .word-mask { margin: 18px 0 5px; color: var(--violet-dark); font-size: clamp(30px, 6vw, 50px); font-weight: 900; letter-spacing: .18em; overflow-wrap: anywhere; }
 .meaning-prompt { max-width: 520px; margin: 10px auto 25px; color: #5e586a; }
-.listen-big { width: 82px; height: 82px; padding: 0; border: 0; border-radius: 50%; color: #fff; background: var(--violet); font-size: 30px; box-shadow: 0 12px 25px rgba(97,81,181,.28); }
+.listen-big { display: inline-flex; flex-direction: column; align-items: center; gap: 4px; width: min(100%, 330px); min-height: 82px; padding: 14px 20px; border: 0; border-radius: 18px; color: #fff; background: var(--violet); font-size: 20px; line-height: 1.4; box-shadow: 0 12px 25px rgba(97,81,181,.28); }
+.listen-big small { color: inherit; font-size: 15px; }
 .listen-big:hover { background: var(--violet-dark); transform: scale(1.03); }
 .spelling-input { max-width: 530px; margin: 19px auto 12px; text-align: center; font-size: 23px; font-weight: 800; letter-spacing: .09em; }
 .feedback { max-width: 560px; margin: 15px auto; padding: 14px 17px; border-radius: 14px; font-weight: 750; }
