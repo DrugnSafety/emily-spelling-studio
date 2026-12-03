@@ -1,0 +1,2407 @@
+{
+  "id": "unit-34",
+  "number": 34,
+  "title": {
+    "en": "Unit 34 Word Study",
+    "ko": "34단원 단어 학습"
+  },
+  "topic": {
+    "en": "Greek and Latin Roots",
+    "ko": "그리스어·라틴어 어근"
+  },
+  "overview": {
+    "en": "Use Greek and Latin roots to understand spelling and meaning.",
+    "ko": "그리스어와 라틴어 어근으로 철자와 뜻을 이해합니다."
+  },
+  "sourcePages": [
+    190,
+    191,
+    192,
+    193,
+    194,
+    195
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u34r2",
+    "status": "metadata-imported-audio-not-playback-verified",
+    "note": {
+      "en": "Publisher metadata supports word and context matching. Audio playback has not been verified in this draft.",
+      "ko": "출판사 메타데이터로 단어와 문장을 대조했습니다. 이 초안에서는 음원 재생을 검증하지 않았습니다."
+    }
+  },
+  "words": [
+    {
+      "id": "import",
+      "word": "import",
+      "core": true,
+      "meaning": {
+        "en": "to bring goods or services into a country from abroad",
+        "ko": "외국에서 상품이나 서비스를 수입하다"
+      },
+      "ipa": "/ɪmˈpɔːrt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "They import olives from Italy.",
+          "ko": "그들은 이탈리아에서 올리브를 수입합니다.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "import olives from Italy",
+          "ko": "이탈리아에서 올리브를 수입하다",
+          "source": "original"
+        },
+        {
+          "en": "import goods from abroad",
+          "ko": "해외에서 상품을 수입하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/import-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "They import olives from Italy.",
+        "ko": "그들은 이탈리아에서 올리브를 수입합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/import-context-g5.mp3",
+        "audioText": "They import olives from Italy.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "telephoto",
+      "word": "telephoto",
+      "core": true,
+      "meaning": {
+        "en": "designed to photograph distant subjects with a long-focus lens",
+        "ko": "망원 렌즈를 사용하는, 망원 촬영의"
+      },
+      "ipa": "/ˌtelɪˈfoʊtoʊ/",
+      "stress": "third syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "My camera has a telephoto lens.",
+          "ko": "내 카메라에는 망원 렌즈가 있습니다.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "a telephoto lens",
+          "ko": "망원 렌즈",
+          "source": "original"
+        },
+        {
+          "en": "a telephoto shot",
+          "ko": "망원 촬영 사진",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/telephoto-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I would like a telephoto lens.",
+        "ko": "망원 렌즈를 갖고 싶습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/telephoto-context-g5.mp3",
+        "audioText": "I would like a telephoto lens.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "eject",
+      "word": "eject",
+      "core": true,
+      "meaning": {
+        "en": "to force someone or something to leave a place",
+        "ko": "사람이나 물건을 밖으로 내보내다, 퇴장시키다"
+      },
+      "ipa": "/ɪˈdʒekt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Will the ref eject the player?",
+          "ko": "심판이 선수를 퇴장시킬 것인가?",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "eject a player",
+          "ko": "선수를 퇴장시키다",
+          "source": "original"
+        },
+        {
+          "en": "eject the disk",
+          "ko": "디스크를 꺼내다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/eject-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Coach had to eject a player.",
+        "ko": "코치는 선수를 퇴장시켜야 했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/eject-context-g5.mp3",
+        "audioText": "Coach had to eject a player.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "erupt",
+      "word": "erupt",
+      "core": true,
+      "meaning": {
+        "en": "to burst out suddenly, especially from a volcano",
+        "ko": "특히 화산이 갑자기 분출하다"
+      },
+      "ipa": "/ɪˈrʌpt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I want to see the volcano erupt.",
+          "ko": "화산이 터지는 걸 보고 싶어요.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "the volcano may erupt",
+          "ko": "화산이 분출할 수 있다",
+          "source": "original"
+        },
+        {
+          "en": "erupt without warning",
+          "ko": "예고 없이 분출하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/erupt-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I want to see the volcano erupt.",
+        "ko": "화산이 터지는 걸 보고 싶어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/erupt-context-g5.mp3",
+        "audioText": "I want to see the volcano erupt.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "disrupt",
+      "word": "disrupt",
+      "core": true,
+      "meaning": {
+        "en": "to interrupt an activity and prevent it from continuing normally",
+        "ko": "활동을 방해하여 정상 진행을 막다"
+      },
+      "ipa": "/dɪsˈrʌpt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A parrot will disrupt the class.",
+          "ko": "앵무새가 수업을 방해할 거예요.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "disrupt the class",
+          "ko": "수업을 방해하다",
+          "source": "original"
+        },
+        {
+          "en": "disrupt the schedule",
+          "ko": "일정을 어지럽히다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/disrupt-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "A parrot will disrupt the class.",
+        "ko": "앵무새가 수업을 방해할 거예요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/disrupt-context-g5.mp3",
+        "audioText": "A parrot will disrupt the class.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "biography",
+      "word": "biography",
+      "core": true,
+      "meaning": {
+        "en": "the written story of a person's life",
+        "ko": "한 사람의 삶을 쓴 전기"
+      },
+      "ipa": "/baɪˈɑːɡrəfi/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I read a biography.",
+          "ko": "나는 전기를 읽었습니다.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "read a biography",
+          "ko": "전기를 읽다",
+          "source": "original"
+        },
+        {
+          "en": "a biography of Lincoln",
+          "ko": "링컨의 전기",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/biography-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Tom wrote a biography.",
+        "ko": "Tom은 전기를 썼습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/biography-context-g5.mp3",
+        "audioText": "Tom wrote a biography.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "photocopy",
+      "word": "photocopy",
+      "core": true,
+      "meaning": {
+        "en": "a paper copy made with a copying machine",
+        "ko": "복사기로 만든 종이 복사본"
+      },
+      "ipa": "/ˈfoʊtoʊˌkɑːpi/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Send a photocopy of your paper.",
+          "ko": "귀하의 논문 사본을 보내십시오.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "make a photocopy",
+          "ko": "복사본을 만들다",
+          "source": "original"
+        },
+        {
+          "en": "send a photocopy",
+          "ko": "복사본을 보내다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/photocopy-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Send a photocopy of your paper.",
+        "ko": "귀하의 논문 사본을 보내십시오.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/photocopy-context-g5.mp3",
+        "audioText": "Send a photocopy of your paper.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "centimeter",
+      "word": "centimeter",
+      "core": true,
+      "meaning": {
+        "en": "a metric unit equal to one hundredth of a meter",
+        "ko": "1미터의 100분의 1인 센티미터"
+      },
+      "ipa": "/ˈsentɪˌmiːtər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "That ant is a centimeter long.",
+          "ko": "그 개미는 길이가 1센티미터예요.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "one centimeter long",
+          "ko": "길이가 1센티미터인",
+          "source": "original"
+        },
+        {
+          "en": "measure in centimeters",
+          "ko": "센티미터로 재다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/centimeter-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "That ant is a centimeter long.",
+        "ko": "그 개미는 길이가 1센티미터예요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/centimeter-context-g5.mp3",
+        "audioText": "That ant is a centimeter long.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "prospect",
+      "word": "prospect",
+      "core": true,
+      "meaning": {
+        "en": "to search an area for valuable minerals such as gold",
+        "ko": "금 같은 귀중한 광물을 찾기 위해 탐사하다"
+      },
+      "ipa": "/prəˈspekt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We can prospect for gold.",
+          "ko": "우리는 금을 찾아 탐사할 수 있습니다.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "prospect for gold",
+          "ko": "금을 찾아 탐사하다",
+          "source": "original"
+        },
+        {
+          "en": "prospect in the mountains",
+          "ko": "산에서 광물을 탐사하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/prospect-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "We can prospect for gold.",
+        "ko": "우리는 금을 찾아 탐사할 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/prospect-context-g5.mp3",
+        "audioText": "We can prospect for gold.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "script",
+      "word": "script",
+      "core": true,
+      "meaning": {
+        "en": "the written words of a play, movie, or broadcast",
+        "ko": "연극, 영화, 방송의 대본"
+      },
+      "ipa": "/skrɪpt/",
+      "stress": "one syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": []
+      },
+      "examples": [
+        {
+          "en": "I wrote a script for a play.",
+          "ko": "나는 연극의 대본을 썼다.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "write a script",
+          "ko": "대본을 쓰다",
+          "source": "original"
+        },
+        {
+          "en": "practice the script",
+          "ko": "대본을 연습하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/script-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I wrote a script for a play.",
+        "ko": "나는 연극의 대본을 썼다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/script-context-g5.mp3",
+        "audioText": "I wrote a script for a play.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "project",
+      "word": "project",
+      "core": true,
+      "meaning": {
+        "en": "a planned piece of work with a particular purpose",
+        "ko": "특정 목적을 위해 계획한 과제나 작업"
+      },
+      "ipa": "/ˈprɑːdʒekt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "What is your project this week?",
+          "ko": "이번 주에 당신의 프로젝트는 무엇입니까?",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "a science project",
+          "ko": "과학 프로젝트",
+          "source": "original"
+        },
+        {
+          "en": "finish the project",
+          "ko": "과제를 끝내다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/project-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "What is your project this week?",
+        "ko": "이번 주에 당신의 프로젝트는 무엇입니까?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/project-context-g5.mp3",
+        "audioText": "What is your project this week?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "dictate",
+      "word": "dictate",
+      "core": true,
+      "meaning": {
+        "en": "to control or determine what must happen",
+        "ko": "무엇이 일어나야 하는지 결정하거나 지시하다"
+      },
+      "ipa": "/ˈdɪkteɪt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The rules dictate what is allowed.",
+          "ko": "규칙은 무엇이 허용되는지를 규정합니다.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "rules dictate behavior",
+          "ko": "규칙이 행동을 정하다",
+          "source": "original"
+        },
+        {
+          "en": "dictate the terms",
+          "ko": "조건을 지시하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dictate-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "He did not dictate a letter.",
+        "ko": "그는 편지를 받아쓰게 하지 않았습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dictate-context-g5.mp3",
+        "audioText": "He did not dictate a letter.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "telecast",
+      "word": "telecast",
+      "core": true,
+      "meaning": {
+        "en": "a television broadcast",
+        "ko": "텔레비전 방송"
+      },
+      "ipa": "/ˈtelɪˌkæst/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Are you ready for the telecast?",
+          "ko": "방송 준비됐나요?",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "watch the telecast",
+          "ko": "텔레비전 방송을 보다",
+          "source": "original"
+        },
+        {
+          "en": "a live telecast",
+          "ko": "생방송",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/telecast-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Are you ready for the telecast?",
+        "ko": "방송 준비됐나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/telecast-context-g5.mp3",
+        "audioText": "Are you ready for the telecast?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "predict",
+      "word": "predict",
+      "core": true,
+      "meaning": {
+        "en": "to say what you think will happen in the future",
+        "ko": "앞으로 일어날 일을 예측하다"
+      },
+      "ipa": "/prɪˈdɪkt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I predict that you will win.",
+          "ko": "나는 당신이 이길 것이라고 예측합니다.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "predict the weather",
+          "ko": "날씨를 예측하다",
+          "source": "original"
+        },
+        {
+          "en": "predict a win",
+          "ko": "승리를 예상하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/predict-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I predict that you will win.",
+        "ko": "나는 당신이 이길 것이라고 예측합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/predict-context-g5.mp3",
+        "audioText": "I predict that you will win.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "export",
+      "word": "export",
+      "core": true,
+      "meaning": {
+        "en": "to send goods to another country for sale",
+        "ko": "판매를 위해 상품을 다른 나라로 수출하다"
+      },
+      "ipa": "/ɪkˈspɔːrt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We export wheat to Japan.",
+          "ko": "우리는 일본에 밀을 수출합니다.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "export wheat to Japan",
+          "ko": "일본에 밀을 수출하다",
+          "source": "original"
+        },
+        {
+          "en": "export farm products",
+          "ko": "농산물을 수출하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/export-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "We export wheat to Japan.",
+        "ko": "우리는 일본에 밀을 수출합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/export-context-g5.mp3",
+        "audioText": "We export wheat to Japan.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "thermometer",
+      "word": "thermometer",
+      "core": true,
+      "meaning": {
+        "en": "an instrument used to measure temperature",
+        "ko": "온도를 재는 기구, 온도계"
+      },
+      "ipa": "/θərˈmɑːmɪtər/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 11,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The thermometer says fifty degrees.",
+          "ko": "온도계는 50도를 가리킨다.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "read the thermometer",
+          "ko": "온도계를 읽다",
+          "source": "original"
+        },
+        {
+          "en": "a digital thermometer",
+          "ko": "디지털 온도계",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/thermometer-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The thermometer says fifty degrees.",
+        "ko": "온도계는 50도를 가리킨다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/thermometer-context-g5.mp3",
+        "audioText": "The thermometer says fifty degrees.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "autobiography",
+      "word": "autobiography",
+      "core": true,
+      "meaning": {
+        "en": "the story of a person's life written by that person",
+        "ko": "자신의 삶을 직접 쓴 자서전"
+      },
+      "ipa": "/ˌɔːtoʊbaɪˈɑːɡrəfi/",
+      "stress": "fourth syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 12,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 10,
+            "end": 12,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I will write an autobiography.",
+          "ko": "나는 자서전을 쓸 것이다.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "write an autobiography",
+          "ko": "자서전을 쓰다",
+          "source": "original"
+        },
+        {
+          "en": "her childhood autobiography",
+          "ko": "그녀의 어린 시절 자서전",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/autobiography-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I will write an autobiography.",
+        "ko": "나는 자서전을 쓸 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/autobiography-context-g5.mp3",
+        "audioText": "I will write an autobiography.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "manuscript",
+      "word": "manuscript",
+      "core": true,
+      "meaning": {
+        "en": "the original text of a book or article before publication",
+        "ko": "출판 전 책이나 글의 원고"
+      },
+      "ipa": "/ˈmænjəˌskrɪpt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The editor read the manuscript.",
+          "ko": "편집자는 원고를 읽었습니다.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "edit the manuscript",
+          "ko": "원고를 편집하다",
+          "source": "original"
+        },
+        {
+          "en": "submit a manuscript",
+          "ko": "원고를 제출하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/manuscript-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "She read your manuscript.",
+        "ko": "그녀는 당신의 원고를 읽었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/manuscript-context-g5.mp3",
+        "audioText": "She read your manuscript.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "photograph",
+      "word": "photograph",
+      "core": true,
+      "meaning": {
+        "en": "a picture made with a camera",
+        "ko": "카메라로 찍은 사진"
+      },
+      "ipa": "/ˈfoʊtəˌɡræf/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "What a great photograph of you!",
+          "ko": "정말 멋진 사진이네요!",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "take a photograph",
+          "ko": "사진을 찍다",
+          "source": "original"
+        },
+        {
+          "en": "a family photograph",
+          "ko": "가족사진",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/photograph-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "What a great photograph of you!",
+        "ko": "정말 멋진 사진이네요!",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/photograph-context-g5.mp3",
+        "audioText": "What a great photograph of you!",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "respect",
+      "word": "respect",
+      "core": true,
+      "meaning": {
+        "en": "to treat someone with care because you value them",
+        "ko": "상대의 가치를 인정하여 존중하다"
+      },
+      "ipa": "/rɪˈspekt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We need to respect each other.",
+          "ko": "우리는 서로를 존중해야 합니다.",
+          "source": "textbook",
+          "sourcePage": 190
+        },
+        {
+          "en": "respect each other",
+          "ko": "서로 존중하다",
+          "source": "original"
+        },
+        {
+          "en": "respect different opinions",
+          "ko": "다른 의견을 존중하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/respect-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "We need to respect each other.",
+        "ko": "우리는 서로를 존중해야 합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/respect-context-g5.mp3",
+        "audioText": "We need to respect each other.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "report",
+      "word": "report",
+      "core": false,
+      "meaning": {
+        "en": "a spoken or written account that gives information",
+        "ko": "정보를 전하는 말이나 글, 보고서"
+      },
+      "ipa": "/rɪˈpɔːrt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "My book report is almost finished.",
+          "ko": "나의 독후감이 거의 끝났습니다.",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "write a report",
+          "ko": "보고서를 쓰다",
+          "source": "original"
+        },
+        {
+          "en": "a weather report",
+          "ko": "일기 예보",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/report-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "My book report is almost finished.",
+        "ko": "나의 독후감이 거의 끝났습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/report-context-g5.mp3",
+        "audioText": "My book report is almost finished.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "photo",
+      "word": "photo",
+      "core": false,
+      "meaning": {
+        "en": "a photograph",
+        "ko": "사진"
+      },
+      "ipa": "/ˈfoʊtoʊ/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "That's a great photo you took of the sunset.",
+          "ko": "일몰을 촬영한 멋진 사진입니다.",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "take a photo",
+          "ko": "사진을 찍다",
+          "source": "original"
+        },
+        {
+          "en": "a class photo",
+          "ko": "학급 사진",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/photo-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "That's a great photo you took of the sunset.",
+        "ko": "일몰을 촬영한 멋진 사진입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/photo-context-g5.mp3",
+        "audioText": "That's a great photo you took of the sunset.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "meter",
+      "word": "meter",
+      "core": false,
+      "meaning": {
+        "en": "a device that measures and records an amount",
+        "ko": "양을 재고 기록하는 계기"
+      },
+      "ipa": "/ˈmiːtər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "That dog is about a meter long.",
+          "ko": "그 개는 길이가 약 1미터 정도 됩니다.",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "read the meter",
+          "ko": "계기판을 읽다",
+          "source": "original"
+        },
+        {
+          "en": "an electricity meter",
+          "ko": "전기 계량기",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/meter-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "That dog is about a meter long.",
+        "ko": "그 개는 길이가 약 1미터 정도 됩니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/meter-context-g5.mp3",
+        "audioText": "That dog is about a meter long.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "scribe",
+      "word": "scribe",
+      "core": false,
+      "meaning": {
+        "en": "a person who copies or writes documents",
+        "ko": "문서를 쓰거나 베끼는 필경사"
+      },
+      "ipa": "/skraɪb/",
+      "stress": "one syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": []
+      },
+      "examples": [
+        {
+          "en": "The scribe worked by candlelight.",
+          "ko": "서기관은 촛불을 켜고 일했습니다.",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "an ancient scribe",
+          "ko": "고대의 필경사",
+          "source": "original"
+        },
+        {
+          "en": "work as a scribe",
+          "ko": "필경사로 일하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/scribe-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The scribe worked by candlelight.",
+        "ko": "서기관은 촛불을 켜고 일했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/scribe-context-g5.mp3",
+        "audioText": "The scribe worked by candlelight.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "graph",
+      "word": "graph",
+      "core": false,
+      "meaning": {
+        "en": "a diagram that shows how numbers or amounts are related",
+        "ko": "수치나 양의 관계를 나타내는 그래프"
+      },
+      "ipa": "/ɡræf/",
+      "stress": "one syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": []
+      },
+      "examples": [
+        {
+          "en": "According to this graph, our sales are on the rise.",
+          "ko": "이 그래프에 따르면 우리의 매출이 증가하고 있습니다.",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "draw a graph",
+          "ko": "그래프를 그리다",
+          "source": "original"
+        },
+        {
+          "en": "read the bar graph",
+          "ko": "막대그래프를 읽다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/graph-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "According to this graph, our sales are on the rise.",
+        "ko": "이 그래프에 따르면 우리의 매출이 증가하고 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/graph-context-g5.mp3",
+        "audioText": "According to this graph, our sales are on the rise.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "telescope",
+      "word": "telescope",
+      "core": false,
+      "meaning": {
+        "en": "an instrument that makes distant objects appear nearer",
+        "ko": "먼 물체를 가까이 보이게 하는 망원경"
+      },
+      "ipa": "/ˈtelɪˌskoʊp/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Look through the telescope to see the moon's craters.",
+          "ko": "망원경을 통해 달의 분화구를 살펴보세요.",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "look through a telescope",
+          "ko": "망원경으로 보다",
+          "source": "original"
+        },
+        {
+          "en": "a space telescope",
+          "ko": "우주 망원경",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/telescope-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Look through the telescope to see the moon's craters.",
+        "ko": "망원경을 통해 달의 분화구를 살펴보세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/telescope-context-g5.mp3",
+        "audioText": "Look through the telescope to see the moon's craters.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "transport",
+      "word": "transport",
+      "core": false,
+      "meaning": {
+        "en": "to carry people or goods from one place to another",
+        "ko": "사람이나 물건을 한 곳에서 다른 곳으로 운반하다"
+      },
+      "ipa": "/trænˈspɔːrt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Let's transport the desk to the other side of the room.",
+          "ko": "책상을 방 반대편으로 옮기자.",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "transport goods by truck",
+          "ko": "트럭으로 상품을 운반하다",
+          "source": "original"
+        },
+        {
+          "en": "transport passengers safely",
+          "ko": "승객을 안전하게 수송하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/transport-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Let's transport the desk to the other side of the room.",
+        "ko": "책상을 방 반대편으로 옮기자.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/transport-context-g5.mp3",
+        "audioText": "Let's transport the desk to the other side of the room.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "dictation",
+      "word": "dictation",
+      "core": false,
+      "meaning": {
+        "en": "the act of speaking words for someone else to write down",
+        "ko": "다른 사람이 받아쓰도록 말을 읽어 주는 것, 받아쓰기"
+      },
+      "ipa": "/dɪkˈteɪʃən/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Have your pen and paper ready for dictation.",
+          "ko": "받아쓰기를 위해 펜과 종이를 준비하세요.",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "take dictation",
+          "ko": "받아쓰기를 하다",
+          "source": "original"
+        },
+        {
+          "en": "a spelling dictation",
+          "ko": "철자 받아쓰기",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dictation-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Have your pen and paper ready for dictation.",
+        "ko": "받아쓰기를 위해 펜과 종이를 준비하세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dictation-context-g5.mp3",
+        "audioText": "Have your pen and paper ready for dictation.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "speedometer",
+      "word": "speedometer",
+      "core": false,
+      "meaning": {
+        "en": "a device that shows how fast a vehicle is moving",
+        "ko": "차량의 속도를 보여 주는 속도계"
+      },
+      "ipa": "/spiːˈdɑːmɪtər/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 11,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The speedometer says our speed is thirty-five miles an hour.",
+          "ko": "속도계에 따르면 우리 속도는 시속 35마일입니다.",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "check the speedometer",
+          "ko": "속도계를 확인하다",
+          "source": "original"
+        },
+        {
+          "en": "the speedometer needle",
+          "ko": "속도계 바늘",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/speedometer-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The speedometer says our speed is thirty-five miles an hour.",
+        "ko": "속도계에 따르면 우리 속도는 시속 35마일입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/speedometer-context-g5.mp3",
+        "audioText": "The speedometer says our speed is thirty-five miles an hour.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "photo-essay",
+      "word": "photo-essay",
+      "core": false,
+      "meaning": {
+        "en": "a story or explanation presented mainly through photographs",
+        "ko": "주로 사진으로 이야기나 설명을 전하는 포토 에세이"
+      },
+      "ipa": "/ˈfoʊtoʊ ˌeseɪ/",
+      "stress": "first syllable of photo",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I enjoyed looking at the photo-essay about Hawaii.",
+          "ko": "하와이에 관한 포토에세이를 재미있게 읽었습니다.",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "create a photo-essay",
+          "ko": "포토 에세이를 만들다",
+          "source": "original"
+        },
+        {
+          "en": "a travel photo-essay",
+          "ko": "여행 포토 에세이",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/photo-essay-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I enjoyed looking at the photo-essay about Hawaii.",
+        "ko": "하와이에 관한 포토에세이를 재미있게 읽었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/photo-essay-context-g5.mp3",
+        "audioText": "I enjoyed looking at the photo-essay about Hawaii.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "dictionary",
+      "word": "dictionary",
+      "core": false,
+      "meaning": {
+        "en": "a book or resource that explains words and their meanings",
+        "ko": "단어와 뜻을 설명하는 사전"
+      },
+      "ipa": "/ˈdɪkʃəˌneri/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Look in the dictionary to find the definition.",
+          "ko": "정의를 찾으려면 사전을 찾아보세요.",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "look it up in a dictionary",
+          "ko": "사전에서 찾아보다",
+          "source": "original"
+        },
+        {
+          "en": "an English dictionary",
+          "ko": "영어 사전",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dictionary-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Look in the dictionary to find the definition.",
+        "ko": "정의를 찾으려면 사전을 찾아보세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dictionary-context-g5.mp3",
+        "audioText": "Look in the dictionary to find the definition.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "prediction",
+      "word": "prediction",
+      "core": false,
+      "meaning": {
+        "en": "a statement about what will happen in the future",
+        "ko": "앞으로 일어날 일에 대한 예측"
+      },
+      "ipa": "/prɪˈdɪkʃən/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The weather prediction was accurate.",
+          "ko": "일기예보는 정확했다.",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "make a prediction",
+          "ko": "예측하다",
+          "source": "original"
+        },
+        {
+          "en": "a weather prediction",
+          "ko": "날씨 예측",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/prediction-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The weather prediction was accurate.",
+        "ko": "일기예보는 정확했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/prediction-context-g5.mp3",
+        "audioText": "The weather prediction was accurate.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "portable",
+      "word": "portable",
+      "core": false,
+      "meaning": {
+        "en": "small or light enough to be carried easily",
+        "ko": "쉽게 들고 다닐 수 있는, 휴대용의"
+      },
+      "ipa": "/ˈpɔːrtəbəl/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The portable charger fits in the backpack.",
+          "ko": "휴대용 충전기는 배낭에 쏙 들어갑니다.",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "a portable speaker",
+          "ko": "휴대용 스피커",
+          "source": "original"
+        },
+        {
+          "en": "light and portable",
+          "ko": "가볍고 휴대하기 좋은",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/portable-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The portable charger fits in the backpack.",
+        "ko": "휴대용 충전기는 배낭에 쏙 들어갑니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/portable-context-g5.mp3",
+        "audioText": "The portable charger fits in the backpack.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "photography",
+      "word": "photography",
+      "core": false,
+      "meaning": {
+        "en": "the art or activity of taking photographs",
+        "ko": "사진을 찍는 기술이나 활동, 사진술"
+      },
+      "ipa": "/fəˈtɑːɡrəfi/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do you prefer black-and-white photography or color?",
+          "ko": "흑백사진을 선호하시나요, 컬러사진을 선호하시나요?",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "study photography",
+          "ko": "사진술을 공부하다",
+          "source": "original"
+        },
+        {
+          "en": "nature photography",
+          "ko": "자연 사진 촬영",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/photography-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Do you prefer black-and-white photography or color?",
+        "ko": "흑백사진을 선호하시나요, 컬러사진을 선호하시나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/photography-context-g5.mp3",
+        "audioText": "Do you prefer black-and-white photography or color?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "inspector",
+      "word": "inspector",
+      "core": false,
+      "meaning": {
+        "en": "a person whose job is to examine something carefully",
+        "ko": "무언가를 자세히 검사하는 사람, 검사관"
+      },
+      "ipa": "/ɪnˈspektər/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The house inspector checked the roof for damage.",
+          "ko": "주택 조사관은 지붕에 손상이 있는지 확인했습니다.",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "a safety inspector",
+          "ko": "안전 검사관",
+          "source": "original"
+        },
+        {
+          "en": "the inspector checked the building",
+          "ko": "검사관이 건물을 점검했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/inspector-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The house inspector checked the roof for damage.",
+        "ko": "주택 조사관은 지붕에 손상이 있는지 확인했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/inspector-context-g5.mp3",
+        "audioText": "The house inspector checked the roof for damage.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "telephone",
+      "word": "telephone",
+      "core": false,
+      "meaning": {
+        "en": "a device used to speak with someone at a distance",
+        "ko": "멀리 있는 사람과 말할 때 쓰는 전화기"
+      },
+      "ipa": "/ˈtelɪˌfoʊn/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The telephone stopped ringing.",
+          "ko": "전화벨이 멈췄습니다.",
+          "source": "publisher-online",
+          "sourcePage": 194
+        },
+        {
+          "en": "answer the telephone",
+          "ko": "전화를 받다",
+          "source": "original"
+        },
+        {
+          "en": "a telephone call",
+          "ko": "전화 통화",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/telephone-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The telephone stopped ringing.",
+        "ko": "전화벨이 멈췄습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/telephone-context-g5.mp3",
+        "audioText": "The telephone stopped ringing.",
+        "source": "publisher-online"
+      }
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "title": {
+        "en": "Notice the pattern",
+        "ko": "규칙 찾기"
+      },
+      "body": {
+        "en": "Use Greek and Latin roots to understand spelling and meaning.",
+        "ko": "그리스어와 라틴어 어근으로 철자와 뜻을 이해합니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Say, mark, and spell",
+        "ko": "말하고 표시하고 철자 쓰기"
+      },
+      "body": {
+        "en": "Say each word, mark the stressed syllable, highlight the focus letters, and spell the word aloud.",
+        "ko": "각 단어를 말하고, 강세 음절과 핵심 철자를 표시한 뒤 철자를 소리 내어 말하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Use meaning and context",
+        "ko": "뜻과 문맥 활용하기"
+      },
+      "body": {
+        "en": "Read the source sentence, explain the word in Korean and English, and use it in a new sentence.",
+        "ko": "출처 문장을 읽고 단어 뜻을 한국어와 영어로 설명한 뒤 새 문장을 만드세요."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "u34-activity-1",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 34 word means “to bring goods or services into a country from abroad”?",
+        "ko": "‘외국에서 상품이나 서비스를 수입하다’라는 뜻의 34단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "import"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 190,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u34-activity-2",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 34 word means “designed to photograph distant subjects with a long-focus lens”?",
+        "ko": "‘망원 렌즈를 사용하는, 망원 촬영의’라는 뜻의 34단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "telephoto"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 190,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u34-activity-3",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 34 word means “to force someone or something to leave a place”?",
+        "ko": "‘사람이나 물건을 밖으로 내보내다, 퇴장시키다’라는 뜻의 34단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "eject"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 190,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u34-activity-4",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 34 word means “to burst out suddenly, especially from a volcano”?",
+        "ko": "‘특히 화산이 갑자기 분출하다’라는 뜻의 34단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "erupt"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 190,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u34-activity-5",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 34 word means “to interrupt an activity and prevent it from continuing normally”?",
+        "ko": "‘활동을 방해하여 정상 진행을 막다’라는 뜻의 34단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "disrupt"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 190,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u34-activity-6",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 34 word means “the written story of a person's life”?",
+        "ko": "‘한 사람의 삶을 쓴 전기’라는 뜻의 34단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "biography"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 190,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u34-activity-7",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 34 word means “a paper copy made with a copying machine”?",
+        "ko": "‘복사기로 만든 종이 복사본’라는 뜻의 34단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "photocopy"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 190,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u34-activity-8",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 34 word means “a metric unit equal to one hundredth of a meter”?",
+        "ko": "‘1미터의 100분의 1인 센티미터’라는 뜻의 34단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "centimeter"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 190,
+      "kind": "meaning-practice"
+    }
+  ]
+}

@@ -1,0 +1,2425 @@
+{
+  "id": "unit-35",
+  "number": 35,
+  "title": {
+    "en": "Unit 35 Word Study",
+    "ko": "35단원 단어 학습"
+  },
+  "topic": {
+    "en": "Greek and Latin Suffixes",
+    "ko": "그리스어·라틴어 접미사"
+  },
+  "overview": {
+    "en": "Use Greek and Latin suffixes to identify word families and meanings.",
+    "ko": "그리스어와 라틴어 접미사로 단어군과 뜻을 파악합니다."
+  },
+  "sourcePages": [
+    196,
+    197,
+    198,
+    199,
+    200,
+    201
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u35r2",
+    "status": "metadata-imported-audio-not-playback-verified",
+    "note": {
+      "en": "Publisher metadata supports word and context matching. Audio playback has not been verified in this draft.",
+      "ko": "출판사 메타데이터로 단어와 문장을 대조했습니다. 이 초안에서는 음원 재생을 검증하지 않았습니다."
+    }
+  },
+  "words": [
+    {
+      "id": "patriotism",
+      "word": "patriotism",
+      "core": true,
+      "meaning": {
+        "en": "love for and loyalty to one's country",
+        "ko": "자기 나라를 사랑하고 충성하는 마음, 애국심"
+      },
+      "ipa": "/ˈpeɪtriəˌtɪzəm/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We fly the flag to show patriotism.",
+          "ko": "우리는 애국심을 보여주기 위해 깃발을 날립니다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "show patriotism",
+          "ko": "애국심을 보이다",
+          "source": "original"
+        },
+        {
+          "en": "a symbol of patriotism",
+          "ko": "애국심의 상징",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/patriotism-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "We fly the flag to show patriotism.",
+        "ko": "우리는 애국심을 보여주기 위해 깃발을 날립니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/patriotism-context-g5.mp3",
+        "audioText": "We fly the flag to show patriotism.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "zoology",
+      "word": "zoology",
+      "core": true,
+      "meaning": {
+        "en": "the scientific study of animals",
+        "ko": "동물을 연구하는 과학, 동물학"
+      },
+      "ipa": "/zoʊˈɑːlədʒi/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Study zoology if you love animals.",
+          "ko": "동물을 사랑한다면 동물학을 공부하세요.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "study zoology",
+          "ko": "동물학을 공부하다",
+          "source": "original"
+        },
+        {
+          "en": "a zoology class",
+          "ko": "동물학 수업",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/zoology-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Study zoology if you love animals.",
+        "ko": "동물을 사랑한다면 동물학을 공부하세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/zoology-context-g5.mp3",
+        "audioText": "Study zoology if you love animals.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "independence",
+      "word": "independence",
+      "core": true,
+      "meaning": {
+        "en": "freedom from control by another person or country",
+        "ko": "다른 사람이나 나라의 지배를 받지 않는 독립"
+      },
+      "ipa": "/ˌɪndɪˈpendəns/",
+      "stress": "third syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 12,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I value my independence.",
+          "ko": "나는 나의 독립성을 소중히 여깁니다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "value independence",
+          "ko": "독립성을 소중히 여기다",
+          "source": "original"
+        },
+        {
+          "en": "gain independence",
+          "ko": "독립을 얻다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/independence-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I value my independence.",
+        "ko": "나는 나의 독립성을 소중히 여깁니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/independence-context-g5.mp3",
+        "audioText": "I value my independence.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "distance",
+      "word": "distance",
+      "core": true,
+      "meaning": {
+        "en": "the amount of space between two places or things",
+        "ko": "두 장소나 물체 사이의 거리"
+      },
+      "ipa": "/ˈdɪstəns/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 4,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I walk a long distance to school.",
+          "ko": "나는 학교까지 먼 거리를 걸어간다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "walk a long distance",
+          "ko": "먼 거리를 걷다",
+          "source": "original"
+        },
+        {
+          "en": "keep a safe distance",
+          "ko": "안전거리를 유지하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/distance-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I walk a long distance to school.",
+        "ko": "나는 학교까지 먼 거리를 걸어간다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/distance-context-g5.mp3",
+        "audioText": "I walk a long distance to school.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "journalist",
+      "word": "journalist",
+      "core": true,
+      "meaning": {
+        "en": "a person who reports news for newspapers, television, or other media",
+        "ko": "신문, 방송 등에서 뉴스를 보도하는 기자"
+      },
+      "ipa": "/ˈdʒɜːrnəlɪst/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A journalist asks many questions.",
+          "ko": "기자는 질문을 많이 한다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "a newspaper journalist",
+          "ko": "신문 기자",
+          "source": "original"
+        },
+        {
+          "en": "the journalist asked questions",
+          "ko": "기자가 질문했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/journalist-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "A journalist asks many questions.",
+        "ko": "기자는 질문을 많이 한다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/journalist-context-g5.mp3",
+        "audioText": "A journalist asks many questions.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "enjoyable",
+      "word": "enjoyable",
+      "core": true,
+      "meaning": {
+        "en": "pleasant and giving enjoyment",
+        "ko": "즐겁고 재미있는"
+      },
+      "ipa": "/ɪnˈdʒɔɪəbəl/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "That meal was very enjoyable.",
+          "ko": "그 식사는 매우 즐거웠습니다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "an enjoyable meal",
+          "ko": "즐거운 식사",
+          "source": "original"
+        },
+        {
+          "en": "make learning enjoyable",
+          "ko": "학습을 즐겁게 만들다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/enjoyable-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "That meal was very enjoyable.",
+        "ko": "그 식사는 매우 즐거웠습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/enjoyable-context-g5.mp3",
+        "audioText": "That meal was very enjoyable.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "ecology",
+      "word": "ecology",
+      "core": true,
+      "meaning": {
+        "en": "the study of relationships between living things and their environment",
+        "ko": "생물과 환경의 관계를 연구하는 생태학"
+      },
+      "ipa": "/iˈkɑːlədʒi/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I like to read books about ecology.",
+          "ko": "나는 생태학에 관한 책을 읽는 것을 좋아합니다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "study forest ecology",
+          "ko": "숲 생태학을 공부하다",
+          "source": "original"
+        },
+        {
+          "en": "an ecology book",
+          "ko": "생태학 책",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/ecology-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I like to read books about ecology.",
+        "ko": "나는 생태학에 관한 책을 읽는 것을 좋아합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/ecology-context-g5.mp3",
+        "audioText": "I like to read books about ecology.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "legible",
+      "word": "legible",
+      "core": true,
+      "meaning": {
+        "en": "clear enough to be read easily",
+        "ko": "쉽게 읽을 수 있을 만큼 또렷한"
+      },
+      "ipa": "/ˈledʒəbəl/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Good handwriting is legible.",
+          "ko": "좋은 손글씨는 읽기 쉽습니다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "legible handwriting",
+          "ko": "읽기 쉬운 손글씨",
+          "source": "original"
+        },
+        {
+          "en": "keep the label legible",
+          "ko": "라벨을 또렷하게 유지하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/legible-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Good handwriting is legible.",
+        "ko": "좋은 손글씨는 읽기 쉽습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/legible-context-g5.mp3",
+        "audioText": "Good handwriting is legible.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "capitalism",
+      "word": "capitalism",
+      "core": true,
+      "meaning": {
+        "en": "an economic system in which businesses and property are privately owned",
+        "ko": "기업과 재산을 개인이 소유하는 경제 체제, 자본주의"
+      },
+      "ipa": "/ˈkæpɪtəˌlɪzəm/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Profit is the basis of capitalism.",
+          "ko": "이윤은 자본주의의 기초이다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "business under capitalism",
+          "ko": "자본주의 체제의 기업 활동",
+          "source": "original"
+        },
+        {
+          "en": "learn about capitalism",
+          "ko": "자본주의를 배우다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/capitalism-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Profit is the basis of capitalism.",
+        "ko": "이윤은 자본주의의 기초이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/capitalism-context-g5.mp3",
+        "audioText": "Profit is the basis of capitalism.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "divisible",
+      "word": "divisible",
+      "core": true,
+      "meaning": {
+        "en": "able to be divided exactly by a number without a remainder",
+        "ko": "나머지 없이 어떤 수로 나누어떨어지는"
+      },
+      "ipa": "/dɪˈvɪzəbəl/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Is nine divisible by three?",
+          "ko": "9는 3으로 나눌 수 있나요?",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "divisible by three",
+          "ko": "3으로 나누어떨어지는",
+          "source": "original"
+        },
+        {
+          "en": "an evenly divisible number",
+          "ko": "정확히 나누어지는 수",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/divisible-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Is nine divisible by three?",
+        "ko": "9는 3으로 나눌 수 있나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/divisible-context-g5.mp3",
+        "audioText": "Is nine divisible by three?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "phobia",
+      "word": "phobia",
+      "core": true,
+      "meaning": {
+        "en": "an extreme or unreasonable fear of something",
+        "ko": "어떤 것에 대한 극심하고 비합리적인 공포"
+      },
+      "ipa": "/ˈfoʊbiə/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Fear of heights is a phobia.",
+          "ko": "고소공포증은 공포증이다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "a common phobia",
+          "ko": "흔한 공포증",
+          "source": "original"
+        },
+        {
+          "en": "overcome a phobia",
+          "ko": "공포증을 극복하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/phobia-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "She has a phobia of heights.",
+        "ko": "그녀는 고소 공포증이 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/phobia-context-g5.mp3",
+        "audioText": "She has a phobia of heights.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "difference",
+      "word": "difference",
+      "core": true,
+      "meaning": {
+        "en": "an important effect or change; also a way in which things are not the same",
+        "ko": "중요한 영향이나 변화; 또는 서로 같지 않은 점"
+      },
+      "ipa": "/ˈdɪfərəns/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "You can make a big difference.",
+          "ko": "당신은 큰 변화를 만들 수 있습니다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "make a difference",
+          "ko": "변화를 만들다",
+          "source": "original"
+        },
+        {
+          "en": "notice the difference",
+          "ko": "차이를 알아차리다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/difference-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "What’s the difference between these pens?",
+        "ko": "이 펜들의 차이점은 무엇인가요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/difference-context-g5.mp3",
+        "audioText": "What’s the difference between these pens?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "instance",
+      "word": "instance",
+      "core": true,
+      "meaning": {
+        "en": "an example or particular case of something",
+        "ko": "어떤 것의 예나 특정한 경우"
+      },
+      "ipa": "/ˈɪnstəns/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "For instance, this writing is great.",
+          "ko": "예를 들어, 이 글은 훌륭합니다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "for instance",
+          "ko": "예를 들어",
+          "source": "original"
+        },
+        {
+          "en": "in this instance",
+          "ko": "이 경우에는",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/instance-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "That movie is an instance of bad writing.",
+        "ko": "그 영화는 나쁜 글쓰기의 예입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/instance-context-g5.mp3",
+        "audioText": "That movie is an instance of bad writing.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "acceptable",
+      "word": "acceptable",
+      "core": true,
+      "meaning": {
+        "en": "good enough or allowed under the rules",
+        "ko": "충분히 괜찮거나 규칙상 허용되는"
+      },
+      "ipa": "/əkˈseptəbəl/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "It’s acceptable to pay by check.",
+          "ko": "수표로 결제하는 것이 허용됩니다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "an acceptable answer",
+          "ko": "받아들일 만한 답",
+          "source": "original"
+        },
+        {
+          "en": "acceptable behavior",
+          "ko": "허용되는 행동",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/acceptable-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "It’s acceptable to pay by check.",
+        "ko": "수표로 결제하는 것이 허용됩니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/acceptable-context-g5.mp3",
+        "audioText": "It’s acceptable to pay by check.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "chemist",
+      "word": "chemist",
+      "core": true,
+      "meaning": {
+        "en": "a scientist who studies chemistry",
+        "ko": "화학을 연구하는 과학자, 화학자"
+      },
+      "ipa": "/ˈkemɪst/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The chemist fills the test tube.",
+          "ko": "화학자는 시험관을 채운다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "a research chemist",
+          "ko": "연구 화학자",
+          "source": "original"
+        },
+        {
+          "en": "the chemist tested the liquid",
+          "ko": "화학자가 액체를 검사했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/chemist-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The chemist will conduct an experiment.",
+        "ko": "화학자가 실험을 실시할 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/chemist-context-g5.mp3",
+        "audioText": "The chemist will conduct an experiment.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "elegance",
+      "word": "elegance",
+      "core": true,
+      "meaning": {
+        "en": "graceful beauty in appearance or movement",
+        "ko": "모습이나 움직임의 우아함"
+      },
+      "ipa": "/ˈelɪɡəns/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The dancer moves with elegance.",
+          "ko": "댄서는 우아하게 움직인다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "move with elegance",
+          "ko": "우아하게 움직이다",
+          "source": "original"
+        },
+        {
+          "en": "simple elegance",
+          "ko": "소박한 우아함",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/elegance-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Kei was amazed by the dancer’s elegance.",
+        "ko": "케이는 댄서의 우아함에 놀랐다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/elegance-context-g5.mp3",
+        "audioText": "Kei was amazed by the dancer’s elegance.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "reference",
+      "word": "reference",
+      "core": true,
+      "meaning": {
+        "en": "a source of information used to find facts",
+        "ko": "사실을 찾는 데 쓰는 참고 자료"
+      },
+      "ipa": "/ˈrefərəns/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I need a good reference book.",
+          "ko": "좋은 참고서가 필요해요.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "a reference book",
+          "ko": "참고서",
+          "source": "original"
+        },
+        {
+          "en": "use it for reference",
+          "ko": "참고용으로 사용하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reference-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I need a good reference book.",
+        "ko": "좋은 참고서가 필요해요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reference-context-g5.mp3",
+        "audioText": "I need a good reference book.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "respectable",
+      "word": "respectable",
+      "core": true,
+      "meaning": {
+        "en": "good enough to deserve approval or respect",
+        "ko": "인정이나 존중을 받을 만큼 훌륭한"
+      },
+      "ipa": "/rɪˈspektəbəl/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 11,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A tie game is still respectable.",
+          "ko": "무승부도 여전히 꽤 괜찮은 결과입니다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "a respectable score",
+          "ko": "괜찮은 점수",
+          "source": "original"
+        },
+        {
+          "en": "a respectable person",
+          "ko": "존경받을 만한 사람",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/respectable-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "We had a respectable turnout at the party.",
+        "ko": "우리는 파티에서 상당한 참석률을 보였습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/respectable-context-g5.mp3",
+        "audioText": "We had a respectable turnout at the party.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "attendance",
+      "word": "attendance",
+      "core": true,
+      "meaning": {
+        "en": "the act or record of being present at a place",
+        "ko": "어떤 장소에 참석하는 일 또는 출석 기록"
+      },
+      "ipa": "/əˈtendəns/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The teacher took attendance.",
+          "ko": "선생님이 출석을 확인하셨습니다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "take attendance",
+          "ko": "출석을 확인하다",
+          "source": "original"
+        },
+        {
+          "en": "perfect attendance",
+          "ko": "개근",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/attendance-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The teacher will now take attendance.",
+        "ko": "이제 선생님이 출석을 확인하실 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/attendance-context-g5.mp3",
+        "audioText": "The teacher will now take attendance.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "biology",
+      "word": "biology",
+      "core": true,
+      "meaning": {
+        "en": "the scientific study of living things",
+        "ko": "생물을 연구하는 과학, 생물학"
+      },
+      "ipa": "/baɪˈɑːlədʒi/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I would like to study biology.",
+          "ko": "나는 생물학을 공부하고 싶습니다.",
+          "source": "textbook",
+          "sourcePage": 196
+        },
+        {
+          "en": "study biology",
+          "ko": "생물학을 공부하다",
+          "source": "original"
+        },
+        {
+          "en": "a biology experiment",
+          "ko": "생물학 실험",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/biology-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "My brother likes his biology class.",
+        "ko": "내 동생은 생물학 수업을 좋아해요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/biology-context-g5.mp3",
+        "audioText": "My brother likes his biology class.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "able",
+      "word": "able",
+      "core": false,
+      "meaning": {
+        "en": "having the skill or power needed to do something",
+        "ko": "무언가를 할 능력이 있는"
+      },
+      "ipa": "/ˈeɪbəl/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I will be able to go to the movies with you.",
+          "ko": "나는 당신과 함께 영화를 보러 갈 수 있을 것입니다.",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "able to swim",
+          "ko": "수영할 수 있는",
+          "source": "original"
+        },
+        {
+          "en": "an able leader",
+          "ko": "유능한 지도자",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/able-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I will be able to go to the movies with you.",
+        "ko": "나는 당신과 함께 영화를 보러 갈 수 있을 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/able-context-g5.mp3",
+        "audioText": "I will be able to go to the movies with you.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "dentist",
+      "word": "dentist",
+      "core": false,
+      "meaning": {
+        "en": "a doctor who cares for teeth and gums",
+        "ko": "치아와 잇몸을 치료하는 치과 의사"
+      },
+      "ipa": "/ˈdentɪst/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The dentist says my teeth are healthy.",
+          "ko": "치과의사가 내 치아가 건강하다고 하더군요.",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "visit the dentist",
+          "ko": "치과에 가다",
+          "source": "original"
+        },
+        {
+          "en": "a checkup with the dentist",
+          "ko": "치과 의사의 검진",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dentist-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The dentist says my teeth are healthy.",
+        "ko": "치과의사가 내 치아가 건강하다고 하더군요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dentist-context-g5.mp3",
+        "audioText": "The dentist says my teeth are healthy.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "heroism",
+      "word": "heroism",
+      "core": false,
+      "meaning": {
+        "en": "great courage shown in a dangerous situation",
+        "ko": "위험한 상황에서 보이는 큰 용기, 영웅적 행동"
+      },
+      "ipa": "/ˈheroʊˌɪzəm/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Courage and bravery are the qualities of heroism.",
+          "ko": "용기와 용기는 영웅주의의 특성입니다.",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "an act of heroism",
+          "ko": "영웅적인 행동",
+          "source": "original"
+        },
+        {
+          "en": "show great heroism",
+          "ko": "큰 용기를 보이다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/heroism-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Courage and bravery are the qualities of heroism.",
+        "ko": "용기와 용기는 영웅주의의 특성입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/heroism-context-g5.mp3",
+        "audioText": "Courage and bravery are the qualities of heroism.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "washable",
+      "word": "washable",
+      "core": false,
+      "meaning": {
+        "en": "able to be washed without being damaged",
+        "ko": "씻거나 세탁해도 손상되지 않는"
+      },
+      "ipa": "/ˈwɑːʃəbəl/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Check the tag on that shirt to see if it is washable.",
+          "ko": "셔츠에 붙은 태그를 확인하여 세탁 가능한지 확인하세요.",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "washable paint",
+          "ko": "물로 씻을 수 있는 페인트",
+          "source": "original"
+        },
+        {
+          "en": "machine-washable clothes",
+          "ko": "세탁기로 빨 수 있는 옷",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/washable-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Check the tag on that shirt to see if it is washable.",
+        "ko": "셔츠에 붙은 태그를 확인하여 세탁 가능한지 확인하세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/washable-context-g5.mp3",
+        "audioText": "Check the tag on that shirt to see if it is washable.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "technology",
+      "word": "technology",
+      "core": false,
+      "meaning": {
+        "en": "scientific knowledge and tools used to solve practical problems",
+        "ko": "실용 문제를 해결하는 과학 지식과 기술"
+      },
+      "ipa": "/tekˈnɑːlədʒi/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I'm amazed at the technology available to us.",
+          "ko": "나는 우리가 사용할 수 있는 기술에 놀랐습니다.",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "modern technology",
+          "ko": "현대 기술",
+          "source": "original"
+        },
+        {
+          "en": "use technology in class",
+          "ko": "수업에서 기술을 사용하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/technology-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I'm amazed at the technology available to us.",
+        "ko": "나는 우리가 사용할 수 있는 기술에 놀랐습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/technology-context-g5.mp3",
+        "audioText": "I'm amazed at the technology available to us.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "laughable",
+      "word": "laughable",
+      "core": false,
+      "meaning": {
+        "en": "so silly or unreasonable that it deserves laughter",
+        "ko": "너무 어리석거나 터무니없어 웃음이 나는"
+      },
+      "ipa": "/ˈlæfəbəl/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "That is a silly, laughable suggestion.",
+          "ko": "그것은 어리석고 웃기는 제안이다.",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "a laughable excuse",
+          "ko": "우스운 변명",
+          "source": "original"
+        },
+        {
+          "en": "a laughable mistake",
+          "ko": "우스꽝스러운 실수",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/laughable-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "That is a silly, laughable suggestion.",
+        "ko": "그것은 어리석고 웃기는 제안이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/laughable-context-g5.mp3",
+        "audioText": "That is a silly, laughable suggestion.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "convertible",
+      "word": "convertible",
+      "core": false,
+      "meaning": {
+        "en": "a car with a roof that can be folded down or removed",
+        "ko": "지붕을 접거나 뗄 수 있는 자동차, 컨버터블"
+      },
+      "ipa": "/kənˈvɜːrtəbəl/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 11,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We opened the convertible top and drove away.",
+          "ko": "우리는 컨버터블 탑을 열고 차를 몰고 떠났습니다.",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "drive a convertible",
+          "ko": "컨버터블을 운전하다",
+          "source": "original"
+        },
+        {
+          "en": "a red convertible",
+          "ko": "빨간 컨버터블 자동차",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/convertible-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "We opened the convertible top and drove away.",
+        "ko": "우리는 컨버터블 탑을 열고 차를 몰고 떠났습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/convertible-context-g5.mp3",
+        "audioText": "We opened the convertible top and drove away.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "patience",
+      "word": "patience",
+      "core": false,
+      "meaning": {
+        "en": "the ability to wait calmly without becoming annoyed",
+        "ko": "짜증 내지 않고 침착하게 기다리는 인내심"
+      },
+      "ipa": "/ˈpeɪʃəns/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Have patience when learning a new skill.",
+          "ko": "새로운 기술을 배울 때 인내심을 가지십시오.",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "have patience",
+          "ko": "인내심을 가지다",
+          "source": "original"
+        },
+        {
+          "en": "wait with patience",
+          "ko": "참을성 있게 기다리다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/patience-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Have patience when learning a new skill.",
+        "ko": "새로운 기술을 배울 때 인내심을 가지십시오.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/patience-context-g5.mp3",
+        "audioText": "Have patience when learning a new skill.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "edible",
+      "word": "edible",
+      "core": false,
+      "meaning": {
+        "en": "safe and suitable to be eaten",
+        "ko": "먹어도 안전한, 먹을 수 있는"
+      },
+      "ipa": "/ˈedəbəl/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The berries on that bush are not edible.",
+          "ko": "그 덤불에 달린 ​​열매는 먹을 수 없습니다.",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "edible berries",
+          "ko": "먹을 수 있는 열매",
+          "source": "original"
+        },
+        {
+          "en": "an edible decoration",
+          "ko": "먹을 수 있는 장식",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/edible-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The berries on that bush are not edible.",
+        "ko": "그 덤불에 달린 ​​열매는 먹을 수 없습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/edible-context-g5.mp3",
+        "audioText": "The berries on that bush are not edible.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "assistance",
+      "word": "assistance",
+      "core": false,
+      "meaning": {
+        "en": "help given to someone",
+        "ko": "누군가에게 주는 도움, 지원"
+      },
+      "ipa": "/əˈsɪstəns/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Can you give me some assistance with this box?",
+          "ko": "이 상자에 대한 도움을 좀 주실 수 있나요?",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "ask for assistance",
+          "ko": "도움을 요청하다",
+          "source": "original"
+        },
+        {
+          "en": "provide assistance",
+          "ko": "지원을 제공하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/assistance-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Can you give me some assistance with this box?",
+        "ko": "이 상자에 대한 도움을 좀 주실 수 있나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/assistance-context-g5.mp3",
+        "audioText": "Can you give me some assistance with this box?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "analogy",
+      "word": "analogy",
+      "core": false,
+      "meaning": {
+        "en": "a comparison used to explain how two things are similar",
+        "ko": "두 대상의 비슷한 점을 설명하는 비유나 유추"
+      },
+      "ipa": "/əˈnælədʒi/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "She used an analogy to explain.",
+          "ko": "그녀는 설명하기 위해 비유를 사용했습니다.",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "use an analogy",
+          "ko": "비유를 사용하다",
+          "source": "original"
+        },
+        {
+          "en": "a helpful analogy",
+          "ko": "도움이 되는 유추",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/analogy-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "She used an analogy to explain.",
+        "ko": "그녀는 설명하기 위해 비유를 사용했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/analogy-context-g5.mp3",
+        "audioText": "She used an analogy to explain.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "zoophobia",
+      "word": "zoophobia",
+      "core": false,
+      "meaning": {
+        "en": "an extreme fear of animals",
+        "ko": "동물에 대한 극심한 공포증"
+      },
+      "ipa": "/ˌzoʊəˈfoʊbiə/",
+      "stress": "third syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A fear of spiders is a type of zoophobia.",
+          "ko": "거미에 대한 두려움은 동물공포증의 일종입니다.",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "cope with zoophobia",
+          "ko": "동물 공포증에 대처하다",
+          "source": "original"
+        },
+        {
+          "en": "treatment for zoophobia",
+          "ko": "동물 공포증 치료",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/zoophobia-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "A fear of spiders is a type of zoophobia.",
+        "ko": "거미에 대한 두려움은 동물공포증의 일종입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/zoophobia-context-g5.mp3",
+        "audioText": "A fear of spiders is a type of zoophobia.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "symbolism",
+      "word": "symbolism",
+      "core": false,
+      "meaning": {
+        "en": "the use of symbols to represent ideas or qualities",
+        "ko": "생각이나 특성을 상징으로 나타내는 표현법"
+      },
+      "ipa": "/ˈsɪmbəˌlɪzəm/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I wrote a report on the book's symbolism.",
+          "ko": "나는 책의 상징성에 대한 보고서를 썼다.",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "color symbolism",
+          "ko": "색의 상징성",
+          "source": "original"
+        },
+        {
+          "en": "symbolism in the story",
+          "ko": "이야기 속 상징 표현",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/symbolism-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I wrote a report on the book's symbolism.",
+        "ko": "나는 책의 상징성에 대한 보고서를 썼다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/symbolism-context-g5.mp3",
+        "audioText": "I wrote a report on the book's symbolism.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "criticism",
+      "word": "criticism",
+      "core": false,
+      "meaning": {
+        "en": "comments that point out faults or problems",
+        "ko": "잘못이나 문제점을 지적하는 비판"
+      },
+      "ipa": "/ˈkrɪtɪˌsɪzəm/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I was happy that I received little criticism at tryouts.",
+          "ko": "시험에서 비판을 거의 받지 않아서 기뻤습니다.",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "accept criticism",
+          "ko": "비판을 받아들이다",
+          "source": "original"
+        },
+        {
+          "en": "constructive criticism",
+          "ko": "건설적인 비판",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/criticism-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I was happy that I received little criticism at tryouts.",
+        "ko": "시험에서 비판을 거의 받지 않아서 기뻤습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/criticism-context-g5.mp3",
+        "audioText": "I was happy that I received little criticism at tryouts.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "optometrist",
+      "word": "optometrist",
+      "core": false,
+      "meaning": {
+        "en": "a specialist who examines eyes and prescribes glasses or contact lenses",
+        "ko": "눈을 검사하고 안경이나 렌즈를 처방하는 검안사"
+      },
+      "ipa": "/ɑːpˈtɑːmətrɪst/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 11,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The optometrist asked me to read the letter chart.",
+          "ko": "검안사는 나에게 문자표를 읽어 보라고 했습니다.",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "visit an optometrist",
+          "ko": "검안사를 방문하다",
+          "source": "original"
+        },
+        {
+          "en": "an eye exam by an optometrist",
+          "ko": "검안사의 시력 검사",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/optometrist-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The optometrist asked me to read the letter chart.",
+        "ko": "검안사는 나에게 문자표를 읽어 보라고 했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/optometrist-context-g5.mp3",
+        "audioText": "The optometrist asked me to read the letter chart.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "journalism",
+      "word": "journalism",
+      "core": false,
+      "meaning": {
+        "en": "the work of collecting and reporting news",
+        "ko": "뉴스를 취재하고 보도하는 일, 저널리즘"
+      },
+      "ipa": "/ˈdʒɜːrnəˌlɪzəm/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "If you want to work in journalism, you will need to write well.",
+          "ko": "저널리즘 분야에서 일하고 싶다면 글을 잘 써야 합니다.",
+          "source": "publisher-online",
+          "sourcePage": 200
+        },
+        {
+          "en": "study journalism",
+          "ko": "저널리즘을 공부하다",
+          "source": "original"
+        },
+        {
+          "en": "a career in journalism",
+          "ko": "언론 분야의 직업",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/journalism-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "If you want to work in journalism, you will need to write well.",
+        "ko": "저널리즘 분야에서 일하고 싶다면 글을 잘 써야 합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/journalism-context-g5.mp3",
+        "audioText": "If you want to work in journalism, you will need to write well.",
+        "source": "publisher-online"
+      }
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "title": {
+        "en": "Notice the pattern",
+        "ko": "규칙 찾기"
+      },
+      "body": {
+        "en": "Use Greek and Latin suffixes to identify word families and meanings.",
+        "ko": "그리스어와 라틴어 접미사로 단어군과 뜻을 파악합니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Say, mark, and spell",
+        "ko": "말하고 표시하고 철자 쓰기"
+      },
+      "body": {
+        "en": "Say each word, mark the stressed syllable, highlight the focus letters, and spell the word aloud.",
+        "ko": "각 단어를 말하고, 강세 음절과 핵심 철자를 표시한 뒤 철자를 소리 내어 말하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Use meaning and context",
+        "ko": "뜻과 문맥 활용하기"
+      },
+      "body": {
+        "en": "Read the source sentence, explain the word in Korean and English, and use it in a new sentence.",
+        "ko": "출처 문장을 읽고 단어 뜻을 한국어와 영어로 설명한 뒤 새 문장을 만드세요."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "u35-activity-1",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 35 word means “love for and loyalty to one's country”?",
+        "ko": "‘자기 나라를 사랑하고 충성하는 마음, 애국심’라는 뜻의 35단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "patriotism"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 196,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u35-activity-2",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 35 word means “the scientific study of animals”?",
+        "ko": "‘동물을 연구하는 과학, 동물학’라는 뜻의 35단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "zoology"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 196,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u35-activity-3",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 35 word means “freedom from control by another person or country”?",
+        "ko": "‘다른 사람이나 나라의 지배를 받지 않는 독립’라는 뜻의 35단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "independence"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 196,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u35-activity-4",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 35 word means “the amount of space between two places or things”?",
+        "ko": "‘두 장소나 물체 사이의 거리’라는 뜻의 35단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "distance"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 196,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u35-activity-5",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 35 word means “a person who reports news for newspapers, television, or other media”?",
+        "ko": "‘신문, 방송 등에서 뉴스를 보도하는 기자’라는 뜻의 35단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "journalist"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 196,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u35-activity-6",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 35 word means “pleasant and giving enjoyment”?",
+        "ko": "‘즐겁고 재미있는’라는 뜻의 35단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "enjoyable"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 196,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u35-activity-7",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 35 word means “the study of relationships between living things and their environment”?",
+        "ko": "‘생물과 환경의 관계를 연구하는 생태학’라는 뜻의 35단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "ecology"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 196,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u35-activity-8",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 35 word means “clear enough to be read easily”?",
+        "ko": "‘쉽게 읽을 수 있을 만큼 또렷한’라는 뜻의 35단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "legible"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 196,
+      "kind": "meaning-practice"
+    }
+  ]
+}

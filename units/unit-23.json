@@ -1,0 +1,2712 @@
+{
+  "id": "unit-23",
+  "number": 23,
+  "title": {
+    "en": "Unit 23 Word Study",
+    "ko": "23단원 단어 학습"
+  },
+  "topic": {
+    "en": "Commonly Confused Terms",
+    "ko": "혼동하기 쉬운 단어"
+  },
+  "overview": {
+    "en": "Choose the correct spelling by checking both sound and meaning.",
+    "ko": "소리와 뜻을 함께 확인하여 혼동하기 쉬운 철자를 고르세요."
+  },
+  "sourcePages": [
+    128,
+    129,
+    130,
+    131,
+    132,
+    133
+  ],
+  "sourcePdfPages": [
+    131,
+    132,
+    133,
+    134,
+    135,
+    136
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u23r2",
+    "status": "publisher-metadata-crosschecked",
+    "note": {
+      "en": "Publisher metadata is a cross-check; textbook OCR is the source for core order and core sentences.",
+      "ko": "출판사 메타데이터는 교차 확인용이며 기본 단어 순서와 문장은 교과서 OCR을 따릅니다."
+    }
+  },
+  "words": [
+    {
+      "id": "vane",
+      "word": "vane",
+      "core": true,
+      "meaning": {
+        "en": "a blade that turns to show wind direction",
+        "ko": "풍향계의 날개"
+      },
+      "ipa": "/veɪn/",
+      "stress": "veɪn",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The vane turns as the wind blows.",
+          "ko": "바람이 불면 풍향계 날개가 돈다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "a weather vane",
+          "ko": "풍향계",
+          "source": "original"
+        },
+        {
+          "en": "the vane points east",
+          "ko": "풍향계 날개가 동쪽을 가리킨다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vane-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The vane turns as the wind blows.",
+        "ko": "바람이 불면 풍향계 날개가 돈다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vane-context-g5.mp3",
+        "audioText": "The vane turns as the wind blows.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "principal",
+      "word": "principal",
+      "core": true,
+      "meaning": {
+        "en": "the person in charge of a school",
+        "ko": "교장"
+      },
+      "ipa": "/ˈprɪnsəpəl/",
+      "stress": "ˈprɪnsəpəl",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Our school has a new principal.",
+          "ko": "우리 학교에 새 교장이 오셨다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "the school principal",
+          "ko": "학교 교장",
+          "source": "original"
+        },
+        {
+          "en": "meet the principal",
+          "ko": "교장 선생님을 만나다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/principal-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The school principal is a quiet man.",
+        "ko": "학교 교장은 조용한 사람입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/principal-context-g5.mp3",
+        "audioText": "The school principal is a quiet man.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "country",
+      "word": "country",
+      "core": true,
+      "meaning": {
+        "en": "a nation with its own government and land",
+        "ko": "나라"
+      },
+      "ipa": "/ˈkʌn.tri/",
+      "stress": "ˈkʌn.tri",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The country will elect a new president.",
+          "ko": "그 나라는 새 대통령을 선출할 것이다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "visit another country",
+          "ko": "다른 나라를 방문하다",
+          "source": "original"
+        },
+        {
+          "en": "the largest country",
+          "ko": "가장 큰 나라",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/country-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The country will elect a new president.",
+        "ko": "그 나라는 새 대통령을 선출할 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/country-context-g5.mp3",
+        "audioText": "The country will elect a new president.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "weight",
+      "word": "weight",
+      "core": true,
+      "meaning": {
+        "en": "how heavy a person or thing is",
+        "ko": "무게"
+      },
+      "ipa": "/weɪt/",
+      "stress": "weɪt",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The weight of my cat is nine pounds.",
+          "ko": "내 고양이의 무게는 9파운드이다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "check the weight",
+          "ko": "무게를 확인하다",
+          "source": "original"
+        },
+        {
+          "en": "gain weight",
+          "ko": "몸무게가 늘다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/weight-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The weight of my cat is nine pounds.",
+        "ko": "내 고양이의 무게는 9파운드이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/weight-context-g5.mp3",
+        "audioText": "The weight of my cat is nine pounds.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "kernel",
+      "word": "kernel",
+      "core": true,
+      "meaning": {
+        "en": "the edible inner part of a seed or nut",
+        "ko": "낟알, 씨의 알맹이"
+      },
+      "ipa": "/ˈkərnəl/",
+      "stress": "ˈkərnəl",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "There’s a popcorn kernel on the floor.",
+          "ko": "바닥에 팝콘용 옥수수 알 하나가 있다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "a corn kernel",
+          "ko": "옥수수 알",
+          "source": "original"
+        },
+        {
+          "en": "popcorn kernels",
+          "ko": "팝콘용 옥수수 알",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/kernel-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "There is a corn kernel on your tie.",
+        "ko": "타이에 옥수수 커널이 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/kernel-context-g5.mp3",
+        "audioText": "There is a corn kernel on your tie.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "vein",
+      "word": "vein",
+      "core": true,
+      "meaning": {
+        "en": "a blood vessel that carries blood toward the heart",
+        "ko": "정맥"
+      },
+      "ipa": "/veɪn/",
+      "stress": "veɪn",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A vein carries blood to the heart.",
+          "ko": "정맥은 피를 심장으로 운반한다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "a vein in the arm",
+          "ko": "팔의 정맥",
+          "source": "original"
+        },
+        {
+          "en": "blood flows through a vein",
+          "ko": "피가 정맥을 흐르다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vein-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "A vein carries blood to the heart.",
+        "ko": "정맥은 피를 심장으로 운반한다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vein-context-g5.mp3",
+        "audioText": "A vein carries blood to the heart.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "county",
+      "word": "county",
+      "core": true,
+      "meaning": {
+        "en": "a local government area within a state",
+        "ko": "군, 카운티"
+      },
+      "ipa": "/ˈkaʊnti/",
+      "stress": "ˈkaʊnti",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "This county includes Redwood City.",
+          "ko": "이 카운티에는 레드우드 시티가 포함된다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "the county courthouse",
+          "ko": "카운티 법원",
+          "source": "original"
+        },
+        {
+          "en": "live in this county",
+          "ko": "이 카운티에 살다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/county-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "This county includes Redwood City.",
+        "ko": "이 카운티에는 레드우드 시티가 포함된다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/county-context-g5.mp3",
+        "audioText": "This county includes Redwood City.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "coarse",
+      "word": "coarse",
+      "core": true,
+      "meaning": {
+        "en": "rough rather than smooth",
+        "ko": "거친"
+      },
+      "ipa": "/kɔrs/",
+      "stress": "kɔrs",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Our dog has coarse white fur.",
+          "ko": "우리 개는 거친 흰 털을 가지고 있다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "coarse fur",
+          "ko": "거친 털",
+          "source": "original"
+        },
+        {
+          "en": "coarse sand",
+          "ko": "굵고 거친 모래",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/coarse-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Claire’s dog has coarse white fur.",
+        "ko": "클레어의 개는 조악한 흰색 모피가 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/coarse-context-g5.mp3",
+        "audioText": "Claire’s dog has coarse white fur.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "invent",
+      "word": "invent",
+      "core": true,
+      "meaning": {
+        "en": "to create a new object, process, or idea",
+        "ko": "발명하다"
+      },
+      "ipa": "/ɪnˈvent/",
+      "stress": "ɪnˈvent",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Did Edison invent the microphone?",
+          "ko": "Edison이 마이크를 발명했나요?",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "invent a machine",
+          "ko": "기계를 발명하다",
+          "source": "original"
+        },
+        {
+          "en": "invent a new game",
+          "ko": "새 놀이를 만들다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/invent-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Did Edison invent the microphone?",
+        "ko": "Edison이 마이크를 발명했나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/invent-context-g5.mp3",
+        "audioText": "Did Edison invent the microphone?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "effect",
+      "word": "effect",
+      "core": true,
+      "meaning": {
+        "en": "a result produced by a cause",
+        "ko": "결과, 영향"
+      },
+      "ipa": "/ɪˈfekt/",
+      "stress": "ɪˈfekt",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "That speech had no effect on me.",
+          "ko": "그 연설은 나에게 아무런 영향을 주지 않았다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "the effect of sunlight",
+          "ko": "햇빛의 영향",
+          "source": "original"
+        },
+        {
+          "en": "have no effect",
+          "ko": "효과가 없다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/effect-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "That speech had no effect on me.",
+        "ko": "그 연설은 나에게 아무런 영향을 주지 않았다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/effect-context-g5.mp3",
+        "audioText": "That speech had no effect on me.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "colonel",
+      "word": "colonel",
+      "core": true,
+      "meaning": {
+        "en": "a high-ranking army officer",
+        "ko": "대령"
+      },
+      "ipa": "/ˈkərnəl/",
+      "stress": "ˈkərnəl",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A colonel ranks above a lieutenant.",
+          "ko": "대령은 중위보다 계급이 높다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "an army colonel",
+          "ko": "육군 대령",
+          "source": "original"
+        },
+        {
+          "en": "promoted to colonel",
+          "ko": "대령으로 진급한",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/colonel-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "A colonel ranks above a lieutenant.",
+        "ko": "대령은 중위보다 계급이 높다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/colonel-context-g5.mp3",
+        "audioText": "A colonel ranks above a lieutenant.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "dairy",
+      "word": "dairy",
+      "core": true,
+      "meaning": {
+        "en": "made from milk; milk products",
+        "ko": "유제품의, 유제품"
+      },
+      "ipa": "/ˈdɛri/",
+      "stress": "ˈdɛri",
+      "partOfSpeech": {
+        "en": "adjective/noun",
+        "ko": "형용사·명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Cheese and yogurt are dairy products.",
+          "ko": "치즈와 요구르트는 유제품이다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "dairy products",
+          "ko": "유제품",
+          "source": "original"
+        },
+        {
+          "en": "a dairy farm",
+          "ko": "낙농장",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dairy-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Cheese and yogurt are dairy products.",
+        "ko": "치즈와 요구르트는 유제품이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dairy-context-g5.mp3",
+        "audioText": "Cheese and yogurt are dairy products.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "capitol",
+      "word": "capitol",
+      "core": true,
+      "meaning": {
+        "en": "a building where a legislature meets",
+        "ko": "주의회 의사당, 국회의사당"
+      },
+      "ipa": "/ˈkæpɪtəl/",
+      "stress": "ˈkæpɪtəl",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "State officials meet in the capitol.",
+          "ko": "주 정부 관리들은 의사당에서 회의한다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "the state capitol",
+          "ko": "주의회 의사당",
+          "source": "original"
+        },
+        {
+          "en": "tour the capitol",
+          "ko": "의사당을 둘러보다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/capitol-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "State officials meet in the capitol.",
+        "ko": "주 정부 관리들은 의사당에서 회의한다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/capitol-context-g5.mp3",
+        "audioText": "State officials meet in the capitol.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "affect",
+      "word": "affect",
+      "core": true,
+      "meaning": {
+        "en": "to influence or change something",
+        "ko": "영향을 주다"
+      },
+      "ipa": "/əˈfɛkt/",
+      "stress": "əˈfɛkt",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "How will the news affect your family?",
+          "ko": "그 소식이 여러분의 가족에게 어떤 영향을 줄까요?",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "affect the result",
+          "ko": "결과에 영향을 주다",
+          "source": "original"
+        },
+        {
+          "en": "weather affects plants",
+          "ko": "날씨가 식물에 영향을 준다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/affect-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "How will the news affect your family?",
+        "ko": "그 소식이 여러분의 가족에게 어떤 영향을 줄까요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/affect-context-g5.mp3",
+        "audioText": "How will the news affect your family?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "vain",
+      "word": "vain",
+      "core": true,
+      "meaning": {
+        "en": "too proud of appearance or ability",
+        "ko": "허영심이 강한"
+      },
+      "ipa": "/veɪn/",
+      "stress": "veɪn",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "It’s better to be modest than vain.",
+          "ko": "허영심을 부리는 것보다 겸손한 편이 낫다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "a vain person",
+          "ko": "허영심이 강한 사람",
+          "source": "original"
+        },
+        {
+          "en": "too vain to listen",
+          "ko": "허영심이 강해 듣지 않는",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vain-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The vain girl keeps brushing her hair.",
+        "ko": "vain 소녀 유지 brushing 그녀의 머리.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vain-context-g5.mp3",
+        "audioText": "The vain girl keeps brushing her hair.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "principle",
+      "word": "principle",
+      "core": true,
+      "meaning": {
+        "en": "a basic rule or belief that guides behavior",
+        "ko": "원칙, 신념"
+      },
+      "ipa": "/ˈprɪnsəpəl/",
+      "stress": "ˈprɪnsəpəl",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "On principle, I will not gossip.",
+          "ko": "나는 원칙상 험담하지 않을 것이다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "a guiding principle",
+          "ko": "지도 원칙",
+          "source": "original"
+        },
+        {
+          "en": "stand by a principle",
+          "ko": "원칙을 지키다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/principle-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "On principle, I will not gossip.",
+        "ko": "나는 원칙상 험담하지 않을 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/principle-context-g5.mp3",
+        "audioText": "On principle, I will not gossip.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "event",
+      "word": "event",
+      "core": true,
+      "meaning": {
+        "en": "an activity or occasion that happens at a particular time",
+        "ko": "행사, 경기 종목"
+      },
+      "ipa": "/ɪˈvɛnt/",
+      "stress": "ɪˈvɛnt",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The final event is the long jump.",
+          "ko": "마지막 종목은 멀리뛰기이다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "a school event",
+          "ko": "학교 행사",
+          "source": "original"
+        },
+        {
+          "en": "the final event",
+          "ko": "마지막 경기 종목",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/event-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The final event is the long jump.",
+        "ko": "마지막 종목은 멀리뛰기이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/event-context-g5.mp3",
+        "audioText": "The final event is the long jump.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "capital",
+      "word": "capital",
+      "core": true,
+      "meaning": {
+        "en": "the city where a government is based",
+        "ko": "수도, 주도"
+      },
+      "ipa": "/ˈkæpɪtəl/",
+      "stress": "ˈkæpɪtəl",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Which city is the capital of your state?",
+          "ko": "어느 도시가 여러분 주의 주도인가요?",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "the state capital",
+          "ko": "주의 수도",
+          "source": "original"
+        },
+        {
+          "en": "visit the capital",
+          "ko": "수도를 방문하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/capital-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Which city is the capital of your state?",
+        "ko": "어느 도시가 여러분 주의 주도인가요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/capital-context-g5.mp3",
+        "audioText": "Which city is the capital of your state?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "diary",
+      "word": "diary",
+      "core": true,
+      "meaning": {
+        "en": "a book for recording daily experiences and thoughts",
+        "ko": "일기장"
+      },
+      "ipa": "/ˈdaɪəri/",
+      "stress": "ˈdaɪəri",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I enjoy writing in my diary.",
+          "ko": "나는 일기 쓰기를 즐긴다.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "write in a diary",
+          "ko": "일기장에 쓰다",
+          "source": "original"
+        },
+        {
+          "en": "a private diary",
+          "ko": "개인 일기장",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/diary-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I enjoy writing in my diary.",
+        "ko": "나는 일기 쓰기를 즐긴다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/diary-context-g5.mp3",
+        "audioText": "I enjoy writing in my diary.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "course",
+      "word": "course",
+      "core": true,
+      "meaning": {
+        "en": "a direction, route, or way of proceeding",
+        "ko": "방향, 경로, 진로"
+      },
+      "ipa": "/kɔrs/",
+      "stress": "kɔrs",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Which course is better to follow?",
+          "ko": "어느 방향을 따르는 것이 더 나을까요?",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "en": "choose a course",
+          "ko": "방향을 정하다",
+          "source": "original"
+        },
+        {
+          "en": "change course",
+          "ko": "진로를 바꾸다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/course-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Which course is better to follow?",
+        "ko": "어느 방향을 따르는 것이 더 나을까요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/course-context-g5.mp3",
+        "audioText": "Which course is better to follow?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "brake",
+      "word": "brake",
+      "core": false,
+      "meaning": {
+        "en": "a device used to slow or stop a vehicle",
+        "ko": "브레이크, 제동 장치"
+      },
+      "ipa": "/breɪk/",
+      "stress": "breɪk",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Don't press too hard on the brake!",
+          "ko": "브레이크를 너무 세게 밟지 마세요!",
+          "source": "publisher-online"
+        },
+        {
+          "en": "press the brake",
+          "ko": "브레이크를 밟다",
+          "source": "original"
+        },
+        {
+          "en": "check the bicycle brake",
+          "ko": "자전거 브레이크를 확인하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/brake-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Don't press too hard on the brake!",
+        "ko": "브레이크를 너무 세게 밟지 마세요!",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/brake-context-g5.mp3",
+        "audioText": "Don't press too hard on the brake!",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "break",
+      "word": "break",
+      "core": false,
+      "meaning": {
+        "en": "to separate into pieces or damage",
+        "ko": "깨뜨리다, 부수다"
+      },
+      "ipa": "/breɪk/",
+      "stress": "breɪk",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I will break the cookie in half and share it with you.",
+          "ko": "나는 쿠키를 반으로 나누어 너와 함께 먹을 것이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "break a cookie in half",
+          "ko": "쿠키를 반으로 나누다",
+          "source": "original"
+        },
+        {
+          "en": "do not break the glass",
+          "ko": "유리를 깨뜨리지 마라",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/break-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I will break the cookie in half and share it with you.",
+        "ko": "나는 쿠키를 반으로 나누어 너와 함께 먹을 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/break-context-g5.mp3",
+        "audioText": "I will break the cookie in half and share it with you.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "steal",
+      "word": "steal",
+      "core": false,
+      "meaning": {
+        "en": "to take something without permission",
+        "ko": "훔치다"
+      },
+      "ipa": "/stil/",
+      "stress": "stil",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Robin Hood would steal from the rich and give to the poor.",
+          "ko": "Robin Hood는 부자들에게서 훔쳐 가난한 사람들에게 주곤 했다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "steal money",
+          "ko": "돈을 훔치다",
+          "source": "original"
+        },
+        {
+          "en": "never steal from others",
+          "ko": "다른 사람의 것을 절대 훔치지 마라",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/steal-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Robin Hood would steal from the rich and give to the poor.",
+        "ko": "Robin Hood는 부자들에게서 훔쳐 가난한 사람들에게 주곤 했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/steal-context-g5.mp3",
+        "audioText": "Robin Hood would steal from the rich and give to the poor.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "steel",
+      "word": "steel",
+      "core": false,
+      "meaning": {
+        "en": "a strong metal made mainly from iron",
+        "ko": "강철"
+      },
+      "ipa": "/stil/",
+      "stress": "stil",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The truck delivered steel beams to the construction site.",
+          "ko": "트럭이 공사 현장에 강철 들보를 배달했다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "steel beams",
+          "ko": "강철 들보",
+          "source": "original"
+        },
+        {
+          "en": "a steel bridge",
+          "ko": "강철 다리",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/steel-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The truck delivered steel beams to the construction site.",
+        "ko": "트럭이 공사 현장에 강철 들보를 배달했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/steel-context-g5.mp3",
+        "audioText": "The truck delivered steel beams to the construction site.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "waist",
+      "word": "waist",
+      "core": false,
+      "meaning": {
+        "en": "the middle part of the body between chest and hips",
+        "ko": "허리"
+      },
+      "ipa": "/weɪst/",
+      "stress": "weɪst",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The pants are loose around my waist.",
+          "ko": "그 바지는 허리 부분이 헐렁하다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "around the waist",
+          "ko": "허리 둘레에",
+          "source": "original"
+        },
+        {
+          "en": "a belt at the waist",
+          "ko": "허리에 찬 벨트",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/waist-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The pants are loose around my waist.",
+        "ko": "그 바지는 허리 부분이 헐렁하다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/waist-context-g5.mp3",
+        "audioText": "The pants are loose around my waist.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "waste",
+      "word": "waste",
+      "core": false,
+      "meaning": {
+        "en": "unnecessary loss or unused material",
+        "ko": "낭비, 폐기물"
+      },
+      "ipa": "/weɪst/",
+      "stress": "weɪst",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Don't let the bread go to waste.",
+          "ko": "빵을 낭비하지 마세요.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "food waste",
+          "ko": "음식물 쓰레기",
+          "source": "original"
+        },
+        {
+          "en": "go to waste",
+          "ko": "낭비되다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/waste-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Don't let the bread go to waste.",
+        "ko": "빵을 낭비하지 마세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/waste-context-g5.mp3",
+        "audioText": "Don't let the bread go to waste.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "cession",
+      "word": "cession",
+      "core": false,
+      "meaning": {
+        "en": "the formal giving up of land or rights",
+        "ko": "영토나 권리의 양도"
+      },
+      "ipa": "/ˈseʃ.ən/",
+      "stress": "ˈseʃ.ən",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The country made a cession of land.",
+          "ko": "그 나라는 영토 일부를 양도했다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a cession of land",
+          "ko": "영토 양도",
+          "source": "original"
+        },
+        {
+          "en": "agree to the cession",
+          "ko": "양도에 동의하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cession-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The country made a cession of land.",
+        "ko": "그 나라는 영토 일부를 양도했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cession-context-g5.mp3",
+        "audioText": "The country made a cession of land.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "session",
+      "word": "session",
+      "core": false,
+      "meaning": {
+        "en": "a period of time set aside for an activity or meeting",
+        "ko": "회기, 수업·활동 시간"
+      },
+      "ipa": "/ˈsɛʃən/",
+      "stress": "ˈsɛʃən",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The recording session lasted an hour.",
+          "ko": "녹음 시간은 한 시간 동안 이어졌다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a practice session",
+          "ko": "연습 시간",
+          "source": "original"
+        },
+        {
+          "en": "a recording session",
+          "ko": "녹음 시간",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/session-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The recording session lasted an hour.",
+        "ko": "녹음 시간은 한 시간 동안 이어졌다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/session-context-g5.mp3",
+        "audioText": "The recording session lasted an hour.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "palate",
+      "word": "palate",
+      "core": false,
+      "meaning": {
+        "en": "the roof of the mouth; also the sense of taste",
+        "ko": "입천장, 미각"
+      },
+      "ipa": "/ˈpælɪt/",
+      "stress": "ˈpælɪt",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The hot tea burned her palate.",
+          "ko": "뜨거운 차에 입천장을 데었다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "burn the palate",
+          "ko": "입천장을 데다",
+          "source": "original"
+        },
+        {
+          "en": "a sensitive palate",
+          "ko": "민감한 미각",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/palate-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The hot tea burned her palate.",
+        "ko": "뜨거운 차에 입천장을 데었다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/palate-context-g5.mp3",
+        "audioText": "The hot tea burned her palate.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "pallet",
+      "word": "pallet",
+      "core": false,
+      "meaning": {
+        "en": "a flat platform for moving goods or a simple bed",
+        "ko": "화물 운반대; 간이침상"
+      },
+      "ipa": "/ˈpælət/",
+      "stress": "ˈpælət",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "He lay on his pallet to take a nap.",
+          "ko": "그는 간이침상에 누워 낮잠을 잤다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "stack boxes on a pallet",
+          "ko": "운반대에 상자를 쌓다",
+          "source": "original"
+        },
+        {
+          "en": "sleep on a pallet",
+          "ko": "간이침상에서 자다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pallet-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "He lay on his pallet to take a nap.",
+        "ko": "그는 간이침상에 누워 낮잠을 잤다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pallet-context-g5.mp3",
+        "audioText": "He lay on his pallet to take a nap.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "verses",
+      "word": "verses",
+      "core": false,
+      "meaning": {
+        "en": "lines or sections of a poem or song",
+        "ko": "시구, 연"
+      },
+      "ipa": "/ˈvərsɪz/",
+      "stress": "ˈvərsɪz",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The poem had five verses.",
+          "ko": "그 시에는 다섯 연이 있었다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "five verses",
+          "ko": "다섯 연",
+          "source": "original"
+        },
+        {
+          "en": "memorize the verses",
+          "ko": "시구를 암기하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/verses-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The poem had five verses.",
+        "ko": "그 시에는 다섯 연이 있었다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/verses-context-g5.mp3",
+        "audioText": "The poem had five verses.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "versus",
+      "word": "versus",
+      "core": false,
+      "meaning": {
+        "en": "against another person, team, or choice",
+        "ko": "~대, ~와 맞서는"
+      },
+      "ipa": "/ˈvərsəz/",
+      "stress": "ˈvərsəz",
+      "partOfSpeech": {
+        "en": "preposition",
+        "ko": "전치사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Friday's volleyball games is the students versus the teachers.",
+          "ko": "금요일 배구 경기는 학생팀 대 교사팀이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "students versus teachers",
+          "ko": "학생 대 교사",
+          "source": "original"
+        },
+        {
+          "en": "red versus blue",
+          "ko": "빨강 대 파랑",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/versus-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Friday's volleyball games is the students versus the teachers.",
+        "ko": "금요일 배구 경기는 학생팀 대 교사팀이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/versus-context-g5.mp3",
+        "audioText": "Friday's volleyball games is the students versus the teachers.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "navel",
+      "word": "navel",
+      "core": false,
+      "meaning": {
+        "en": "the small hollow in the center of the abdomen",
+        "ko": "배꼽"
+      },
+      "ipa": "/ˈneɪvəl/",
+      "stress": "ˈneɪvəl",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The citrus salad has grapefruit and navel oranges.",
+          "ko": "그 감귤 샐러드에는 자몽과 네이블오렌지가 들어 있다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a baby's navel",
+          "ko": "아기의 배꼽",
+          "source": "original"
+        },
+        {
+          "en": "navel oranges",
+          "ko": "네이블오렌지",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/navel-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The citrus salad has grapefruit and navel oranges.",
+        "ko": "그 감귤 샐러드에는 자몽과 네이블오렌지가 들어 있다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/navel-context-g5.mp3",
+        "audioText": "The citrus salad has grapefruit and navel oranges.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "bridal",
+      "word": "bridal",
+      "core": false,
+      "meaning": {
+        "en": "relating to a bride or wedding",
+        "ko": "신부의, 결혼식의"
+      },
+      "ipa": "/ˈbraɪdəl/",
+      "stress": "ˈbraɪdəl",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The bridal party danced together at the reception.",
+          "ko": "신부 측 들러리 일행이 피로연에서 함께 춤을 추었다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a bridal gown",
+          "ko": "신부 드레스",
+          "source": "original"
+        },
+        {
+          "en": "the bridal party",
+          "ko": "신부 측 들러리 일행",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bridal-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The bridal party danced together at the reception.",
+        "ko": "신부 측 들러리 일행이 피로연에서 함께 춤을 추었다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bridal-context-g5.mp3",
+        "audioText": "The bridal party danced together at the reception.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "naval",
+      "word": "naval",
+      "core": false,
+      "meaning": {
+        "en": "relating to a navy or warships",
+        "ko": "해군의"
+      },
+      "ipa": "/ˈneɪvəl/",
+      "stress": "ˈneɪvəl",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The naval officer reported for duty.",
+          "ko": "해군 장교가 임무를 보고했다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a naval officer",
+          "ko": "해군 장교",
+          "source": "original"
+        },
+        {
+          "en": "a naval base",
+          "ko": "해군 기지",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/naval-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The naval officer reported for duty.",
+        "ko": "해군 장교가 임무를 보고했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/naval-context-g5.mp3",
+        "audioText": "The naval officer reported for duty.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "bridle",
+      "word": "bridle",
+      "core": false,
+      "meaning": {
+        "en": "straps fitted around a horse's head for control",
+        "ko": "말굴레"
+      },
+      "ipa": "/ˈbraɪdəl/",
+      "stress": "ˈbraɪdəl",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Is the bridle still in the horse barn?",
+          "ko": "말굴레가 아직 마구간에 있나요?",
+          "source": "publisher-online"
+        },
+        {
+          "en": "hold the bridle",
+          "ko": "말굴레를 잡다",
+          "source": "original"
+        },
+        {
+          "en": "put on the bridle",
+          "ko": "말굴레를 씌우다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bridle-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Is the bridle still in the horse barn?",
+        "ko": "말굴레가 아직 마구간에 있나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bridle-context-g5.mp3",
+        "audioText": "Is the bridle still in the horse barn?",
+        "source": "publisher-online"
+      }
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "title": {
+        "en": "Commonly Confused Terms",
+        "ko": "혼동하기 쉬운 단어"
+      },
+      "body": {
+        "en": "Choose the correct spelling by checking both sound and meaning.",
+        "ko": "소리와 뜻을 함께 확인하여 혼동하기 쉬운 철자를 고르세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Hear, inspect, then spell",
+        "ko": "듣고, 살피고, 철자를 말해요"
+      },
+      "body": {
+        "en": "Say the word slowly, locate the target pattern, and spell the whole word.",
+        "ko": "단어를 천천히 말하고 목표 규칙을 찾은 뒤 전체 철자를 말하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Use meaning to confirm spelling",
+        "ko": "뜻으로 철자를 확인해요"
+      },
+      "body": {
+        "en": "Read the complete sentence before choosing a spelling.",
+        "ko": "철자를 고르기 전에 전체 문장을 읽으세요."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "activity-1",
+      "section": {
+        "en": "Activity 1",
+        "ko": "활동 1"
+      },
+      "prompt": {
+        "en": "Sort and spell these words: vane, principal, country.",
+        "ko": "다음 단어를 분류하고 철자를 말하세요: vane, principal, country."
+      },
+      "answers": [
+        "vane",
+        "principal",
+        "country"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 128,
+      "kind": "sort"
+    },
+    {
+      "id": "activity-2",
+      "section": {
+        "en": "Activity 2",
+        "ko": "활동 2"
+      },
+      "prompt": {
+        "en": "Which spelling word means “the person in charge of a school” ?",
+        "ko": "‘교장’라는 뜻의 철자 단어는 무엇인가요?"
+      },
+      "answers": [
+        "principal"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 128,
+      "kind": "fill"
+    },
+    {
+      "id": "activity-3",
+      "section": {
+        "en": "Activity 3",
+        "ko": "활동 3"
+      },
+      "prompt": {
+        "en": "Complete the sentence: The ___ will elect a new president.",
+        "ko": "문장을 완성하세요: 그 나라는 새 대통령을 선출할 것이다."
+      },
+      "answers": [
+        "country"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 129,
+      "kind": "context"
+    },
+    {
+      "id": "activity-4",
+      "section": {
+        "en": "Activity 4",
+        "ko": "활동 4"
+      },
+      "prompt": {
+        "en": "Mark the Unit 23 spelling pattern in weight.",
+        "ko": "weight에서 23단원 철자 규칙 부분을 표시하세요."
+      },
+      "answers": [
+        "weight"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 129,
+      "kind": "pattern"
+    },
+    {
+      "id": "activity-5",
+      "section": {
+        "en": "Activity 5",
+        "ko": "활동 5"
+      },
+      "prompt": {
+        "en": "Listen, say, and spell kernel; then read its first expression.",
+        "ko": "kernel를 듣고 말하고 철자를 말한 뒤 첫 표현을 읽으세요."
+      },
+      "answers": [
+        "kernel"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 130,
+      "kind": "speaking"
+    },
+    {
+      "id": "activity-6",
+      "section": {
+        "en": "Activity 6",
+        "ko": "활동 6"
+      },
+      "prompt": {
+        "en": "Which spelling word means “a blood vessel that carries blood toward the heart” ?",
+        "ko": "‘정맥’라는 뜻의 철자 단어는 무엇인가요?"
+      },
+      "answers": [
+        "vein"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 130,
+      "kind": "fill"
+    },
+    {
+      "id": "activity-7",
+      "section": {
+        "en": "Activity 7",
+        "ko": "활동 7"
+      },
+      "prompt": {
+        "en": "Sort and spell these words: vein, county, coarse, brake.",
+        "ko": "다음 단어를 분류하고 철자를 말하세요: vein, county, coarse, brake."
+      },
+      "answers": [
+        "vein",
+        "county",
+        "coarse",
+        "brake"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 131,
+      "kind": "sort"
+    },
+    {
+      "id": "activity-8",
+      "section": {
+        "en": "Activity 8",
+        "ko": "활동 8"
+      },
+      "prompt": {
+        "en": "Complete the sentence: Our dog has ___ white fur.",
+        "ko": "문장을 완성하세요: 우리 개는 거친 흰 털을 가지고 있다."
+      },
+      "answers": [
+        "coarse"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 131,
+      "kind": "context"
+    },
+    {
+      "id": "activity-9",
+      "section": {
+        "en": "Activity 9",
+        "ko": "활동 9"
+      },
+      "prompt": {
+        "en": "Mark the Unit 23 spelling pattern in brake.",
+        "ko": "brake에서 23단원 철자 규칙 부분을 표시하세요."
+      },
+      "answers": [
+        "brake"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 132,
+      "kind": "pattern"
+    },
+    {
+      "id": "activity-10",
+      "section": {
+        "en": "Activity 10",
+        "ko": "활동 10"
+      },
+      "prompt": {
+        "en": "Listen, say, and spell break; then read its first expression.",
+        "ko": "break를 듣고 말하고 철자를 말한 뒤 첫 표현을 읽으세요."
+      },
+      "answers": [
+        "break"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 132,
+      "kind": "speaking"
+    }
+  ],
+  "presentation": {
+    "hero": {
+      "title": {
+        "en": "Commonly Confused Terms",
+        "ko": "혼동하기 쉬운 단어"
+      },
+      "intro": {
+        "en": "Choose the correct spelling by checking both sound and meaning.",
+        "ko": "소리와 뜻을 함께 확인하여 혼동하기 쉬운 철자를 고르세요."
+      }
+    },
+    "weeklyPlan": [
+      {
+        "en": "Read and hear the core words",
+        "ko": "기본 단어를 읽고 들어요"
+      },
+      {
+        "en": "Mark the unit spelling pattern",
+        "ko": "단원의 철자 규칙을 표시해요"
+      },
+      {
+        "en": "Study extension or review words",
+        "ko": "확장 또는 복습 단어를 배워요"
+      },
+      {
+        "en": "Spell each word aloud",
+        "ko": "각 단어의 철자를 소리 내어 말해요"
+      },
+      {
+        "en": "Complete source-based activities",
+        "ko": "교과서 기반 활동을 완료해요"
+      }
+    ]
+  }
+}

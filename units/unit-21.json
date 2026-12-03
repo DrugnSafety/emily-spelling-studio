@@ -1,0 +1,2701 @@
+{
+  "id": "unit-21",
+  "number": 21,
+  "title": {
+    "en": "Unit 21 Word Study",
+    "ko": "21단원 단어 학습"
+  },
+  "topic": {
+    "en": "Endings: -en, -ize",
+    "ko": "어미 -en, -ize"
+  },
+  "overview": {
+    "en": "Use -en for becoming or causing, and -ize for causing, combining, or engaging.",
+    "ko": "-en과 -ize의 뜻을 이해하고 기본 단어에 정확히 붙이세요."
+  },
+  "sourcePages": [
+    116,
+    117,
+    118,
+    119,
+    120,
+    121
+  ],
+  "sourcePdfPages": [
+    119,
+    120,
+    121,
+    122,
+    123,
+    124
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u21r2",
+    "status": "publisher-metadata-crosschecked",
+    "note": {
+      "en": "Publisher metadata is a cross-check; textbook OCR is the source for core order and core sentences.",
+      "ko": "출판사 메타데이터는 교차 확인용이며 기본 단어 순서와 문장은 교과서 OCR을 따릅니다."
+    }
+  },
+  "words": [
+    {
+      "id": "given",
+      "word": "given",
+      "core": true,
+      "meaning": {
+        "en": "past participle of give; provided or handed to someone",
+        "ko": "give의 과거분사; 주어진"
+      },
+      "ipa": "/ˈɡɪvən/",
+      "stress": "GIV-en",
+      "partOfSpeech": {
+        "en": "verb (past participle)",
+        "ko": "동사 (과거분사)"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Have you given the dog a treat?",
+          "ko": "개에게 간식을 주었나요?",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "Each student was given a map.",
+          "ko": "학생마다 지도 한 장을 받았습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Given enough time, we can finish the puzzle.",
+          "ko": "시간이 충분히 주어지면 우리는 퍼즐을 끝낼 수 있습니다.",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "id": "frighten",
+      "word": "frighten",
+      "core": true,
+      "meaning": {
+        "en": "to make someone or something feel afraid",
+        "ko": "누군가나 동물을 겁먹게 하다"
+      },
+      "ipa": "/ˈfraɪtən/",
+      "stress": "FRIGHT-en",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Storms frighten some pets.",
+          "ko": "폭풍은 어떤 반려동물들을 겁먹게 한다.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "Sudden thunder can frighten young children.",
+          "ko": "갑작스러운 천둥은 어린아이들을 겁먹게 할 수 있습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Please do not frighten the birds away.",
+          "ko": "새들을 놀라게 해서 쫓아내지 마세요.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/frighten-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Storms frighten some children.",
+        "ko": "폭풍은 어떤 아이들을 밝힙니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/frighten-context-g5.mp3",
+        "audioText": "Storms frighten some children.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "specialize",
+      "word": "specialize",
+      "core": true,
+      "meaning": {
+        "en": "to focus on one particular area of work or study",
+        "ko": "특정한 일이나 학문 분야를 전문으로 하다"
+      },
+      "ipa": "/ˈspeʃəˌlaɪz/",
+      "stress": "SPE-cial-ize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We specialize in finding treasure.",
+          "ko": "우리는 보물 찾기를 전문으로 한다.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "This doctor specializes in children's health.",
+          "ko": "이 의사는 어린이 건강을 전문으로 합니다.",
+          "source": "original"
+        },
+        {
+          "en": "The shop specializes in handmade toys.",
+          "ko": "그 가게는 수제 장난감을 전문으로 판매합니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/specialize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "We specialize in finding treasure.",
+        "ko": "우리는 보물 찾기를 전문으로 한다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/specialize-context-g5.mp3",
+        "audioText": "We specialize in finding treasure.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "organize",
+      "word": "organize",
+      "core": true,
+      "meaning": {
+        "en": "to arrange things in a clear or useful order",
+        "ko": "물건이나 일을 알기 쉽고 유용한 순서로 정리하다"
+      },
+      "ipa": "/ˈɔːrɡəˌnaɪz/",
+      "stress": "OR-ga-nize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I would like to organize my books.",
+          "ko": "나는 내 책들을 정리하고 싶다.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "Organize the books by subject.",
+          "ko": "책을 주제별로 정리하세요.",
+          "source": "original"
+        },
+        {
+          "en": "Our class will organize a food drive.",
+          "ko": "우리 반은 식품 기부 행사를 준비할 것입니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/organize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I would like to organize my books.",
+        "ko": "나는 내 책들을 정리하고 싶다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/organize-context-g5.mp3",
+        "audioText": "I would like to organize my books.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "shaken",
+      "word": "shaken",
+      "core": true,
+      "meaning": {
+        "en": "moved quickly back and forth; emotionally upset",
+        "ko": "흔들린; 충격을 받은"
+      },
+      "ipa": "/ˈʃeɪkən/",
+      "stress": "SHAK-en",
+      "partOfSpeech": {
+        "en": "verb (past participle)",
+        "ko": "동사 (과거분사)"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The boxes were shaken on the truck.",
+          "ko": "상자들이 트럭 위에서 흔들렸다.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "The bottle must be shaken before use.",
+          "ko": "그 병은 사용하기 전에 흔들어야 합니다.",
+          "source": "original"
+        },
+        {
+          "en": "He felt shaken after the close call.",
+          "ko": "그는 아슬아슬한 일을 겪은 뒤 충격을 받았습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/shaken-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Sonia was a bit shaken by the news.",
+        "ko": "Sonia는 뉴스에 의해 조금 동요되었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/shaken-context-g5.mp3",
+        "audioText": "Sonia was a bit shaken by the news.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "fertilize",
+      "word": "fertilize",
+      "core": true,
+      "meaning": {
+        "en": "to add nutrients to soil or plants so they grow better",
+        "ko": "식물이 잘 자라도록 흙이나 식물에 영양분을 주다"
+      },
+      "ipa": "/ˈfɝːtəˌlaɪz/",
+      "stress": "FER-ti-lize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Fish bones can fertilize soil.",
+          "ko": "생선 뼈는 흙에 영양분을 줄 수 있다.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "Compost can fertilize garden soil.",
+          "ko": "퇴비는 정원 흙에 영양분을 줄 수 있습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Farmers fertilize the fields in spring.",
+          "ko": "농부들은 봄에 밭에 비료를 줍니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/fertilize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Fish bones can fertilize soil.",
+        "ko": "생선 뼈는 흙에 영양분을 줄 수 있다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/fertilize-context-g5.mp3",
+        "audioText": "Fish bones can fertilize soil.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "awaken",
+      "word": "awaken",
+      "core": true,
+      "meaning": {
+        "en": "to wake up or cause someone to wake up",
+        "ko": "잠에서 깨다 또는 누군가를 깨우다"
+      },
+      "ipa": "/əˈweɪkən/",
+      "stress": "a-WAK-en",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Don’t awaken the baby.",
+          "ko": "아기를 깨우지 마세요.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "Birdsong may awaken us at sunrise.",
+          "ko": "새소리가 해 뜰 때 우리를 깨울 수 있습니다.",
+          "source": "original"
+        },
+        {
+          "en": "She awakened from a deep sleep.",
+          "ko": "그녀는 깊은 잠에서 깨어났습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/awaken-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Grandmother will awaken at ten.",
+        "ko": "할머니는 10에서 awaken 할 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/awaken-context-g5.mp3",
+        "audioText": "Grandmother will awaken at ten.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "realize",
+      "word": "realize",
+      "core": true,
+      "meaning": {
+        "en": "to understand or become aware of something",
+        "ko": "무언가를 깨닫거나 알아차리다"
+      },
+      "ipa": "/ˈriːəˌlaɪz/",
+      "stress": "RE-al-ize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I did not realize it was so late.",
+          "ko": "나는 그렇게 늦은 줄 몰랐다.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "I did not realize the door was open.",
+          "ko": "나는 문이 열려 있는 줄 몰랐습니다.",
+          "source": "original"
+        },
+        {
+          "en": "She realized that her answer was correct.",
+          "ko": "그녀는 자신의 답이 맞다는 것을 깨달았습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/realize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I did not realize that Tara was here.",
+        "ko": "타라가 여기에 있었다는 것을 깨닫지 못했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/realize-context-g5.mp3",
+        "audioText": "I did not realize that Tara was here.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "loosen",
+      "word": "loosen",
+      "core": true,
+      "meaning": {
+        "en": "to make something less tight or firmly fixed",
+        "ko": "단단히 조이거나 고정된 것을 느슨하게 하다"
+      },
+      "ipa": "/ˈluːsən/",
+      "stress": "LOOS-en",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "You can loosen your boot laces.",
+          "ko": "부츠 끈을 느슨하게 할 수 있다.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "Loosen the knot before pulling the rope.",
+          "ko": "밧줄을 당기기 전에 매듭을 푸세요.",
+          "source": "original"
+        },
+        {
+          "en": "He loosened his boot laces.",
+          "ko": "그는 부츠 끈을 느슨하게 풀었습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/loosen-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "We can loosen your boot laces.",
+        "ko": "우리는 당신의 시동 레이스를 풀 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/loosen-context-g5.mp3",
+        "audioText": "We can loosen your boot laces.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "summarize",
+      "word": "summarize",
+      "core": true,
+      "meaning": {
+        "en": "to state the main points briefly",
+        "ko": "중요한 내용을 짧게 요약하다"
+      },
+      "ipa": "/ˈsʌməˌraɪz/",
+      "stress": "SUM-ma-rize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I will summarize my long message.",
+          "ko": "나는 긴 메시지를 요약할 것이다.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "Summarize the story in three sentences.",
+          "ko": "이야기를 세 문장으로 요약하세요.",
+          "source": "original"
+        },
+        {
+          "en": "The final paragraph summarizes the main idea.",
+          "ko": "마지막 문단은 중심 생각을 요약합니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/summarize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I will summarize my long message.",
+        "ko": "나는 긴 메시지를 요약할 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/summarize-context-g5.mp3",
+        "audioText": "I will summarize my long message.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "criticize",
+      "word": "criticize",
+      "core": true,
+      "meaning": {
+        "en": "to point out faults or express disapproval",
+        "ko": "잘못을 지적하거나 반대 의견을 나타내다, 비판하다"
+      },
+      "ipa": "/ˈkrɪtəˌsaɪz/",
+      "stress": "CRIT-i-cize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I must criticize that TV ad.",
+          "ko": "나는 그 텔레비전 광고를 비판해야 한다.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "It is fair to criticize an unsafe rule.",
+          "ko": "안전하지 않은 규칙을 비판하는 것은 정당합니다.",
+          "source": "original"
+        },
+        {
+          "en": "Do not criticize someone without listening first.",
+          "ko": "먼저 듣지도 않고 누군가를 비판하지 마세요.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/criticize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I must criticize that TV ad.",
+        "ko": "나는 그 텔레비전 광고를 비판해야 한다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/criticize-context-g5.mp3",
+        "audioText": "I must criticize that TV ad.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "forgotten",
+      "word": "forgotten",
+      "core": true,
+      "meaning": {
+        "en": "not remembered; past participle of forget",
+        "ko": "잊힌; forget의 과거분사"
+      },
+      "ipa": "/fərˈɡɑːtən/",
+      "stress": "for-GOT-ten",
+      "partOfSpeech": {
+        "en": "verb (past participle)",
+        "ko": "동사 (과거분사)"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We have not forgotten your birthday.",
+          "ko": "우리는 네 생일을 잊지 않았다.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "I have forgotten where I put my keys.",
+          "ko": "나는 열쇠를 어디에 두었는지 잊었습니다.",
+          "source": "original"
+        },
+        {
+          "en": "The forgotten toy was found under the bed.",
+          "ko": "잊고 있던 장난감이 침대 밑에서 발견되었습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/forgotten-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "We have not forgotten your birthday.",
+        "ko": "우리는 네 생일을 잊지 않았다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/forgotten-context-g5.mp3",
+        "audioText": "We have not forgotten your birthday.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "modernize",
+      "word": "modernize",
+      "core": true,
+      "meaning": {
+        "en": "to update something with modern methods or equipment",
+        "ko": "현대적인 방법이나 장비를 사용하도록 개선하다, 현대화하다"
+      },
+      "ipa": "/ˈmɑːdərˌnaɪz/",
+      "stress": "MOD-ern-ize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The city will modernize its railway.",
+          "ko": "도시는 철도를 현대화할 것이다.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "The city plans to modernize its train system.",
+          "ko": "그 도시는 철도 체계를 현대화할 계획입니다.",
+          "source": "original"
+        },
+        {
+          "en": "New computers will modernize the library.",
+          "ko": "새 컴퓨터들이 도서관을 현대화할 것입니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/modernize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The city will modernize its railway.",
+        "ko": "도시는 철도를 현대화할 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/modernize-context-g5.mp3",
+        "audioText": "The city will modernize its railway.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "stolen",
+      "word": "stolen",
+      "core": true,
+      "meaning": {
+        "en": "taken without permission; past participle of steal",
+        "ko": "허락 없이 가져간, 도난당한; steal의 과거분사"
+      },
+      "ipa": "/ˈstoʊlən/",
+      "stress": "STOL-en",
+      "partOfSpeech": {
+        "en": "verb (past participle)",
+        "ko": "동사 (과거분사)"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A famous painting was stolen.",
+          "ko": "유명한 그림이 도난당했다.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "The police recovered the stolen bicycle.",
+          "ko": "경찰은 도난당한 자전거를 되찾았습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Someone had stolen the painting from the gallery.",
+          "ko": "누군가가 미술관에서 그림을 훔쳐 갔습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/stolen-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "A famous painting was stolen.",
+        "ko": "유명한 그림이 도난당했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/stolen-context-g5.mp3",
+        "audioText": "A famous painting was stolen.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "generalize",
+      "word": "generalize",
+      "core": true,
+      "meaning": {
+        "en": "to make a broad statement from limited examples",
+        "ko": "제한된 사례를 바탕으로 넓은 결론을 내리다, 일반화하다"
+      },
+      "ipa": "/ˈdʒenərəˌlaɪz/",
+      "stress": "GEN-er-al-ize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "What can we generalize about cats?",
+          "ko": "고양이에 대해 무엇을 일반화할 수 있을까?",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "Do not generalize about everyone from one example.",
+          "ko": "한 가지 사례만 보고 모든 사람을 일반화하지 마세요.",
+          "source": "original"
+        },
+        {
+          "en": "We can generalize that plants need water.",
+          "ko": "우리는 식물에 물이 필요하다고 일반화할 수 있습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/generalize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Do not generalize about people.",
+        "ko": "사람들에 대해 일반화하지 마십시오.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/generalize-context-g5.mp3",
+        "audioText": "Do not generalize about people.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "memorize",
+      "word": "memorize",
+      "core": true,
+      "meaning": {
+        "en": "to learn something so it can be remembered exactly",
+        "ko": "정확히 기억할 수 있도록 외우다, 암기하다"
+      },
+      "ipa": "/ˈmeməˌraɪz/",
+      "stress": "MEM-o-rize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The class will memorize a poem.",
+          "ko": "학급은 시 한 편을 암기할 것이다.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "We will memorize the first verse of the poem.",
+          "ko": "우리는 그 시의 첫 연을 암기할 것입니다.",
+          "source": "original"
+        },
+        {
+          "en": "A song can help you memorize new words.",
+          "ko": "노래는 새 단어를 외우는 데 도움이 될 수 있습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/memorize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Dan will memorize this long poem.",
+        "ko": "단은이 긴시를 memorize합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/memorize-context-g5.mp3",
+        "audioText": "Dan will memorize this long poem.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "frozen",
+      "word": "frozen",
+      "core": true,
+      "meaning": {
+        "en": "changed into ice or made very cold",
+        "ko": "얼어붙은 또는 냉동된"
+      },
+      "ipa": "/ˈfroʊzən/",
+      "stress": "FROZ-en",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Is the lake frozen yet?",
+          "ko": "호수가 벌써 얼었나요?",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "The pond was frozen after the cold night.",
+          "ko": "추운 밤이 지나자 연못이 얼어붙었습니다.",
+          "source": "original"
+        },
+        {
+          "en": "We used frozen berries in the smoothie.",
+          "ko": "우리는 스무디에 냉동 베리를 사용했습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/frozen-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "A frozen lemonade would taste good.",
+        "ko": "언 레몬이드는 맛있을 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/frozen-context-g5.mp3",
+        "audioText": "A frozen lemonade would taste good.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "civilize",
+      "word": "civilize",
+      "core": true,
+      "meaning": {
+        "en": "to develop an organized society or teach accepted social behavior",
+        "ko": "사회를 조직적으로 발전시키거나 사회적 행동을 가르치다, 문명화하다"
+      },
+      "ipa": "/ˈsɪvəˌlaɪz/",
+      "stress": "CIV-i-lize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The book aimed to civilize society.",
+          "ko": "그 책은 사회를 문명화하려 했다.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "Ancient laws helped civilize growing cities.",
+          "ko": "고대의 법은 성장하는 도시가 문명 사회로 발전하는 데 도움이 되었습니다.",
+          "source": "original"
+        },
+        {
+          "en": "The novel questions one group's attempt to civilize another.",
+          "ko": "그 소설은 한 집단이 다른 집단을 문명화하려는 시도에 의문을 제기합니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/civilize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "One cannot civilize some animals.",
+        "ko": "어떤 동물을 문명 할 수 없습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/civilize-context-g5.mp3",
+        "audioText": "One cannot civilize some animals.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "flatten",
+      "word": "flatten",
+      "core": true,
+      "meaning": {
+        "en": "to make something flat",
+        "ko": "무언가를 평평하게 하다"
+      },
+      "ipa": "/ˈflætən/",
+      "stress": "FLAT-ten",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The baker will flatten the dough.",
+          "ko": "제빵사는 반죽을 평평하게 펼 것이다.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "Use a rolling pin to flatten the dough.",
+          "ko": "밀대로 반죽을 평평하게 펴세요.",
+          "source": "original"
+        },
+        {
+          "en": "We flattened the cardboard box for recycling.",
+          "ko": "우리는 재활용하려고 판지 상자를 납작하게 만들었습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/flatten-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The baker will flatten the dough.",
+        "ko": "제빵사는 반죽을 평평하게 펼 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/flatten-context-g5.mp3",
+        "audioText": "The baker will flatten the dough.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "straighten",
+      "word": "straighten",
+      "core": true,
+      "meaning": {
+        "en": "to make something straight or tidy",
+        "ko": "무언가를 곧게 하거나 정돈하다"
+      },
+      "ipa": "/ˈstreɪtən/",
+      "stress": "STRAIGHT-en",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Let’s straighten this row of chairs.",
+          "ko": "이 의자 줄을 곧게 맞추자.",
+          "source": "textbook",
+          "sourcePage": 116
+        },
+        {
+          "en": "Please straighten the row of chairs.",
+          "ko": "의자 줄을 곧게 맞춰 주세요.",
+          "source": "original"
+        },
+        {
+          "en": "She straightened the picture on the wall.",
+          "ko": "그녀는 벽의 그림을 똑바로 맞췄습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/straighten-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Robin will straighten the books.",
+        "ko": "Robin은 책을 읽을 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/straighten-context-g5.mp3",
+        "audioText": "Robin will straighten the books.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "blacken",
+      "word": "blacken",
+      "core": false,
+      "meaning": {
+        "en": "to make or become black",
+        "ko": "검게 만들거나 검게 변하다"
+      },
+      "ipa": "/ˈblækən/",
+      "stress": "BLACK-en",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The polish will blacken her shoes.",
+          "ko": "광택제가 그녀의 구두를 검게 만들 것이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Smoke can blacken a white ceiling.",
+          "ko": "연기는 하얀 천장을 검게 만들 수 있습니다.",
+          "source": "original"
+        },
+        {
+          "en": "The silver began to blacken over time.",
+          "ko": "은은 시간이 지나면서 검게 변하기 시작했습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/blacken-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The polish will blacken her shoes.",
+        "ko": "광택제가 그녀의 구두를 검게 만들 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/blacken-context-g5.mp3",
+        "audioText": "The polish will blacken her shoes.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "dampen",
+      "word": "dampen",
+      "core": false,
+      "meaning": {
+        "en": "to make something slightly wet",
+        "ko": "무언가를 약간 축축하게 하다"
+      },
+      "ipa": "/ˈdæmpən/",
+      "stress": "DAMP-en",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Dampen that cloth before you clean up.",
+          "ko": "청소하기 전에 그 천을 축축하게 하세요.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Dampen the cloth before wiping the table.",
+          "ko": "탁자를 닦기 전에 천을 축축하게 하세요.",
+          "source": "original"
+        },
+        {
+          "en": "A light rain dampened the ground.",
+          "ko": "가벼운 비가 땅을 축축하게 했습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dampen-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Dampen that cloth before you clean up.",
+        "ko": "청소하기 전에 그 천을 축축하게 하세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dampen-context-g5.mp3",
+        "audioText": "Dampen that cloth before you clean up.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "harden",
+      "word": "harden",
+      "core": false,
+      "meaning": {
+        "en": "to make or become hard",
+        "ko": "단단하게 만들거나 굳다"
+      },
+      "ipa": "/ˈhɑːrdən/",
+      "stress": "HARD-en",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The clay will harden in the oven.",
+          "ko": "점토는 오븐에서 단단해질 것이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "The clay will harden in the oven.",
+          "ko": "점토는 오븐에서 단단하게 굳을 것입니다.",
+          "source": "original"
+        },
+        {
+          "en": "Cold air can harden wet soil.",
+          "ko": "찬 공기는 젖은 흙을 단단하게 만들 수 있습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/harden-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The clay will harden in the oven.",
+        "ko": "점토는 오븐에서 단단해질 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/harden-context-g5.mp3",
+        "audioText": "The clay will harden in the oven.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "soften",
+      "word": "soften",
+      "core": false,
+      "meaning": {
+        "en": "to make or become soft",
+        "ko": "부드럽게 만들거나 부드러워지다"
+      },
+      "ipa": "/ˈsɔːfən/",
+      "stress": "SOFT-en",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "If you leave butter out, it will soften.",
+          "ko": "버터를 밖에 두면 부드러워질 것이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Warm the butter to soften it.",
+          "ko": "버터를 부드럽게 하려면 따뜻하게 데우세요.",
+          "source": "original"
+        },
+        {
+          "en": "The rain softened the dry ground.",
+          "ko": "비가 마른 땅을 부드럽게 만들었습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/soften-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "If you leave butter out, it will soften.",
+        "ko": "버터를 밖에 두면 부드러워질 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/soften-context-g5.mp3",
+        "audioText": "If you leave butter out, it will soften.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "tighten",
+      "word": "tighten",
+      "core": false,
+      "meaning": {
+        "en": "to make something tighter or more firmly fixed",
+        "ko": "무언가를 더 팽팽하게 하거나 단단히 고정하다"
+      },
+      "ipa": "/ˈtaɪtən/",
+      "stress": "TIGHT-en",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "He had to tighten his shoelace.",
+          "ko": "그는 신발 끈을 조여야 했다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Tighten the screw with a screwdriver.",
+          "ko": "드라이버로 나사를 조이세요.",
+          "source": "original"
+        },
+        {
+          "en": "She tightened the straps on her backpack.",
+          "ko": "그녀는 배낭의 끈을 단단히 조였습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tighten-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "He had to tighten his shoelace.",
+        "ko": "그는 신발 끈을 조여야 했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tighten-context-g5.mp3",
+        "audioText": "He had to tighten his shoelace.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "categorize",
+      "word": "categorize",
+      "core": false,
+      "meaning": {
+        "en": "to place people or things into groups by shared features",
+        "ko": "공통된 특징에 따라 사람이나 사물을 분류하다"
+      },
+      "ipa": "/ˈkætəɡəˌraɪz/",
+      "stress": "CAT-e-go-rize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Can you categorize these animals?",
+          "ko": "이 동물들을 분류할 수 있나요?",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Categorize the animals by their habitats.",
+          "ko": "동물을 서식지에 따라 분류하세요.",
+          "source": "original"
+        },
+        {
+          "en": "The librarian categorized the books by topic.",
+          "ko": "사서는 책을 주제별로 분류했습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/categorize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Can you categorize these animals?",
+        "ko": "이 동물들을 분류할 수 있나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/categorize-context-g5.mp3",
+        "audioText": "Can you categorize these animals?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "mechanize",
+      "word": "mechanize",
+      "core": false,
+      "meaning": {
+        "en": "to use machines to do work previously done by people or animals",
+        "ko": "사람이나 동물이 하던 일을 기계가 하도록 바꾸다, 기계화하다"
+      },
+      "ipa": "/ˈmekəˌnaɪz/",
+      "stress": "MECH-a-nize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company will mechanize its work.",
+          "ko": "회사는 작업을 기계화할 것이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "The farm will mechanize its harvesting process.",
+          "ko": "그 농장은 수확 과정을 기계화할 것입니다.",
+          "source": "original"
+        },
+        {
+          "en": "Machines helped mechanize the factory.",
+          "ko": "기계들이 공장을 기계화하는 데 도움이 되었습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mechanize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The company will mechanize its work.",
+        "ko": "회사는 작업을 기계화할 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mechanize-context-g5.mp3",
+        "audioText": "The company will mechanize its work.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "capitalization",
+      "word": "capitalization",
+      "core": false,
+      "meaning": {
+        "en": "the use of capital letters in writing",
+        "ko": "글에서 대문자를 사용하는 것, 대문자 표기"
+      },
+      "ipa": "/ˌkæpətələˈzeɪʃən/",
+      "stress": "cap-i-tal-i-ZA-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 14,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 10,
+            "end": 12,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Use capitalization at the sentence's beginning.",
+          "ko": "문장 첫머리에는 대문자를 사용하세요.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Check the capitalization at the beginning of each sentence.",
+          "ko": "각 문장 첫머리의 대문자 표기를 확인하세요.",
+          "source": "original"
+        },
+        {
+          "en": "Names of cities require capitalization.",
+          "ko": "도시 이름은 대문자로 시작해야 합니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/capitalization-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Use capitalization at the sentence's beginning.",
+        "ko": "문장 첫머리에는 대문자를 사용하세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/capitalization-context-g5.mp3",
+        "audioText": "Use capitalization at the sentence's beginning.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "fertilizer",
+      "word": "fertilizer",
+      "core": false,
+      "meaning": {
+        "en": "a substance added to soil to help plants grow",
+        "ko": "식물이 잘 자라도록 흙에 넣는 물질, 비료"
+      },
+      "ipa": "/ˈfɝːtəˌlaɪzɚ/",
+      "stress": "FER-ti-li-zer",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The farmer spread fertilizer on the crops.",
+          "ko": "농부가 농작물에 비료를 뿌렸다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "The gardener spread fertilizer around the tomatoes.",
+          "ko": "정원사는 토마토 주위에 비료를 뿌렸습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Too much fertilizer can harm a plant.",
+          "ko": "비료를 너무 많이 주면 식물이 상할 수 있습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/fertilizer-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The farmer spread fertilizer on the crops.",
+        "ko": "농부가 농작물에 비료를 뿌렸다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/fertilizer-context-g5.mp3",
+        "audioText": "The farmer spread fertilizer on the crops.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "nationalize",
+      "word": "nationalize",
+      "core": false,
+      "meaning": {
+        "en": "to bring a business or industry under national government control",
+        "ko": "기업이나 산업을 국가의 관리 아래 두다, 국유화하다"
+      },
+      "ipa": "/ˈnæʃənəˌlaɪz/",
+      "stress": "NA-tion-al-ize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 11,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "They will vote to nationalize the new law.",
+          "ko": "그들은 새 법에 따라 국유화할지를 투표할 것이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "The government voted to nationalize the railway.",
+          "ko": "정부는 철도를 국유화하기로 표결했습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Some countries nationalize important energy companies.",
+          "ko": "일부 국가는 중요한 에너지 회사를 국유화합니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/nationalize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "They will vote to nationalize the new law.",
+        "ko": "그들은 새 법에 따라 국유화할지를 투표할 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/nationalize-context-g5.mp3",
+        "audioText": "They will vote to nationalize the new law.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "quicken",
+      "word": "quicken",
+      "core": false,
+      "meaning": {
+        "en": "to make something faster or become faster",
+        "ko": "더 빠르게 하거나 더 빨라지다"
+      },
+      "ipa": "/ˈkwɪkən/",
+      "stress": "QUICK-en",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Grease will quicken those gears.",
+          "ko": "기름을 치면 그 톱니바퀴들이 더 빨리 움직일 것이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "The music began to quicken its pace.",
+          "ko": "음악의 박자가 빨라지기 시작했습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Her steps quickened when the rain started.",
+          "ko": "비가 내리기 시작하자 그녀의 걸음이 빨라졌습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/quicken-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Grease will quicken those gears.",
+        "ko": "기름을 치면 그 톱니바퀴들이 더 빨리 움직일 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/quicken-context-g5.mp3",
+        "audioText": "Grease will quicken those gears.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "strengthen",
+      "word": "strengthen",
+      "core": false,
+      "meaning": {
+        "en": "to make someone or something stronger",
+        "ko": "누군가나 무언가를 더 강하거나 튼튼하게 하다"
+      },
+      "ipa": "/ˈstreŋθən/",
+      "stress": "STRENGTH-en",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I used glue to strengthen the dollhouse.",
+          "ko": "나는 인형의 집을 튼튼하게 하려고 풀을 사용했다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Regular exercise can strengthen your muscles.",
+          "ko": "규칙적인 운동은 근육을 강화할 수 있습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Workers added beams to strengthen the bridge.",
+          "ko": "작업자들은 다리를 튼튼하게 하려고 들보를 추가했습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/strengthen-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I used glue to strengthen the dollhouse.",
+        "ko": "나는 인형의 집을 튼튼하게 하려고 풀을 사용했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/strengthen-context-g5.mp3",
+        "audioText": "I used glue to strengthen the dollhouse.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "dramatize",
+      "word": "dramatize",
+      "core": false,
+      "meaning": {
+        "en": "to turn a story into a play or present an event dramatically",
+        "ko": "이야기를 극으로 만들거나 사건을 극적으로 표현하다"
+      },
+      "ipa": "/ˈdræməˌtaɪz/",
+      "stress": "DRAM-a-tize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The theatre group will dramatize that story.",
+          "ko": "극단은 그 이야기를 극으로 만들 것이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "The class will dramatize a folktale.",
+          "ko": "학급은 전래 동화를 연극으로 만들 것입니다.",
+          "source": "original"
+        },
+        {
+          "en": "The documentary does not dramatize the accident.",
+          "ko": "그 다큐멘터리는 사고를 과장하여 극적으로 표현하지 않습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dramatize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The theatre group will dramatize that story.",
+        "ko": "극단은 그 이야기를 극으로 만들 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dramatize-context-g5.mp3",
+        "audioText": "The theatre group will dramatize that story.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "broaden",
+      "word": "broaden",
+      "core": false,
+      "meaning": {
+        "en": "to make something wider or more varied",
+        "ko": "무언가를 더 넓거나 다양하게 하다"
+      },
+      "ipa": "/ˈbrɔːdən/",
+      "stress": "BROAD-en",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Workers will broaden that road.",
+          "ko": "작업자들이 그 도로를 넓힐 것이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Travel can broaden your understanding of the world.",
+          "ko": "여행은 세상에 대한 이해를 넓힐 수 있습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Workers will broaden the narrow road.",
+          "ko": "작업자들은 좁은 도로를 넓힐 것입니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/broaden-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Workers will broaden that road.",
+        "ko": "작업자들이 그 도로를 넓힐 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/broaden-context-g5.mp3",
+        "audioText": "Workers will broaden that road.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "colonize",
+      "word": "colonize",
+      "core": false,
+      "meaning": {
+        "en": "to establish a colony or settle and grow as a group in a place",
+        "ko": "식민지를 세우거나 한 장소에 집단으로 자리 잡고 번식하다"
+      },
+      "ipa": "/ˈkɑːləˌnaɪz/",
+      "stress": "COL-o-nize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Insects will soon colonize the new pond.",
+          "ko": "곤충들이 곧 새 연못에 자리 잡을 것이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "The empire tried to colonize distant islands.",
+          "ko": "그 제국은 먼 섬들에 식민지를 세우려 했습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Tiny plants can colonize bare rock.",
+          "ko": "작은 식물들이 맨바위에 집단으로 자리 잡을 수 있습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/colonize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Insects will soon colonize the new pond.",
+        "ko": "곤충들이 곧 새 연못에 자리 잡을 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/colonize-context-g5.mp3",
+        "audioText": "Insects will soon colonize the new pond.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "plagiarize",
+      "word": "plagiarize",
+      "core": false,
+      "meaning": {
+        "en": "to copy another person's work and claim it as one's own",
+        "ko": "다른 사람의 작품을 베껴 자기 것처럼 제시하다, 표절하다"
+      },
+      "ipa": "/ˈpleɪdʒəˌraɪz/",
+      "stress": "PLA-gia-rize",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do not plagiarize others' work.",
+          "ko": "다른 사람의 작품을 표절하지 마세요.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Never plagiarize sentences from a website.",
+          "ko": "웹사이트의 문장을 절대 표절하지 마세요.",
+          "source": "original"
+        },
+        {
+          "en": "Students must cite sources so they do not plagiarize.",
+          "ko": "학생들은 표절하지 않도록 출처를 밝혀야 합니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/plagiarize-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Do not plagiarize others' work.",
+        "ko": "다른 사람의 작품을 표절하지 마세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/plagiarize-context-g5.mp3",
+        "audioText": "Do not plagiarize others' work.",
+        "source": "publisher-online"
+      }
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "title": {
+        "en": "Endings: -en, -ize",
+        "ko": "어미 -en, -ize"
+      },
+      "body": {
+        "en": "Use -en for becoming or causing, and -ize for causing, combining, or engaging.",
+        "ko": "-en과 -ize의 뜻을 이해하고 기본 단어에 정확히 붙이세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Hear, inspect, then spell",
+        "ko": "듣고, 살피고, 철자를 말해요"
+      },
+      "body": {
+        "en": "Say the word slowly, locate the target pattern, and spell the whole word.",
+        "ko": "단어를 천천히 말하고 목표 규칙을 찾은 뒤 전체 철자를 말하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Use meaning to confirm spelling",
+        "ko": "뜻으로 철자를 확인해요"
+      },
+      "body": {
+        "en": "Read the complete sentence before choosing a spelling.",
+        "ko": "철자를 고르기 전에 전체 문장을 읽으세요."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "activity-1",
+      "section": {
+        "en": "Activity 1",
+        "ko": "활동 1"
+      },
+      "prompt": {
+        "en": "Sort and spell these words: given, frighten, specialize.",
+        "ko": "다음 단어를 분류하고 철자를 말하세요: given, frighten, specialize."
+      },
+      "answers": [
+        "given",
+        "frighten",
+        "specialize"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 116,
+      "kind": "sort"
+    },
+    {
+      "id": "activity-2",
+      "section": {
+        "en": "Activity 2",
+        "ko": "활동 2"
+      },
+      "prompt": {
+        "en": "Which spelling word means “to make someone or something feel afraid” ?",
+        "ko": "‘누군가나 동물을 겁먹게 하다’라는 뜻의 철자 단어는 무엇인가요?"
+      },
+      "answers": [
+        "frighten"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 116,
+      "kind": "fill"
+    },
+    {
+      "id": "activity-3",
+      "section": {
+        "en": "Activity 3",
+        "ko": "활동 3"
+      },
+      "prompt": {
+        "en": "Complete the sentence: We ___ in finding treasure.",
+        "ko": "문장을 완성하세요: 우리는 보물 찾기를 전문으로 한다."
+      },
+      "answers": [
+        "specialize"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 117,
+      "kind": "context"
+    },
+    {
+      "id": "activity-4",
+      "section": {
+        "en": "Activity 4",
+        "ko": "활동 4"
+      },
+      "prompt": {
+        "en": "Mark the Unit 21 spelling pattern in organize.",
+        "ko": "organize에서 21단원 철자 규칙 부분을 표시하세요."
+      },
+      "answers": [
+        "organize"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 117,
+      "kind": "pattern"
+    },
+    {
+      "id": "activity-5",
+      "section": {
+        "en": "Activity 5",
+        "ko": "활동 5"
+      },
+      "prompt": {
+        "en": "Listen, say, and spell shaken; then read its first expression.",
+        "ko": "shaken를 듣고 말하고 철자를 말한 뒤 첫 표현을 읽으세요."
+      },
+      "answers": [
+        "shaken"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 118,
+      "kind": "speaking"
+    },
+    {
+      "id": "activity-6",
+      "section": {
+        "en": "Activity 6",
+        "ko": "활동 6"
+      },
+      "prompt": {
+        "en": "Which spelling word means “to add nutrients to soil or plants so they grow better” ?",
+        "ko": "‘식물이 잘 자라도록 흙이나 식물에 영양분을 주다’라는 뜻의 철자 단어는 무엇인가요?"
+      },
+      "answers": [
+        "fertilize"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 118,
+      "kind": "fill"
+    },
+    {
+      "id": "activity-7",
+      "section": {
+        "en": "Activity 7",
+        "ko": "활동 7"
+      },
+      "prompt": {
+        "en": "Sort and spell these words: fertilize, awaken, realize, blacken.",
+        "ko": "다음 단어를 분류하고 철자를 말하세요: fertilize, awaken, realize, blacken."
+      },
+      "answers": [
+        "fertilize",
+        "awaken",
+        "realize",
+        "blacken"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 119,
+      "kind": "sort"
+    },
+    {
+      "id": "activity-8",
+      "section": {
+        "en": "Activity 8",
+        "ko": "활동 8"
+      },
+      "prompt": {
+        "en": "Complete the sentence: I did not ___ it was so late.",
+        "ko": "문장을 완성하세요: 나는 그렇게 늦은 줄 몰랐다."
+      },
+      "answers": [
+        "realize"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 119,
+      "kind": "context"
+    },
+    {
+      "id": "activity-9",
+      "section": {
+        "en": "Activity 9",
+        "ko": "활동 9"
+      },
+      "prompt": {
+        "en": "Mark the Unit 21 spelling pattern in blacken.",
+        "ko": "blacken에서 21단원 철자 규칙 부분을 표시하세요."
+      },
+      "answers": [
+        "blacken"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 120,
+      "kind": "pattern"
+    },
+    {
+      "id": "activity-10",
+      "section": {
+        "en": "Activity 10",
+        "ko": "활동 10"
+      },
+      "prompt": {
+        "en": "Listen, say, and spell dampen; then read its first expression.",
+        "ko": "dampen를 듣고 말하고 철자를 말한 뒤 첫 표현을 읽으세요."
+      },
+      "answers": [
+        "dampen"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 120,
+      "kind": "speaking"
+    }
+  ],
+  "presentation": {
+    "hero": {
+      "title": {
+        "en": "Endings: -en, -ize",
+        "ko": "어미 -en, -ize"
+      },
+      "intro": {
+        "en": "Use -en for becoming or causing, and -ize for causing, combining, or engaging.",
+        "ko": "-en과 -ize의 뜻을 이해하고 기본 단어에 정확히 붙이세요."
+      }
+    },
+    "weeklyPlan": [
+      {
+        "en": "Read and hear the core words",
+        "ko": "기본 단어를 읽고 들어요"
+      },
+      {
+        "en": "Mark the unit spelling pattern",
+        "ko": "단원의 철자 규칙을 표시해요"
+      },
+      {
+        "en": "Study extension or review words",
+        "ko": "확장 또는 복습 단어를 배워요"
+      },
+      {
+        "en": "Spell each word aloud",
+        "ko": "각 단어의 철자를 소리 내어 말해요"
+      },
+      {
+        "en": "Complete source-based activities",
+        "ko": "교과서 기반 활동을 완료해요"
+      }
+    ]
+  }
+}

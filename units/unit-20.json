@@ -1,0 +1,2646 @@
+{
+  "id": "unit-20",
+  "number": 20,
+  "title": {
+    "en": "Unit 20 Word Study",
+    "ko": "20단원 단어 학습"
+  },
+  "topic": {
+    "en": "Syllable Division Patterns",
+    "ko": "음절 나누기 규칙"
+  },
+  "overview": {
+    "en": "Divide VCV, VCCV, and VCCCV words at a useful vowel-consonant boundary.",
+    "ko": "VCV, VCCV, VCCCV 단어를 알맞은 모음·자음 경계에서 나누세요."
+  },
+  "sourcePages": [
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+  ],
+  "sourcePdfPages": [
+    113,
+    114,
+    115,
+    116,
+    117,
+    118
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u20r2",
+    "status": "publisher-metadata-crosschecked",
+    "note": {
+      "en": "Publisher metadata is a cross-check; textbook OCR is the source for core order and core sentences.",
+      "ko": "출판사 메타데이터는 교차 확인용이며 기본 단어 순서와 문장은 교과서 OCR을 따릅니다."
+    }
+  },
+  "words": [
+    {
+      "id": "petal",
+      "word": "petal",
+      "core": true,
+      "meaning": {
+        "en": "one colored part of a flower",
+        "ko": "꽃잎"
+      },
+      "ipa": "/ˈpet.əl/",
+      "stress": "ˈpet.əl",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The flower had just one petal left.",
+          "ko": "꽃에는 꽃잎이 하나만 남아 있었다.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "a pink petal",
+          "ko": "분홍색 꽃잎",
+          "source": "original"
+        },
+        {
+          "en": "a fallen petal",
+          "ko": "떨어진 꽃잎",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/petal-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The flower's petal was soft and scarlet.",
+        "ko": "꽃잎은 부드럽고 스카렛이었다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/petal-context-g5.mp3",
+        "audioText": "The flower's petal was soft and scarlet.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "minus",
+      "word": "minus",
+      "core": true,
+      "meaning": {
+        "en": "with a number taken away",
+        "ko": "~을 뺀"
+      },
+      "ipa": "/ˈmaɪ.nəs/",
+      "stress": "ˈmaɪ.nəs",
+      "partOfSpeech": {
+        "en": "preposition",
+        "ko": "전치사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "What is twenty minus six?",
+          "ko": "약 20분",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "ten minus two",
+          "ko": "10 빼기 2",
+          "source": "original"
+        },
+        {
+          "en": "five minus one",
+          "ko": "5 빼기 1",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/minus-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Ten minus seven equals three.",
+        "ko": "10 분 7 동등 3.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/minus-context-g5.mp3",
+        "audioText": "Ten minus seven equals three.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "proper",
+      "word": "proper",
+      "core": true,
+      "meaning": {
+        "en": "correct or suitable for a situation",
+        "ko": "올바른; 적절한"
+      },
+      "ipa": "/ˈprɑː.pɚ/",
+      "stress": "ˈprɑː.pɚ",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A proper noun names something specific.",
+          "ko": "특정한 noun 이름.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "proper clothing",
+          "ko": "적절한 옷차림",
+          "source": "original"
+        },
+        {
+          "en": "the proper way",
+          "ko": "올바른 방법",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/proper-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "It is proper to put your napkin on your lap.",
+        "ko": "당신의 무릎에 당신의 냅킨을 두는 것이 적당합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/proper-context-g5.mp3",
+        "audioText": "It is proper to put your napkin on your lap.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "pretend",
+      "word": "pretend",
+      "core": true,
+      "meaning": {
+        "en": "to act as if something were true",
+        "ko": "~인 척하다"
+      },
+      "ipa": "/prɪˈtend/",
+      "stress": "prɪˈtend",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I will not pretend to like this movie.",
+          "ko": "나는이 영화를 좋아하지 않을 것이다.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "pretend to sleep",
+          "ko": "자는 척하다",
+          "source": "original"
+        },
+        {
+          "en": "pretend to be a cat",
+          "ko": "고양이인 척하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pretend-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The little boys like to pretend they are lions.",
+        "ko": "어린 소년과 같은 그들은 병변입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pretend-context-g5.mp3",
+        "audioText": "The little boys like to pretend they are lions.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "disgust",
+      "word": "disgust",
+      "core": true,
+      "meaning": {
+        "en": "a strong feeling of dislike or sickness",
+        "ko": "역겨움"
+      },
+      "ipa": "/dɪsˈɡʌst/",
+      "stress": "dɪsˈɡʌst",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I sniffed the garbage with disgust.",
+          "ko": "나는 disgust로 쓰레기를 붓는다.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "a look of disgust",
+          "ko": "역겨워하는 표정",
+          "source": "original"
+        },
+        {
+          "en": "turn away in disgust",
+          "ko": "역겨워서 고개를 돌리다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/disgust-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The man looked at the rotten apple with disgust.",
+        "ko": "남자는 썩은 사과를 닮았다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/disgust-context-g5.mp3",
+        "audioText": "The man looked at the rotten apple with disgust.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "blizzard",
+      "word": "blizzard",
+      "core": true,
+      "meaning": {
+        "en": "a heavy snowstorm with strong wind",
+        "ko": "눈보라"
+      },
+      "ipa": "/ˈblɪz.ɚd/",
+      "stress": "ˈblɪz.ɚd",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The blizzard knocked out our power.",
+          "ko": "눈보라 때문에 전기가 끊겼다.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "a winter blizzard",
+          "ko": "겨울 눈보라",
+          "source": "original"
+        },
+        {
+          "en": "stay inside during a blizzard",
+          "ko": "눈보라가 치는 동안 실내에 머물다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/blizzard-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Because of the blizzard, we could not go outside.",
+        "ko": "blizzard 때문에, 우리는 밖에 갈 수 없습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/blizzard-context-g5.mp3",
+        "audioText": "Because of the blizzard, we could not go outside.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "inject",
+      "word": "inject",
+      "core": true,
+      "meaning": {
+        "en": "to force a liquid into something",
+        "ko": "주입하다"
+      },
+      "ipa": "/ɪnˈdʒekt/",
+      "stress": "ɪnˈdʒekt",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "He had to inject water into the tube.",
+          "ko": "그는 관으로 물을 주사했다.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "inject water into a tube",
+          "ko": "관에 물을 주입하다",
+          "source": "original"
+        },
+        {
+          "en": "inject medicine",
+          "ko": "약을 주사하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/inject-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "She spoke so quickly that I could not inject a word.",
+        "ko": "그녀는 내가 단어를 주사 할 수 없었다 그래서 빨리 말했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/inject-context-g5.mp3",
+        "audioText": "She spoke so quickly that I could not inject a word.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "subtract",
+      "word": "subtract",
+      "core": true,
+      "meaning": {
+        "en": "to take one number away from another",
+        "ko": "빼다"
+      },
+      "ipa": "/səbˈtrækt/",
+      "stress": "səbˈtrækt",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I had to subtract to get the answer.",
+          "ko": "답을 구하려면 빼기를 해야 했다.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "subtract three from ten",
+          "ko": "10에서 3을 빼다",
+          "source": "original"
+        },
+        {
+          "en": "subtract the cost",
+          "ko": "비용을 빼다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/subtract-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The sad story did subtract from our joyful moods.",
+        "ko": "슬픈 이야기는 우리의 즐거운 분위기에서 빼앗았습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/subtract-context-g5.mp3",
+        "audioText": "The sad story did subtract from our joyful moods.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "transform",
+      "word": "transform",
+      "core": true,
+      "meaning": {
+        "en": "to change greatly in form or appearance",
+        "ko": "변형시키다; 바꾸다"
+      },
+      "ipa": "/trænsˈfɔːrm/",
+      "stress": "trænsˈfɔːrm",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The tadpole will transform into a frog.",
+          "ko": "tadpole는 서리로 변환합니다.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "transform a room",
+          "ko": "방을 완전히 바꾸다",
+          "source": "original"
+        },
+        {
+          "en": "transform into a butterfly",
+          "ko": "나비로 변하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/transform-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Did the prince in the fairy tale transform into a frog?",
+        "ko": "동화의 왕자가 서리로 변신 했습니까?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/transform-context-g5.mp3",
+        "audioText": "Did the prince in the fairy tale transform into a frog?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "conflict",
+      "word": "conflict",
+      "core": true,
+      "meaning": {
+        "en": "a disagreement or struggle",
+        "ko": "갈등; 충돌"
+      },
+      "ipa": "/ˈkɑːn.flɪkt/",
+      "stress": "ˈkɑːn.flɪkt",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I tried to avoid conflict.",
+          "ko": "나는 갈등을 피하려고 했다.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "avoid conflict",
+          "ko": "갈등을 피하다",
+          "source": "original"
+        },
+        {
+          "en": "resolve a conflict",
+          "ko": "갈등을 해결하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/conflict-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "We resolve conflict by talking about our frustrations.",
+        "ko": "우리는 우리의 좌절에 대해 얘기하여 충돌을 해결합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/conflict-context-g5.mp3",
+        "audioText": "We resolve conflict by talking about our frustrations.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "basin",
+      "word": "basin",
+      "core": true,
+      "meaning": {
+        "en": "a wide container for water",
+        "ko": "대야; 물을 담는 그릇"
+      },
+      "ipa": "/ˈbeɪ.sən/",
+      "stress": "ˈbeɪ.sən",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "She poured water into the basin.",
+          "ko": "그녀는 분기에 물을 부어.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "a basin of water",
+          "ko": "물이 담긴 대야",
+          "source": "original"
+        },
+        {
+          "en": "fill the basin",
+          "ko": "대야를 채우다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/basin-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The woman washed her hands in a basin of water.",
+        "ko": "여자는 물의 분기에 그녀의 손을 씻었다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/basin-context-g5.mp3",
+        "audioText": "The woman washed her hands in a basin of water.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "vital",
+      "word": "vital",
+      "core": true,
+      "meaning": {
+        "en": "extremely important or necessary",
+        "ko": "매우 중요한; 필수적인"
+      },
+      "ipa": "/ˈvaɪ.t̬əl/",
+      "stress": "ˈvaɪ.t̬əl",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "It is vital to his recovery for him to rest.",
+          "ko": "그것은 그의 회복에 활력이 되.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "vital information",
+          "ko": "매우 중요한 정보",
+          "source": "original"
+        },
+        {
+          "en": "vital for survival",
+          "ko": "생존에 필수적인",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vital-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Your heart is a vital organ because it keeps you alive.",
+        "ko": "당신의 마음은 살아가기 때문에 중요한 기관입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vital-context-g5.mp3",
+        "audioText": "Your heart is a vital organ because it keeps you alive.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "razor",
+      "word": "razor",
+      "core": true,
+      "meaning": {
+        "en": "a tool with a sharp blade for shaving",
+        "ko": "면도기"
+      },
+      "ipa": "/ˈreɪ.zɚ/",
+      "stress": "ˈreɪ.zɚ",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The razor was very sharp.",
+          "ko": "면도기는 매우 날카롭다.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "an electric razor",
+          "ko": "전기 면도기",
+          "source": "original"
+        },
+        {
+          "en": "a sharp razor",
+          "ko": "날카로운 면도기",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/razor-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "My father uses a sharp razor to shave his face.",
+        "ko": "나의 아버지 uses a 날카로운 razor 에 shave 그의 얼굴.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/razor-context-g5.mp3",
+        "audioText": "My father uses a sharp razor to shave his face.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "liquid",
+      "word": "liquid",
+      "core": true,
+      "meaning": {
+        "en": "a substance that flows and takes its container's shape",
+        "ko": "액체"
+      },
+      "ipa": "/ˈlɪk.wɪd/",
+      "stress": "ˈlɪk.wɪd",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "When ice melts it becomes a liquid.",
+          "ko": "얼음이 액체가 될 때.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "a clear liquid",
+          "ko": "투명한 액체",
+          "source": "original"
+        },
+        {
+          "en": "pour the liquid",
+          "ko": "액체를 붓다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/liquid-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "When heated, metal can melt into a liquid.",
+        "ko": "가열될 때, 금속은 액체로 녹일 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/liquid-context-g5.mp3",
+        "audioText": "When heated, metal can melt into a liquid.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "climate",
+      "word": "climate",
+      "core": true,
+      "meaning": {
+        "en": "the usual weather in a place over many years",
+        "ko": "기후"
+      },
+      "ipa": "/ˈklaɪ.mət/",
+      "stress": "ˈklaɪ.mət",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The climate here is very mild.",
+          "ko": "여기에 기후는 매우 온화한.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "a warm climate",
+          "ko": "따뜻한 기후",
+          "source": "original"
+        },
+        {
+          "en": "a dry climate",
+          "ko": "건조한 기후",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/climate-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "That desert's climate is hot and dry.",
+        "ko": "그 사막의 기후는 뜨겁고 건조합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/climate-context-g5.mp3",
+        "audioText": "That desert's climate is hot and dry.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "standard",
+      "word": "standard",
+      "core": true,
+      "meaning": {
+        "en": "usual or accepted as a model",
+        "ko": "표준의; 일반적인"
+      },
+      "ipa": "/ˈstæn.dɚd/",
+      "stress": "ˈstæn.dɚd",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "What is the standard procedure?",
+          "ko": "표준 절차는 무엇입니까?",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "standard procedure",
+          "ko": "표준 절차",
+          "source": "original"
+        },
+        {
+          "en": "a standard size",
+          "ko": "표준 크기",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/standard-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The standard height of doorways is higher than it once was.",
+        "ko": "도어웨이의 표준 높이는 한 번보다 높다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/standard-context-g5.mp3",
+        "audioText": "The standard height of doorways is higher than it once was.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "instinct",
+      "word": "instinct",
+      "core": true,
+      "meaning": {
+        "en": "a natural way of behaving without being taught",
+        "ko": "본능"
+      },
+      "ipa": "/ˈɪn.stɪŋkt/",
+      "stress": "ˈɪn.stɪŋkt",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Our first instinct was to run away.",
+          "ko": "우리의 첫번째 instinct는 멀리 달리기 위하여 있었습니다.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "an animal's instinct",
+          "ko": "동물의 본능",
+          "source": "original"
+        },
+        {
+          "en": "trust your instinct",
+          "ko": "자신의 본능을 믿다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/instinct-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Monarch butterflies have an instinct to migrate.",
+        "ko": "Monarch 나비는 기질에 속합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/instinct-context-g5.mp3",
+        "audioText": "Monarch butterflies have an instinct to migrate.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "distract",
+      "word": "distract",
+      "core": true,
+      "meaning": {
+        "en": "to take attention away from something",
+        "ko": "주의를 분산시키다"
+      },
+      "ipa": "/dɪˈstrækt/",
+      "stress": "dɪˈstrækt",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Don’t distract me from my work.",
+          "ko": "내 일에서 나를 빼지 마십시오.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "distract the player",
+          "ko": "선수의 주의를 분산시키다",
+          "source": "original"
+        },
+        {
+          "en": "Please do not distract me.",
+          "ko": "제 주의를 분산시키지 마세요.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/distract-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The loud music will distract your studies.",
+        "ko": "큰 음악은 당신의 연구를 방해합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/distract-context-g5.mp3",
+        "audioText": "The loud music will distract your studies.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "imprint",
+      "word": "imprint",
+      "core": true,
+      "meaning": {
+        "en": "a mark made by pressing something onto a surface",
+        "ko": "찍힌 자국"
+      },
+      "ipa": "/ˈɪm.prɪnt/",
+      "stress": "ˈɪm.prɪnt",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "My thumb left an imprint in the clay.",
+          "ko": "나의 엄지는 찰흙에서 imprint를 떠났습니다.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "a footprint's imprint",
+          "ko": "발자국 자국",
+          "source": "original"
+        },
+        {
+          "en": "leave an imprint in clay",
+          "ko": "점토에 자국을 남기다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/imprint-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The girl's hand made an imprint when she pressed the clay.",
+        "ko": "여자의 손 만든 imprint 언제 그녀 pressed the clay.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/imprint-context-g5.mp3",
+        "audioText": "The girl's hand made an imprint when she pressed the clay.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "extra",
+      "word": "extra",
+      "core": true,
+      "meaning": {
+        "en": "more than the usual or needed amount",
+        "ko": "추가의; 여분의"
+      },
+      "ipa": "/ˈek.strə/",
+      "stress": "ˈek.strə",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Bring an extra pencil to the test.",
+          "ko": "시험에 추가 연필을 가져옵니다.",
+          "source": "textbook",
+          "sourcePage": 110
+        },
+        {
+          "en": "an extra pencil",
+          "ko": "여분의 연필",
+          "source": "original"
+        },
+        {
+          "en": "extra time",
+          "ko": "추가 시간",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/extra-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "He shared his extra apple with me.",
+        "ko": "그는 나에게 여분의 사과를 공유.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/extra-context-g5.mp3",
+        "audioText": "He shared his extra apple with me.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "solar",
+      "word": "solar",
+      "core": false,
+      "meaning": {
+        "en": "related to the sun",
+        "ko": "태양의"
+      },
+      "ipa": "/ˈsoʊ.lɚ/",
+      "stress": "ˈsoʊ.lɚ",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The solar panel gathers energy from the sun.",
+          "ko": "태양 전지판은 태양에서 에너지를 모입니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "solar energy",
+          "ko": "태양 에너지",
+          "source": "original"
+        },
+        {
+          "en": "a solar panel",
+          "ko": "태양 전지판",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/solar-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The solar panel gathers energy from the sun.",
+        "ko": "태양 전지판은 태양에서 에너지를 모입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/solar-context-g5.mp3",
+        "audioText": "The solar panel gathers energy from the sun.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "relish",
+      "word": "relish",
+      "core": false,
+      "meaning": {
+        "en": "to enjoy something very much",
+        "ko": "매우 즐기다"
+      },
+      "ipa": "/ˈrel.ɪʃ/",
+      "stress": "ˈrel.ɪʃ",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I ate my favorite chicken pasta with relish.",
+          "ko": "나는 내가 좋아하는 닭 파스타를 relish.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "relish a challenge",
+          "ko": "도전을 즐기다",
+          "source": "original"
+        },
+        {
+          "en": "relish every bite",
+          "ko": "한 입 한 입을 음미하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/relish-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I ate my favorite chicken pasta with relish.",
+        "ko": "나는 내가 좋아하는 닭 파스타를 relish.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/relish-context-g5.mp3",
+        "audioText": "I ate my favorite chicken pasta with relish.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "forbid",
+      "word": "forbid",
+      "core": false,
+      "meaning": {
+        "en": "to order someone not to do something",
+        "ko": "금지하다"
+      },
+      "ipa": "/fɚˈbɪd/",
+      "stress": "fɚˈbɪd",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I forbid you from speaking about the surprise.",
+          "ko": "나는 당신을 놀라움에 대해 말하기.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "forbid smoking",
+          "ko": "흡연을 금지하다",
+          "source": "original"
+        },
+        {
+          "en": "forbid entry",
+          "ko": "출입을 금지하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/forbid-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I forbid you from speaking about the surprise.",
+        "ko": "나는 당신을 놀라움에 대해 말하기.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/forbid-context-g5.mp3",
+        "audioText": "I forbid you from speaking about the surprise.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "laughter",
+      "word": "laughter",
+      "core": false,
+      "meaning": {
+        "en": "the sound or act of laughing",
+        "ko": "웃음"
+      },
+      "ipa": "/ˈlæf.tɚ/",
+      "stress": "ˈlæf.tɚ",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The joke produced much laughter.",
+          "ko": "농담은 많은 웃음을 생산했다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a burst of laughter",
+          "ko": "갑자기 터진 웃음",
+          "source": "original"
+        },
+        {
+          "en": "hear children's laughter",
+          "ko": "아이들의 웃음소리를 듣다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/laughter-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The joke produced much laughter.",
+        "ko": "농담은 많은 웃음을 생산했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/laughter-context-g5.mp3",
+        "audioText": "The joke produced much laughter.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "dolphin",
+      "word": "dolphin",
+      "core": false,
+      "meaning": {
+        "en": "a sea mammal with a long rounded mouth",
+        "ko": "돌고래"
+      },
+      "ipa": "/ˈdɑːl.fɪn/",
+      "stress": "ˈdɑːl.fɪn",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A dolphin leaped from the ocean waves.",
+          "ko": "바다 파도에서 도약하는 돌고래.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a playful dolphin",
+          "ko": "장난기 많은 돌고래",
+          "source": "original"
+        },
+        {
+          "en": "watch a dolphin swim",
+          "ko": "돌고래가 헤엄치는 것을 보다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dolphin-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "A dolphin leaped from the ocean waves.",
+        "ko": "바다 파도에서 도약하는 돌고래.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dolphin-context-g5.mp3",
+        "audioText": "A dolphin leaped from the ocean waves.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "malice",
+      "word": "malice",
+      "core": false,
+      "meaning": {
+        "en": "a wish to hurt someone",
+        "ko": "악의"
+      },
+      "ipa": "/ˈmæl.ɪs/",
+      "stress": "ˈmæl.ɪs",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The wicked queen smiled with malice as she planned revenge.",
+          "ko": "악의 여왕은 그녀가 계획 복수로 미소를 미소.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "speak without malice",
+          "ko": "악의 없이 말하다",
+          "source": "original"
+        },
+        {
+          "en": "an act of malice",
+          "ko": "악의적인 행동",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/malice-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The wicked queen smiled with malice as she planned revenge.",
+        "ko": "악의 여왕은 그녀가 계획 복수로 미소를 미소.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/malice-context-g5.mp3",
+        "audioText": "The wicked queen smiled with malice as she planned revenge.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "tranquil",
+      "word": "tranquil",
+      "core": false,
+      "meaning": {
+        "en": "calm and peaceful",
+        "ko": "고요한; 평온한"
+      },
+      "ipa": "/ˈtræŋ.kwəl/",
+      "stress": "ˈtræŋ.kwəl",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "No ripples spoiled the surface of the tranquil pool.",
+          "ko": "고요한 풀의 표면을 스포일 수 없습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a tranquil lake",
+          "ko": "고요한 호수",
+          "source": "original"
+        },
+        {
+          "en": "a tranquil morning",
+          "ko": "평온한 아침",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tranquil-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "No ripples spoiled the surface of the tranquil pool.",
+        "ko": "고요한 풀의 표면을 스포일 수 없습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tranquil-context-g5.mp3",
+        "audioText": "No ripples spoiled the surface of the tranquil pool.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "intact",
+      "word": "intact",
+      "core": false,
+      "meaning": {
+        "en": "complete and not damaged",
+        "ko": "온전한; 손상되지 않은"
+      },
+      "ipa": "/ɪnˈtækt/",
+      "stress": "ɪnˈtækt",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I can't believe that statue is intact after so many years.",
+          "ko": "나는 동상이 너무 많은 년 후에 부정확하다는 것을 믿을 수 없습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "The egg is intact.",
+          "ko": "알은 깨지지 않았어요.",
+          "source": "original"
+        },
+        {
+          "en": "keep the model intact",
+          "ko": "모형을 온전하게 유지하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/intact-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I can't believe that statue is intact after so many years.",
+        "ko": "나는 동상이 너무 많은 년 후에 부정확하다는 것을 믿을 수 없습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/intact-context-g5.mp3",
+        "audioText": "I can't believe that statue is intact after so many years.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "thicket",
+      "word": "thicket",
+      "core": false,
+      "meaning": {
+        "en": "a thick group of bushes or small trees",
+        "ko": "덤불"
+      },
+      "ipa": "/ˈθɪk.ɪt/",
+      "stress": "ˈθɪk.ɪt",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A rabbit hid inside the dense thicket of trees.",
+          "ko": "나무의 두껍게 숨어있는 토끼.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a dense thicket",
+          "ko": "빽빽한 덤불",
+          "source": "original"
+        },
+        {
+          "en": "hide in a thicket",
+          "ko": "덤불 속에 숨다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/thicket-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "A rabbit hid inside the dense thicket of trees.",
+        "ko": "나무의 두껍게 숨어있는 토끼.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/thicket-context-g5.mp3",
+        "audioText": "A rabbit hid inside the dense thicket of trees.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "excess",
+      "word": "excess",
+      "core": false,
+      "meaning": {
+        "en": "an amount greater than needed",
+        "ko": "초과분; 과잉"
+      },
+      "ipa": "/ˈek.ses/",
+      "stress": "ˈek.ses",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Trim the excess edges from your paper.",
+          "ko": "당신의 종이에서 과잉 가장자리를 손질하십시오.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "remove the excess",
+          "ko": "남는 부분을 제거하다",
+          "source": "original"
+        },
+        {
+          "en": "an excess of sugar",
+          "ko": "과도한 양의 설탕",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/excess-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Trim the excess edges from your paper.",
+        "ko": "당신의 종이에서 과잉 가장자리를 손질하십시오.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/excess-context-g5.mp3",
+        "audioText": "Trim the excess edges from your paper.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "indulge",
+      "word": "indulge",
+      "core": false,
+      "meaning": {
+        "en": "to allow yourself or someone a special pleasure",
+        "ko": "마음껏 즐기다; 하고 싶은 대로 두다"
+      },
+      "ipa": "/ɪnˈdʌldʒ/",
+      "stress": "ɪnˈdʌldʒ",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "She decided to indulge her toddler and let her wear a tutu.",
+          "ko": "그녀는 그녀의 toddler을 잊고 그녀의 튜터를 착용하기로 결정했습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "indulge in a sweet treat",
+          "ko": "달콤한 간식을 마음껏 즐기다",
+          "source": "original"
+        },
+        {
+          "en": "indulge a child's wishes",
+          "ko": "아이의 소원을 들어주다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/indulge-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "She decided to indulge her toddler and let her wear a tutu.",
+        "ko": "그녀는 그녀의 toddler을 잊고 그녀의 튜터를 착용하기로 결정했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/indulge-context-g5.mp3",
+        "audioText": "She decided to indulge her toddler and let her wear a tutu.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "distinct",
+      "word": "distinct",
+      "core": false,
+      "meaning": {
+        "en": "clearly different or easy to notice",
+        "ko": "뚜렷한; 구별되는"
+      },
+      "ipa": "/dɪˈstɪŋkt/",
+      "stress": "dɪˈstɪŋkt",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Saying good-bye filled me with a distinct sense of sorrow.",
+          "ko": "안녕하십니까?",
+          "source": "publisher-online"
+        },
+        {
+          "en": "two distinct colors",
+          "ko": "뚜렷이 구별되는 두 색",
+          "source": "original"
+        },
+        {
+          "en": "a distinct sound",
+          "ko": "뚜렷한 소리",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/distinct-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Saying good-bye filled me with a distinct sense of sorrow.",
+        "ko": "안녕하십니까?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/distinct-context-g5.mp3",
+        "audioText": "Saying good-bye filled me with a distinct sense of sorrow.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "tendril",
+      "word": "tendril",
+      "core": false,
+      "meaning": {
+        "en": "a thin curling plant stem used for climbing",
+        "ko": "덩굴손"
+      },
+      "ipa": "/ˈten.drəl/",
+      "stress": "ˈten.drəl",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The vine's tendril curled around the pole.",
+          "ko": "덩굴의 tendril는 극의 주위에 컬했습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a curling tendril",
+          "ko": "말려 있는 덩굴손",
+          "source": "original"
+        },
+        {
+          "en": "a vine's tendril",
+          "ko": "덩굴 식물의 덩굴손",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tendril-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The vine's tendril curled around the pole.",
+        "ko": "덩굴의 tendril는 극의 주위에 컬했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tendril-context-g5.mp3",
+        "audioText": "The vine's tendril curled around the pole.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "spectrum",
+      "word": "spectrum",
+      "core": false,
+      "meaning": {
+        "en": "a range of colors or other related things",
+        "ko": "스펙트럼; 연속된 범위"
+      },
+      "ipa": "/ˈspek.trəm/",
+      "stress": "ˈspek.trəm",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Some colors are beyond the spectrum humans can see.",
+          "ko": "일부 색상은 스펙트럼 인간을 볼 수 있습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "the visible spectrum",
+          "ko": "가시광선 스펙트럼",
+          "source": "original"
+        },
+        {
+          "en": "a spectrum of colors",
+          "ko": "여러 색의 스펙트럼",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/spectrum-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Some colors are beyond the spectrum humans can see.",
+        "ko": "일부 색상은 스펙트럼 인간을 볼 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/spectrum-context-g5.mp3",
+        "audioText": "Some colors are beyond the spectrum humans can see.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "entrap",
+      "word": "entrap",
+      "core": false,
+      "meaning": {
+        "en": "to catch someone or something in a trap",
+        "ko": "덫에 걸리게 하다"
+      },
+      "ipa": "/ɪnˈtræp/",
+      "stress": "ɪnˈtræp",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The alligator's mouth can snap shut and entrap its prey.",
+          "ko": "Alligator의 입은 폐쇄를 스냅하고 미리 결박 할 수 있습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "entrap an insect",
+          "ko": "곤충을 덫에 가두다",
+          "source": "original"
+        },
+        {
+          "en": "a net can entrap fish",
+          "ko": "그물은 물고기를 가둘 수 있다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/entrap-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The alligator's mouth can snap shut and entrap its prey.",
+        "ko": "Alligator의 입은 폐쇄를 스냅하고 미리 결박 할 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/entrap-context-g5.mp3",
+        "audioText": "The alligator's mouth can snap shut and entrap its prey.",
+        "source": "publisher-online"
+      }
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "title": {
+        "en": "Syllable Division Patterns",
+        "ko": "음절 나누기 규칙"
+      },
+      "body": {
+        "en": "Divide VCV, VCCV, and VCCCV words at a useful vowel-consonant boundary.",
+        "ko": "VCV, VCCV, VCCCV 단어를 알맞은 모음·자음 경계에서 나누세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Hear, inspect, then spell",
+        "ko": "듣고, 살피고, 철자를 말해요"
+      },
+      "body": {
+        "en": "Say the word slowly, locate the target pattern, and spell the whole word.",
+        "ko": "단어를 천천히 말하고 목표 규칙을 찾은 뒤 전체 철자를 말하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Use meaning to confirm spelling",
+        "ko": "뜻으로 철자를 확인해요"
+      },
+      "body": {
+        "en": "Read the complete sentence before choosing a spelling.",
+        "ko": "철자를 고르기 전에 전체 문장을 읽으세요."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "activity-1",
+      "section": {
+        "en": "Activity 1",
+        "ko": "활동 1"
+      },
+      "prompt": {
+        "en": "Sort and spell these words: petal, minus, proper.",
+        "ko": "다음 단어를 분류하고 철자를 말하세요: petal, minus, proper."
+      },
+      "answers": [
+        "petal",
+        "minus",
+        "proper"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 110,
+      "kind": "sort"
+    },
+    {
+      "id": "activity-2",
+      "section": {
+        "en": "Activity 2",
+        "ko": "활동 2"
+      },
+      "prompt": {
+        "en": "Which spelling word means “with a number taken away” ?",
+        "ko": "‘~을 뺀’라는 뜻의 철자 단어는 무엇인가요?"
+      },
+      "answers": [
+        "minus"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 110,
+      "kind": "fill"
+    },
+    {
+      "id": "activity-3",
+      "section": {
+        "en": "Activity 3",
+        "ko": "활동 3"
+      },
+      "prompt": {
+        "en": "Complete the sentence: A ___ noun names something specific.",
+        "ko": "문장을 완성하세요: 특정한 noun 이름."
+      },
+      "answers": [
+        "proper"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 111,
+      "kind": "context"
+    },
+    {
+      "id": "activity-4",
+      "section": {
+        "en": "Activity 4",
+        "ko": "활동 4"
+      },
+      "prompt": {
+        "en": "Mark the Unit 20 spelling pattern in pretend.",
+        "ko": "pretend에서 20단원 철자 규칙 부분을 표시하세요."
+      },
+      "answers": [
+        "pretend"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 111,
+      "kind": "pattern"
+    },
+    {
+      "id": "activity-5",
+      "section": {
+        "en": "Activity 5",
+        "ko": "활동 5"
+      },
+      "prompt": {
+        "en": "Listen, say, and spell disgust; then read its first expression.",
+        "ko": "disgust를 듣고 말하고 철자를 말한 뒤 첫 표현을 읽으세요."
+      },
+      "answers": [
+        "disgust"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 112,
+      "kind": "speaking"
+    },
+    {
+      "id": "activity-6",
+      "section": {
+        "en": "Activity 6",
+        "ko": "활동 6"
+      },
+      "prompt": {
+        "en": "Which spelling word means “a heavy snowstorm with strong wind” ?",
+        "ko": "‘눈보라’라는 뜻의 철자 단어는 무엇인가요?"
+      },
+      "answers": [
+        "blizzard"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 112,
+      "kind": "fill"
+    },
+    {
+      "id": "activity-7",
+      "section": {
+        "en": "Activity 7",
+        "ko": "활동 7"
+      },
+      "prompt": {
+        "en": "Sort and spell these words: blizzard, inject, subtract, solar.",
+        "ko": "다음 단어를 분류하고 철자를 말하세요: blizzard, inject, subtract, solar."
+      },
+      "answers": [
+        "blizzard",
+        "inject",
+        "subtract",
+        "solar"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 113,
+      "kind": "sort"
+    },
+    {
+      "id": "activity-8",
+      "section": {
+        "en": "Activity 8",
+        "ko": "활동 8"
+      },
+      "prompt": {
+        "en": "Complete the sentence: I had to ___ to get the answer.",
+        "ko": "문장을 완성하세요: 답을 구하려면 빼기를 해야 했다."
+      },
+      "answers": [
+        "subtract"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 113,
+      "kind": "context"
+    },
+    {
+      "id": "activity-9",
+      "section": {
+        "en": "Activity 9",
+        "ko": "활동 9"
+      },
+      "prompt": {
+        "en": "Mark the Unit 20 spelling pattern in solar.",
+        "ko": "solar에서 20단원 철자 규칙 부분을 표시하세요."
+      },
+      "answers": [
+        "solar"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 114,
+      "kind": "pattern"
+    },
+    {
+      "id": "activity-10",
+      "section": {
+        "en": "Activity 10",
+        "ko": "활동 10"
+      },
+      "prompt": {
+        "en": "Listen, say, and spell relish; then read its first expression.",
+        "ko": "relish를 듣고 말하고 철자를 말한 뒤 첫 표현을 읽으세요."
+      },
+      "answers": [
+        "relish"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 114,
+      "kind": "speaking"
+    }
+  ],
+  "presentation": {
+    "hero": {
+      "title": {
+        "en": "Syllable Division Patterns",
+        "ko": "음절 나누기 규칙"
+      },
+      "intro": {
+        "en": "Divide VCV, VCCV, and VCCCV words at a useful vowel-consonant boundary.",
+        "ko": "VCV, VCCV, VCCCV 단어를 알맞은 모음·자음 경계에서 나누세요."
+      }
+    },
+    "weeklyPlan": [
+      {
+        "en": "Read and hear the core words",
+        "ko": "기본 단어를 읽고 들어요"
+      },
+      {
+        "en": "Mark the unit spelling pattern",
+        "ko": "단원의 철자 규칙을 표시해요"
+      },
+      {
+        "en": "Study extension or review words",
+        "ko": "확장 또는 복습 단어를 배워요"
+      },
+      {
+        "en": "Spell each word aloud",
+        "ko": "각 단어의 철자를 소리 내어 말해요"
+      },
+      {
+        "en": "Complete source-based activities",
+        "ko": "교과서 기반 활동을 완료해요"
+      }
+    ]
+  }
+}

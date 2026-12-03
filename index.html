@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="emily-hosting" content="static">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6151b5">
+  <title>Emily's Word Studio · 영어 철자 교실</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%236151b5'/%3E%3Ctext x='16' y='45' font-size='40' fill='white'%3Ee%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="./" aria-label="All chapters · 전체 단원"><span class="brand-icon">e<span>✦</span></span><span>Emily's<br><strong>Word Studio</strong><small lang="ko">에밀리의 영어 교실</small></span></a>
+      <div class="unit-select"><label for="unit">YOUR LEARNING PATH <span lang="ko">학습 과정</span></label><select id="unit" aria-label="Choose unit · 단원 선택"></select></div>
+      <nav id="navigation" aria-label="Lesson navigation · 학습 메뉴"></nav>
+      <div class="sidebar-note"><span class="tiny-star">✦</span><p><b>One word at a time.</b><span lang="ko">한 단어씩, 천천히 배워요.</span></p></div>
+      <div class="learner"><span class="avatar">E</span><div><b>Emily</b><small>EN + 한국어</small></div><span class="online-dot" title="Local progress · 이 기기에 저장"></span></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar"><div><span class="eyebrow">SPELLING & WORD STUDY</span><span class="top-sub" lang="ko">영어 철자와 단어 탐구</span></div><div class="top-actions"><button class="subtle" id="audio-settings" aria-label="Voice settings · 음성 설정">♫ <span>Voice · 음성</span></button><button class="dot-pill" id="dot-open">✦ <span>Learn with Dot · Dot과 학습</span></button></div></header>
+      <main id="main" tabindex="-1"><div class="loading">Loading your lesson… · 수업을 불러와요.</div></main>
+      <footer>Made for Emily's next small step. <span lang="ko">에밀리의 다음 배움을 응원해요.</span><span class="footer-right"></span></footer>
+    </div>
+  </div>
+  <dialog id="settings-dialog" aria-labelledby="settings-title">
+    <button class="dialog-close" data-close aria-label="Close · 닫기">×</button>
+    <p class="eyebrow">LISTEN & COMPARE · 듣고 비교해요</p>
+    <h2 id="settings-title">Find your listening voice <small lang="ko">듣기 음성 검색</small></h2>
+    <div class="voice-settings-grid">
+      <div><label for="provider">Voice source · 음성 제공</label><select id="provider"><option value="browser">Device voices · 기기 음성</option><option value="auto">Configured cloud · 설정한 클라우드</option><option value="elevenlabs">ElevenLabs</option><option value="google">Google Cloud</option></select></div>
+      <div><label for="voice-language">Language · 언어</label><select id="voice-language"><option value="en-US">English (US preferred) · 영어 (미국식 우선)</option><option value="ko-KR">Korean · 한국어</option></select></div>
+    </div>
+    <label for="voice-search">Search voice names or descriptions · 음성 이름·설명 검색</label>
+    <div class="voice-search-row"><input id="voice-search" type="search" placeholder="Ava, warm, neural… · 이름이나 특징" autocomplete="off"><button id="search-voices" class="secondary">Search · 검색</button></div>
+    <p id="voice-count" class="hint" role="status"></p>
+    <label for="voice">Matching voices · 검색한 음성</label><select id="voice"></select>
+    <p id="voice-description" class="hint"></p>
+    <label for="voice-style">Reading style · 읽기 스타일</label><select id="voice-style"><option value="clear">Clear · 또렷하게</option><option value="gentle">Gentle · 차분하게</option><option value="expressive">Expressive · 표현을 살려서</option></select>
+    <p class="hint">Styles adjust pace and delivery. Device effects vary by voice.<small lang="ko">스타일은 속도와 읽는 방식을 조절해요. 기기 음성마다 차이가 있어요.</small></p>
+    <label for="rate">Playback speed · 재생 속도 <output id="rate-label">0.85×</output></label><input id="rate" type="range" min="0.7" max="1.1" step="0.05" value="0.85">
+    <label class="checkbox-label"><input id="publisher-first" type="checkbox" checked><span>Use original word recordings<small lang="ko">단어는 원본 녹음을 먼저 사용해요</small></span></label>
+    <p class="hint">Turn this off to change the word voice. Publisher sentence buttons always use their original recordings.<small lang="ko">선택한 음성으로 단어를 들으려면 체크를 해제하세요. 출판사 문장 듣기는 원본 녹음을 사용해요.</small></p>
+    <label for="voice-preview">Preview text · 미리듣기 문장</label><textarea id="voice-preview" rows="3" maxlength="1000"></textarea>
+    <div class="button-row"><button class="primary" id="test-voice">▶ Preview selected voice · 선택한 음성 듣기</button><button class="secondary" id="stop-preview">■ Stop · 정지</button></div>
+    <p id="voice-preview-status" class="hint" role="status"></p>
+    <p class="hint" id="provider-note"></p>
+    <p class="hint">Browser recognition may use an external speech service.<small lang="ko">브라우저 음성 인식은 외부 서비스로 음성을 전송할 수 있어요.</small></p>
+  </dialog>
+  <dialog id="dot-dialog" aria-labelledby="dot-title">
+    <button class="dialog-close" data-close aria-label="Close · 닫기">×</button>
+    <p class="eyebrow">VOICE STUDY PARTNERS · 음성 학습 친구</p>
+    <h2 id="dot-title">Bring a tutor to class <small lang="ko">음성 튜터와 함께 공부해요</small></h2>
+    <section class="tutor-option">
+      <h3>Use with Dot <small lang="ko">Dot에서 사용</small></h3>
+      <ol class="dot-steps"><li><b>Copy the Dot lesson brief.</b><span lang="ko">Dot 수업 지침을 복사하세요.</span></li><li><b>Open your Dot conversation and start a call.</b><span lang="ko">Dot 대화에서 전화 버튼을 누르세요.</span></li><li><b>Ask Dot to use this page on your connected computer.</b><span lang="ko">연결한 컴퓨터의 이 페이지를 사용하도록 요청하세요.</span></li></ol>
+      <p class="service-notice">This page cannot start or sync a Dot call through a documented public API.<br><span lang="ko">이 페이지는 공개 API로 Dot 통화를 시작하거나 동기화하지 못해요.</span></p>
+      <div class="button-row"><button class="primary" id="copy-dot">Copy for Dot · Dot 지침 복사</button><button class="secondary" id="download-dot">Download · 파일 저장</button></div>
+      <textarea id="dot-brief" rows="5" readonly aria-label="Dot lesson instructions · Dot 수업 지침"></textarea>
+      <p class="tutor-links"><a href="https://learn.chatgpt.com/docs/dots/channels" target="_blank" rel="noopener">Dot calls guide · Dot 통화 안내 ↗</a> <a href="https://learn.chatgpt.com/docs/dots/computers-and-apps" target="_blank" rel="noopener">Connect this computer · 컴퓨터 연결 ↗</a></p>
+    </section>
+    <section class="tutor-option">
+      <h3>Use with Muse <small lang="ko">Muse에서 사용</small></h3>
+      <ol class="dot-steps"><li><b>Copy the Muse lesson brief.</b><span lang="ko">Muse 수업 지침을 복사하세요.</span></li><li><b>Open this lesson with Muse's browser extension.</b><span lang="ko">Muse 브라우저 확장에서 이 수업을 여세요.</span></li><li><b>Or ask Muse to create a read-only Custom Connector using this API description.</b><span lang="ko">또는 이 API 설명으로 읽기 전용 맞춤 커넥터를 만들도록 Muse에 요청하세요.</span></li></ol>
+      <p class="service-notice">This page does not embed or start Muse. No Muse connector is configured automatically.<br><span lang="ko">이 페이지는 Muse를 내장하거나 시작하지 않아요. Muse 커넥터도 자동 설정하지 않아요.</span></p>
+      <div class="button-row"><button class="primary" id="copy-muse">Copy for Muse · Muse 지침 복사</button><button class="secondary" id="download-muse">Download · 파일 저장</button></div>
+      <textarea id="muse-brief" rows="5" readonly aria-label="Muse lesson instructions · Muse 수업 지침"></textarea>
+      <p class="tutor-links"><a href="https://www.meta.com/en-gb/help/superintelligence/1687253048996149/" target="_blank" rel="noopener">Official Muse connector guide · 공식 커넥터 안내 ↗</a> <a href="https://www.meta.com/en-gb/help/superintelligence/2124746764949121/" target="_blank" rel="noopener">Official Muse browser guide · 공식 브라우저 안내 ↗</a> <a href="./openapi.json" target="_blank" rel="noopener">Read-only API description · 읽기 전용 API 설명 ↗</a></p>
+    </section>
+  </dialog>
+  <dialog id="assessment-dialog" aria-labelledby="assessment-title">
+    <button class="dialog-close" data-close aria-label="Close · 닫기">×</button>
+    <h2 id="assessment-title">Practice your pronunciation <small lang="ko">발음을 듣고 연습해요</small></h2>
+    <div id="assessment-reference"></div>
+    <p id="assessment-availability" class="service-notice"></p>
+    <p id="assessment-prosody-note" class="hint"></p>
+    <p class="hint">Record up to 25 seconds. Replay stays in this tab. Analysis sends audio to Azure Speech.<small lang="ko">25초 이내로 녹음하세요. 다시 듣기는 이 탭에서만 사용해요. 분석을 누르면 Azure Speech로 전송해요.</small></p>
+    <div class="button-row"><button class="secondary" id="assessment-model">▶ Listen to the model · 원본 듣기</button><button class="secondary" id="assessment-record">● Record and replay · 녹음하고 다시 듣기</button><button class="primary" id="assessment-run" disabled>Analyze recording · 녹음 분석</button></div>
+    <div id="assessment-recording"></div><div id="assessment-result" role="status"></div>
+  </dialog>
+  <dialog id="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset this unit?<small lang="ko">이 단원의 학습 기록을 지울까요?</small></h2><p>Other units keep their records.<small lang="ko">다른 단원의 기록은 유지해요.</small></p><div class="button-row"><button class="secondary" data-close>Keep records · 기록 유지</button><button class="primary" id="confirm-reset">Reset this unit · 이 단원 초기화</button></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <p id="audio-announcement" class="audio-announcement" role="status" aria-live="polite"></p>
+</body>
+</html>

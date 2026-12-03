@@ -1,0 +1,2580 @@
+{
+  "id": "unit-19",
+  "number": 19,
+  "title": {
+    "en": "Unit 19 Word Study",
+    "ko": "19단원 단어 학습"
+  },
+  "topic": {
+    "en": "Consonant Changes",
+    "ko": "접미사에 따른 자음 변화"
+  },
+  "overview": {
+    "en": "Notice how a consonant sound may change when -ion, -ian, or -ial is added.",
+    "ko": "-ion, -ian, -ial을 붙일 때 자음 소리가 어떻게 바뀌는지 살펴보세요."
+  },
+  "sourcePages": [
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "sourcePdfPages": [
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u19r2",
+    "status": "publisher-metadata-crosschecked",
+    "note": {
+      "en": "Publisher metadata is a cross-check; textbook OCR is the source for core order and core sentences.",
+      "ko": "출판사 메타데이터는 교차 확인용이며 기본 단어 순서와 문장은 교과서 OCR을 따릅니다."
+    }
+  },
+  "words": [
+    {
+      "id": "migrate",
+      "word": "migrate",
+      "core": true,
+      "meaning": {
+        "en": "to move to another place or region",
+        "ko": "다른 지역으로 이동하다, 이주하다"
+      },
+      "ipa": "/ˈmaɪ.ɡreɪt/",
+      "stress": "MI-grate",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do all birds migrate?",
+          "ko": "모든 새가 이동하거나 이주하나요?",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "birds migrate south",
+          "ko": "새들이 남쪽으로 이동하다",
+          "source": "original"
+        },
+        {
+          "en": "migrate in winter",
+          "ko": "겨울에 이동하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/migrate-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Do all birds migrate?",
+        "ko": "모든 새가 이동하거나 이주하나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/migrate-context-g5.mp3",
+        "audioText": "Do all birds migrate?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "instruct",
+      "word": "instruct",
+      "core": true,
+      "meaning": {
+        "en": "to teach or tell someone how to do something",
+        "ko": "가르치다, 방법을 알려 주다"
+      },
+      "ipa": "/ɪnˈstrʌkt/",
+      "stress": "in-STRUCT",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Who will instruct the class?",
+          "ko": "누가 수업을 지시합니까?",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "instruct a class",
+          "ko": "학급을 가르치다",
+          "source": "original"
+        },
+        {
+          "en": "instruct us in swimming",
+          "ko": "우리에게 수영을 가르치다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/instruct-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Leah will instruct in music.",
+        "ko": "Leah는 음악에 지시합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/instruct-context-g5.mp3",
+        "audioText": "Leah will instruct in music.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "mathematics",
+      "word": "mathematics",
+      "core": true,
+      "meaning": {
+        "en": "the study of numbers, shapes, and quantities",
+        "ko": "수학"
+      },
+      "ipa": "/ˌmæθ.əˈmæt̬.ɪks/",
+      "stress": "math-e-MAT-ics",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 11,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Algebra is part of mathematics.",
+          "ko": "Algebra는 수학의 일부입니다.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "study mathematics",
+          "ko": "수학을 공부하다",
+          "source": "original"
+        },
+        {
+          "en": "a mathematics lesson",
+          "ko": "수학 수업",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mathematics-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Algebra is part of mathematics.",
+        "ko": "Algebra는 수학의 일부입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mathematics-context-g5.mp3",
+        "audioText": "Algebra is part of mathematics.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "abbreviate",
+      "word": "abbreviate",
+      "core": true,
+      "meaning": {
+        "en": "to make a word or phrase shorter",
+        "ko": "단어나 구절을 줄여 쓰다"
+      },
+      "ipa": "/əˈbriː.vi.eɪt/",
+      "stress": "ab-BRE-vi-ate",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Can you abbreviate state names?",
+          "ko": "당신은 주 이름을 약화 할 수 있습니까?",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "abbreviate a long name",
+          "ko": "긴 이름을 줄여 쓰다",
+          "source": "original"
+        },
+        {
+          "en": "abbreviate Monday as Mon.",
+          "ko": "Monday를 Mon.으로 줄여 쓰다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/abbreviate-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Can you abbreviate state names?",
+        "ko": "당신은 주 이름을 약화 할 수 있습니까?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/abbreviate-context-g5.mp3",
+        "audioText": "Can you abbreviate state names?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "erode",
+      "word": "erode",
+      "core": true,
+      "meaning": {
+        "en": "to wear away gradually",
+        "ko": "서서히 닳게 하다, 침식하다"
+      },
+      "ipa": "/ɪˈroʊd/",
+      "stress": "e-RODE",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The bare hillside will erode.",
+          "ko": "민둥산 비탈은 침식될 것이다.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "Waves erode the shore.",
+          "ko": "파도가 해안을 침식한다.",
+          "source": "original"
+        },
+        {
+          "en": "Rain can erode soil.",
+          "ko": "비는 흙을 침식할 수 있다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/erode-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The bare hillside will erode.",
+        "ko": "민둥산 비탈은 침식될 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/erode-context-g5.mp3",
+        "audioText": "The bare hillside will erode.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "optic",
+      "word": "optic",
+      "core": true,
+      "meaning": {
+        "en": "relating to the eye or sight",
+        "ko": "눈이나 시각과 관련된"
+      },
+      "ipa": "/ˈɑːp.tɪk/",
+      "stress": "OP-tic",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The optic nerve goes to the eye.",
+          "ko": "광학 신경은 눈에 간다.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "the optic nerve",
+          "ko": "시신경",
+          "source": "original"
+        },
+        {
+          "en": "optic nerve damage",
+          "ko": "시신경 손상",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/optic-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The optic nerve goes to the eye.",
+        "ko": "광학 신경은 눈에 간다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/optic-context-g5.mp3",
+        "audioText": "The optic nerve goes to the eye.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "abbreviation",
+      "word": "abbreviation",
+      "core": true,
+      "meaning": {
+        "en": "a shortened form of a word or phrase",
+        "ko": "단어나 구절의 줄임말"
+      },
+      "ipa": "/əˌbriː.viˈeɪ.ʃən/",
+      "stress": "ab-bre-vi-A-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 12,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 10,
+            "end": 12,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The abbreviation for Texas is TX.",
+          "ko": "텍사스의 약어는 TX입니다.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "an abbreviation for a month",
+          "ko": "월 이름의 줄임말",
+          "source": "original"
+        },
+        {
+          "en": "Write the full word, not an abbreviation.",
+          "ko": "줄임말 대신 완전한 단어를 쓰세요.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/abbreviation-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The abbreviation for Texas is TX.",
+        "ko": "텍사스의 약어는 TX입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/abbreviation-context-g5.mp3",
+        "audioText": "The abbreviation for Texas is TX.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "erosion",
+      "word": "erosion",
+      "core": true,
+      "meaning": {
+        "en": "the gradual wearing away of rock or soil",
+        "ko": "바위나 흙이 서서히 깎이는 침식"
+      },
+      "ipa": "/ɪˈroʊ.ʒən/",
+      "stress": "e-RO-sion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Grass can stop erosion.",
+          "ko": "잔디는 부식을 막을 수 있습니다.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "soil erosion",
+          "ko": "토양 침식",
+          "source": "original"
+        },
+        {
+          "en": "Trees help prevent erosion.",
+          "ko": "나무는 침식을 막는 데 도움이 된다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/erosion-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Grass can stop erosion.",
+        "ko": "잔디는 부식을 막을 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/erosion-context-g5.mp3",
+        "audioText": "Grass can stop erosion.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "clinic",
+      "word": "clinic",
+      "core": true,
+      "meaning": {
+        "en": "a place where people receive medical care",
+        "ko": "진료소"
+      },
+      "ipa": "/ˈklɪn.ɪk/",
+      "stress": "CLIN-ic",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The clinic is offering flu shots.",
+          "ko": "진료소는 플 샷을 제공합니다.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "a nearby clinic",
+          "ko": "가까운 진료소",
+          "source": "original"
+        },
+        {
+          "en": "visit the clinic",
+          "ko": "진료소에 가다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/clinic-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Jen is working at the clinic.",
+        "ko": "Jen은 클리닉에서 일하고 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/clinic-context-g5.mp3",
+        "audioText": "Jen is working at the clinic.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "migration",
+      "word": "migration",
+      "core": true,
+      "meaning": {
+        "en": "movement from one place or region to another",
+        "ko": "다른 지역으로의 이동, 이주"
+      },
+      "ipa": "/maɪˈɡreɪ.ʃən/",
+      "stress": "mi-GRA-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The geese started their migration.",
+          "ko": "geese는 그들의 이동을 시작했습니다.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "bird migration",
+          "ko": "새의 이동",
+          "source": "original"
+        },
+        {
+          "en": "the migration of whales",
+          "ko": "고래의 이동",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/migration-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The geese started their migration.",
+        "ko": "geese는 그들의 이동을 시작했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/migration-context-g5.mp3",
+        "audioText": "The geese started their migration.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "optician",
+      "word": "optician",
+      "core": true,
+      "meaning": {
+        "en": "a person who makes or sells eyeglasses",
+        "ko": "안경을 만들거나 판매하는 안경사"
+      },
+      "ipa": "/ɑːpˈtɪʃ.ən/",
+      "stress": "op-TI-cian",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I’m going to see the optician.",
+          "ko": "나는 Optician을 볼 것이다.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "visit an optician",
+          "ko": "안경사에게 가다",
+          "source": "original"
+        },
+        {
+          "en": "The optician adjusted my glasses.",
+          "ko": "안경사가 내 안경을 조절했다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/optician-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I’m going to see the optician.",
+        "ko": "나는 Optician을 볼 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/optician-context-g5.mp3",
+        "audioText": "I’m going to see the optician.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "race",
+      "word": "race",
+      "core": true,
+      "meaning": {
+        "en": "a group of people sharing ancestry or physical traits",
+        "ko": "공통된 조상이나 신체적 특징으로 구분하는 인종"
+      },
+      "ipa": "/reɪs/",
+      "stress": "RACE",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We belong to the human race.",
+          "ko": "우리는 인간 경주에 속합니다.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "people of every race",
+          "ko": "모든 인종의 사람들",
+          "source": "original"
+        },
+        {
+          "en": "Treat people fairly regardless of race.",
+          "ko": "인종에 관계없이 사람들을 공정하게 대하세요.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/race-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "We belong to the human race.",
+        "ko": "우리는 인간 경주에 속합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/race-context-g5.mp3",
+        "audioText": "We belong to the human race.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "collect",
+      "word": "collect",
+      "core": true,
+      "meaning": {
+        "en": "to gather things together",
+        "ko": "모으다"
+      },
+      "ipa": "/kəˈlekt/",
+      "stress": "col-LECT",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I will collect seashells.",
+          "ko": "나는 해조를 수집합니다.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "collect stamps",
+          "ko": "우표를 모으다",
+          "source": "original"
+        },
+        {
+          "en": "collect the papers",
+          "ko": "종이를 걷다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/collect-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I will collect seashells.",
+        "ko": "나는 해조를 수집합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/collect-context-g5.mp3",
+        "audioText": "I will collect seashells.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "hibernate",
+      "word": "hibernate",
+      "core": true,
+      "meaning": {
+        "en": "to spend winter in a resting state",
+        "ko": "겨울잠을 자다"
+      },
+      "ipa": "/ˈhaɪ.bɚ.neɪt/",
+      "stress": "HI-ber-nate",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Many bears hibernate in winter.",
+          "ko": "겨울에는 많은 곰.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "Some animals hibernate.",
+          "ko": "어떤 동물들은 겨울잠을 잔다.",
+          "source": "original"
+        },
+        {
+          "en": "hibernate through the winter",
+          "ko": "겨울 동안 겨울잠을 자다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/hibernate-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Many bears hibernate in winter.",
+        "ko": "겨울에는 많은 곰.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/hibernate-context-g5.mp3",
+        "audioText": "Many bears hibernate in winter.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "clinician",
+      "word": "clinician",
+      "core": true,
+      "meaning": {
+        "en": "a professional who directly treats patients",
+        "ko": "환자를 직접 진료하는 의료인"
+      },
+      "ipa": "/klɪˈnɪʃ.ən/",
+      "stress": "cli-NI-cian",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "My doctor is a clinician.",
+          "ko": "내 의사는 클리닉입니다.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "an experienced clinician",
+          "ko": "경험이 많은 임상 의료인",
+          "source": "original"
+        },
+        {
+          "en": "The clinician examined the patient.",
+          "ko": "임상 의료인이 환자를 진찰했다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/clinician-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "My doctor is a clinician.",
+        "ko": "내 의사는 클리닉입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/clinician-context-g5.mp3",
+        "audioText": "My doctor is a clinician.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "instruction",
+      "word": "instruction",
+      "core": true,
+      "meaning": {
+        "en": "teaching or a direction about how to do something",
+        "ko": "가르침, 지시"
+      },
+      "ipa": "/ɪnˈstrʌk.ʃən/",
+      "stress": "in-STRUC-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 11,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Miguel takes piano instruction.",
+          "ko": "Miguel은 피아노 지도를 받는다.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "follow an instruction",
+          "ko": "지시를 따르다",
+          "source": "original"
+        },
+        {
+          "en": "receive swimming instruction",
+          "ko": "수영 지도를 받다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/instruction-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Miguel takes piano instruction.",
+        "ko": "Miguel은 피아노 지도를 받는다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/instruction-context-g5.mp3",
+        "audioText": "Miguel takes piano instruction.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "collection",
+      "word": "collection",
+      "core": true,
+      "meaning": {
+        "en": "a group of things gathered together",
+        "ko": "모아 놓은 물건들, 수집품"
+      },
+      "ipa": "/kəˈlek.ʃən/",
+      "stress": "col-LEC-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Is this your collection of games?",
+          "ko": "게임의 컬렉션은?",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "a shell collection",
+          "ko": "조개껍데기 수집품",
+          "source": "original"
+        },
+        {
+          "en": "add to my collection",
+          "ko": "내 수집품에 더하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/collection-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Is this your collection of games?",
+        "ko": "게임의 컬렉션은?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/collection-context-g5.mp3",
+        "audioText": "Is this your collection of games?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "hibernation",
+      "word": "hibernation",
+      "core": true,
+      "meaning": {
+        "en": "the resting state of some animals during winter",
+        "ko": "겨울잠, 동면"
+      },
+      "ipa": "/ˌhaɪ.bɚˈneɪ.ʃən/",
+      "stress": "hi-ber-NA-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 11,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 8,
+            "end": 10,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The bear went into hibernation.",
+          "ko": "곰은 화로로 갔다.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "come out of hibernation",
+          "ko": "겨울잠에서 깨어나다",
+          "source": "original"
+        },
+        {
+          "en": "prepare for hibernation",
+          "ko": "겨울잠을 준비하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/hibernation-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The bear went into hibernation.",
+        "ko": "곰은 화로로 갔다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/hibernation-context-g5.mp3",
+        "audioText": "The bear went into hibernation.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "racial",
+      "word": "racial",
+      "core": true,
+      "meaning": {
+        "en": "relating to race or races of people",
+        "ko": "인종과 관련된"
+      },
+      "ipa": "/ˈreɪ.ʃəl/",
+      "stress": "RA-cial",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "There is racial harmony here.",
+          "ko": "여기에 인종의 조화가 있습니다.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "racial equality",
+          "ko": "인종 간의 평등",
+          "source": "original"
+        },
+        {
+          "en": "people from different racial backgrounds",
+          "ko": "서로 다른 인종적 배경을 가진 사람들",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/racial-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "There is racial harmony here.",
+        "ko": "여기에 인종의 조화가 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/racial-context-g5.mp3",
+        "audioText": "There is racial harmony here.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "mathematician",
+      "word": "mathematician",
+      "core": true,
+      "meaning": {
+        "en": "a person who studies or works in mathematics",
+        "ko": "수학자"
+      },
+      "ipa": "/ˌmæθ.ə.məˈtɪʃ.ən/",
+      "stress": "math-e-ma-TI-cian",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 10,
+            "end": 13,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 10,
+            "end": 12,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "You could be a mathematician.",
+          "ko": "수학이 될 수 있습니다.",
+          "source": "textbook",
+          "sourcePage": 104
+        },
+        {
+          "en": "a famous mathematician",
+          "ko": "유명한 수학자",
+          "source": "original"
+        },
+        {
+          "en": "The mathematician solved the problem.",
+          "ko": "수학자가 그 문제를 풀었다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mathematician-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "You could be a mathematician.",
+        "ko": "수학이 될 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mathematician-context-g5.mp3",
+        "audioText": "You could be a mathematician.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "elect",
+      "word": "elect",
+      "core": false,
+      "meaning": {
+        "en": "to choose someone by voting",
+        "ko": "투표로 뽑다, 선출하다"
+      },
+      "ipa": "/ɪˈlekt/",
+      "stress": "e-LECT",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The team met to elect a team captain.",
+          "ko": "팀은 팀 선장 선거에 만났습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "elect a class president",
+          "ko": "학급 회장을 뽑다",
+          "source": "original"
+        },
+        {
+          "en": "elect a new mayor",
+          "ko": "새 시장을 선출하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/elect-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The team met to elect a team captain.",
+        "ko": "팀은 팀 선장 선거에 만났습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/elect-context-g5.mp3",
+        "audioText": "The team met to elect a team captain.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "election",
+      "word": "election",
+      "core": false,
+      "meaning": {
+        "en": "an event in which people vote to choose someone",
+        "ko": "투표로 대표를 뽑는 선거"
+      },
+      "ipa": "/ɪˈlek.ʃən/",
+      "stress": "e-LEC-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Who do you think will win the election for class president?",
+          "ko": "누가 당신은 클래스 대통령 선거를 승리?",
+          "source": "publisher-online"
+        },
+        {
+          "en": "win an election",
+          "ko": "선거에서 이기다",
+          "source": "original"
+        },
+        {
+          "en": "a school election",
+          "ko": "학교 선거",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/election-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Who do you think will win the election for class president?",
+        "ko": "누가 당신은 클래스 대통령 선거를 승리?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/election-context-g5.mp3",
+        "audioText": "Who do you think will win the election for class president?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "estimate",
+      "word": "estimate",
+      "core": false,
+      "meaning": {
+        "en": "to make an approximate calculation or judgment",
+        "ko": "어림잡다, 추정하다"
+      },
+      "ipa": "/ˈes.tə.meɪt/",
+      "stress": "ES-ti-mate",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I estimate that it will take twenty minutes to drive home.",
+          "ko": "집에 운전하는 데 20 분 정도 걸릴 것으로 예상됩니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "estimate the cost",
+          "ko": "비용을 어림잡다",
+          "source": "original"
+        },
+        {
+          "en": "estimate the distance",
+          "ko": "거리를 추정하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/estimate-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I estimate that it will take twenty minutes to drive home.",
+        "ko": "집에 운전하는 데 20 분 정도 걸릴 것으로 예상됩니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/estimate-context-g5.mp3",
+        "audioText": "I estimate that it will take twenty minutes to drive home.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "estimation",
+      "word": "estimation",
+      "core": false,
+      "meaning": {
+        "en": "a rough calculation or judgment",
+        "ko": "어림, 추정"
+      },
+      "ipa": "/ˌes.təˈmeɪ.ʃən/",
+      "stress": "es-ti-MA-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "If my estimation is correct, we will be finished by noon.",
+          "ko": "estimation이 올바른 경우, 우리는 noon에 의해 끝날 것입니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a careful estimation",
+          "ko": "신중한 추정",
+          "source": "original"
+        },
+        {
+          "en": "Estimation helps us check an answer.",
+          "ko": "어림은 답을 확인하는 데 도움이 된다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/estimation-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "If my estimation is correct, we will be finished by noon.",
+        "ko": "estimation이 올바른 경우, 우리는 noon에 의해 끝날 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/estimation-context-g5.mp3",
+        "audioText": "If my estimation is correct, we will be finished by noon.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "communicate",
+      "word": "communicate",
+      "core": false,
+      "meaning": {
+        "en": "to share information, ideas, or feelings",
+        "ko": "정보나 생각을 전달하다, 의사소통하다"
+      },
+      "ipa": "/kəˈmjuː.nə.keɪt/",
+      "stress": "com-MU-ni-cate",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 11,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Talk slowly in order to communicate clearly.",
+          "ko": "명확하게 의사 소통하기 위해 천천히 이야기하십시오.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "communicate with friends",
+          "ko": "친구들과 의사소통하다",
+          "source": "original"
+        },
+        {
+          "en": "communicate an idea",
+          "ko": "생각을 전달하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/communicate-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Talk slowly in order to communicate clearly.",
+        "ko": "명확하게 의사 소통하기 위해 천천히 이야기하십시오.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/communicate-context-g5.mp3",
+        "audioText": "Talk slowly in order to communicate clearly.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "communication",
+      "word": "communication",
+      "core": false,
+      "meaning": {
+        "en": "the act of sharing information or ideas",
+        "ko": "정보나 생각을 주고받는 의사소통"
+      },
+      "ipa": "/kəˌmjuː.nəˈkeɪ.ʃən/",
+      "stress": "com-mu-ni-CA-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 9,
+            "end": 13,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 11,
+            "end": 13,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Direct communication can prevent any misunderstandings.",
+          "ko": "직접 통신은 어떤 misunderstandings를 막을 수 있습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "clear communication",
+          "ko": "명확한 의사소통",
+          "source": "original"
+        },
+        {
+          "en": "Communication helps a team work together.",
+          "ko": "의사소통은 팀이 함께 일하는 데 도움이 된다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/communication-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Direct communication can prevent any misunderstandings.",
+        "ko": "직접 통신은 어떤 misunderstandings를 막을 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/communication-context-g5.mp3",
+        "audioText": "Direct communication can prevent any misunderstandings.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "decorate",
+      "word": "decorate",
+      "core": false,
+      "meaning": {
+        "en": "to make something look attractive by adding things",
+        "ko": "꾸미다, 장식하다"
+      },
+      "ipa": "/ˈdek.ə.reɪt/",
+      "stress": "DEC-o-rate",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The designer will decorate the room in blues and greens.",
+          "ko": "디자이너는 파란색과 녹색의 방을 장식합니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "decorate a cake",
+          "ko": "케이크를 꾸미다",
+          "source": "original"
+        },
+        {
+          "en": "decorate the classroom",
+          "ko": "교실을 장식하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/decorate-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The designer will decorate the room in blues and greens.",
+        "ko": "디자이너는 파란색과 녹색의 방을 장식합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/decorate-context-g5.mp3",
+        "audioText": "The designer will decorate the room in blues and greens.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "decoration",
+      "word": "decoration",
+      "core": false,
+      "meaning": {
+        "en": "something used to make a place or object attractive",
+        "ko": "장식, 장식품"
+      },
+      "ipa": "/ˌdek.əˈreɪ.ʃən/",
+      "stress": "dec-o-RA-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The wreath was a lovely decoration on the front door.",
+          "ko": "wreath는 정면 문에 사랑스러운 훈장이었습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a paper decoration",
+          "ko": "종이 장식품",
+          "source": "original"
+        },
+        {
+          "en": "hang a decoration",
+          "ko": "장식품을 걸다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/decoration-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The wreath was a lovely decoration on the front door.",
+        "ko": "wreath는 정면 문에 사랑스러운 훈장이었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/decoration-context-g5.mp3",
+        "audioText": "The wreath was a lovely decoration on the front door.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "connection",
+      "word": "connection",
+      "core": false,
+      "meaning": {
+        "en": "a link or relationship between things or people",
+        "ko": "연결, 관계"
+      },
+      "ipa": "/kəˈnek.ʃən/",
+      "stress": "con-NEC-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The connection to the Internet was lost.",
+          "ko": "인터넷에 연결이 손실되었습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "an internet connection",
+          "ko": "인터넷 연결",
+          "source": "original"
+        },
+        {
+          "en": "a connection between two ideas",
+          "ko": "두 생각 사이의 관계",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/connection-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The connection to the Internet was lost.",
+        "ko": "인터넷에 연결이 손실되었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/connection-context-g5.mp3",
+        "audioText": "The connection to the Internet was lost.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "object",
+      "word": "object",
+      "core": false,
+      "meaning": {
+        "en": "to disagree with something or express opposition",
+        "ko": "반대하다, 이의를 제기하다"
+      },
+      "ipa": "/əbˈdʒekt/",
+      "stress": "ob-JECT",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do you object to going out to dinner tonight?",
+          "ko": "저녁 식사부터 밤까지 갈 수 있습니까?",
+          "source": "publisher-online"
+        },
+        {
+          "en": "object to the plan",
+          "ko": "그 계획에 반대하다",
+          "source": "original"
+        },
+        {
+          "en": "I object to unfair rules.",
+          "ko": "나는 불공정한 규칙에 반대한다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/object-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Do you object to going out to dinner tonight?",
+        "ko": "저녁 식사부터 밤까지 갈 수 있습니까?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/object-context-g5.mp3",
+        "audioText": "Do you object to going out to dinner tonight?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "inspection",
+      "word": "inspection",
+      "core": false,
+      "meaning": {
+        "en": "a careful examination",
+        "ko": "자세한 검사, 점검"
+      },
+      "ipa": "/ɪnˈspek.ʃən/",
+      "stress": "in-SPEC-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The soldiers prepared for the daily inspection.",
+          "ko": "매일 검사를 준비하는 군인.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a safety inspection",
+          "ko": "안전 점검",
+          "source": "original"
+        },
+        {
+          "en": "pass an inspection",
+          "ko": "검사를 통과하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/inspection-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The soldiers prepared for the daily inspection.",
+        "ko": "매일 검사를 준비하는 군인.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/inspection-context-g5.mp3",
+        "audioText": "The soldiers prepared for the daily inspection.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "objection",
+      "word": "objection",
+      "core": false,
+      "meaning": {
+        "en": "a statement or feeling of disagreement",
+        "ko": "반대, 이의"
+      },
+      "ipa": "/əbˈdʒek.ʃən/",
+      "stress": "ob-JEC-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I prefer gloves and have an objection to wearing mittens.",
+          "ko": "나는 장갑을 더 좋아하며 벙어리장갑을 끼는 데 반대한다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "raise an objection",
+          "ko": "이의를 제기하다",
+          "source": "original"
+        },
+        {
+          "en": "an objection to the rule",
+          "ko": "그 규칙에 대한 반대",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/objection-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I prefer gloves and have an objection to wearing mittens.",
+        "ko": "나는 장갑을 더 좋아하며 벙어리장갑을 끼는 데 반대한다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/objection-context-g5.mp3",
+        "audioText": "I prefer gloves and have an objection to wearing mittens.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "inspect",
+      "word": "inspect",
+      "core": false,
+      "meaning": {
+        "en": "to look at something carefully to check it",
+        "ko": "자세히 살펴보다, 점검하다"
+      },
+      "ipa": "/ɪnˈspekt/",
+      "stress": "in-SPECT",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "He will inspect the document for errors.",
+          "ko": "그는 오류에 대한 문서를 검사합니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "inspect the building",
+          "ko": "건물을 점검하다",
+          "source": "original"
+        },
+        {
+          "en": "inspect the bicycle brakes",
+          "ko": "자전거 브레이크를 점검하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/inspect-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "He will inspect the document for errors.",
+        "ko": "그는 오류에 대한 문서를 검사합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/inspect-context-g5.mp3",
+        "audioText": "He will inspect the document for errors.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "connect",
+      "word": "connect",
+      "core": false,
+      "meaning": {
+        "en": "to join or link things together",
+        "ko": "잇다, 연결하다"
+      },
+      "ipa": "/kəˈnekt/",
+      "stress": "con-NECT",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The bridge will connect the two towns.",
+          "ko": "다리는 두 도시를 연결합니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "connect the dots",
+          "ko": "점들을 잇다",
+          "source": "original"
+        },
+        {
+          "en": "connect two computers",
+          "ko": "컴퓨터 두 대를 연결하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/connect-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The bridge will connect the two towns.",
+        "ko": "다리는 두 도시를 연결합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/connect-context-g5.mp3",
+        "audioText": "The bridge will connect the two towns.",
+        "source": "publisher-online"
+      }
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "title": {
+        "en": "Consonant Changes",
+        "ko": "접미사에 따른 자음 변화"
+      },
+      "body": {
+        "en": "Notice how a consonant sound may change when -ion, -ian, or -ial is added.",
+        "ko": "-ion, -ian, -ial을 붙일 때 자음 소리가 어떻게 바뀌는지 살펴보세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Hear, inspect, then spell",
+        "ko": "듣고, 살피고, 철자를 말해요"
+      },
+      "body": {
+        "en": "Say the word slowly, locate the target pattern, and spell the whole word.",
+        "ko": "단어를 천천히 말하고 목표 규칙을 찾은 뒤 전체 철자를 말하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Use meaning to confirm spelling",
+        "ko": "뜻으로 철자를 확인해요"
+      },
+      "body": {
+        "en": "Read the complete sentence before choosing a spelling.",
+        "ko": "철자를 고르기 전에 전체 문장을 읽으세요."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "activity-1",
+      "section": {
+        "en": "Activity 1",
+        "ko": "활동 1"
+      },
+      "prompt": {
+        "en": "Sort and spell these words: migrate, instruct, mathematics.",
+        "ko": "다음 단어를 분류하고 철자를 말하세요: migrate, instruct, mathematics."
+      },
+      "answers": [
+        "migrate",
+        "instruct",
+        "mathematics"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 104,
+      "kind": "sort"
+    },
+    {
+      "id": "activity-2",
+      "section": {
+        "en": "Activity 2",
+        "ko": "활동 2"
+      },
+      "prompt": {
+        "en": "Which spelling word means “to teach or tell someone how to do something” ?",
+        "ko": "‘가르치다, 방법을 알려 주다’라는 뜻의 철자 단어는 무엇인가요?"
+      },
+      "answers": [
+        "instruct"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 104,
+      "kind": "fill"
+    },
+    {
+      "id": "activity-3",
+      "section": {
+        "en": "Activity 3",
+        "ko": "활동 3"
+      },
+      "prompt": {
+        "en": "Complete the sentence: Algebra is part of ___.",
+        "ko": "문장을 완성하세요: Algebra는 수학의 일부입니다."
+      },
+      "answers": [
+        "mathematics"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 105,
+      "kind": "context"
+    },
+    {
+      "id": "activity-4",
+      "section": {
+        "en": "Activity 4",
+        "ko": "활동 4"
+      },
+      "prompt": {
+        "en": "Mark the Unit 19 spelling pattern in abbreviate.",
+        "ko": "abbreviate에서 19단원 철자 규칙 부분을 표시하세요."
+      },
+      "answers": [
+        "abbreviate"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 105,
+      "kind": "pattern"
+    },
+    {
+      "id": "activity-5",
+      "section": {
+        "en": "Activity 5",
+        "ko": "활동 5"
+      },
+      "prompt": {
+        "en": "Listen, say, and spell erode; then read its first expression.",
+        "ko": "erode를 듣고 말하고 철자를 말한 뒤 첫 표현을 읽으세요."
+      },
+      "answers": [
+        "erode"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 106,
+      "kind": "speaking"
+    },
+    {
+      "id": "activity-6",
+      "section": {
+        "en": "Activity 6",
+        "ko": "활동 6"
+      },
+      "prompt": {
+        "en": "Which spelling word means “relating to the eye or sight” ?",
+        "ko": "‘눈이나 시각과 관련된’라는 뜻의 철자 단어는 무엇인가요?"
+      },
+      "answers": [
+        "optic"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 106,
+      "kind": "fill"
+    },
+    {
+      "id": "activity-7",
+      "section": {
+        "en": "Activity 7",
+        "ko": "활동 7"
+      },
+      "prompt": {
+        "en": "Sort and spell these words: optic, abbreviation, erosion, elect.",
+        "ko": "다음 단어를 분류하고 철자를 말하세요: optic, abbreviation, erosion, elect."
+      },
+      "answers": [
+        "optic",
+        "abbreviation",
+        "erosion",
+        "elect"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 107,
+      "kind": "sort"
+    },
+    {
+      "id": "activity-8",
+      "section": {
+        "en": "Activity 8",
+        "ko": "활동 8"
+      },
+      "prompt": {
+        "en": "Complete the sentence: Grass can stop ___.",
+        "ko": "문장을 완성하세요: 잔디는 부식을 막을 수 있습니다."
+      },
+      "answers": [
+        "erosion"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 107,
+      "kind": "context"
+    },
+    {
+      "id": "activity-9",
+      "section": {
+        "en": "Activity 9",
+        "ko": "활동 9"
+      },
+      "prompt": {
+        "en": "Mark the Unit 19 spelling pattern in elect.",
+        "ko": "elect에서 19단원 철자 규칙 부분을 표시하세요."
+      },
+      "answers": [
+        "elect"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 108,
+      "kind": "pattern"
+    },
+    {
+      "id": "activity-10",
+      "section": {
+        "en": "Activity 10",
+        "ko": "활동 10"
+      },
+      "prompt": {
+        "en": "Listen, say, and spell election; then read its first expression.",
+        "ko": "election를 듣고 말하고 철자를 말한 뒤 첫 표현을 읽으세요."
+      },
+      "answers": [
+        "election"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 108,
+      "kind": "speaking"
+    }
+  ],
+  "presentation": {
+    "hero": {
+      "title": {
+        "en": "Consonant Changes",
+        "ko": "접미사에 따른 자음 변화"
+      },
+      "intro": {
+        "en": "Notice how a consonant sound may change when -ion, -ian, or -ial is added.",
+        "ko": "-ion, -ian, -ial을 붙일 때 자음 소리가 어떻게 바뀌는지 살펴보세요."
+      }
+    },
+    "weeklyPlan": [
+      {
+        "en": "Read and hear the core words",
+        "ko": "기본 단어를 읽고 들어요"
+      },
+      {
+        "en": "Mark the unit spelling pattern",
+        "ko": "단원의 철자 규칙을 표시해요"
+      },
+      {
+        "en": "Study extension or review words",
+        "ko": "확장 또는 복습 단어를 배워요"
+      },
+      {
+        "en": "Spell each word aloud",
+        "ko": "각 단어의 철자를 소리 내어 말해요"
+      },
+      {
+        "en": "Complete source-based activities",
+        "ko": "교과서 기반 활동을 완료해요"
+      }
+    ]
+  }
+}

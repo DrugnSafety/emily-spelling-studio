@@ -1,0 +1,2425 @@
+{
+  "id": "unit-29",
+  "number": 29,
+  "title": {
+    "en": "Unit 29 Word Study",
+    "ko": "29단원 단어 학습"
+  },
+  "topic": {
+    "en": "Suffixes: -ty, -ity, -ness, -ment, -ive",
+    "ko": "접미사: -ty, -ity, -ness, -ment, -ive"
+  },
+  "overview": {
+    "en": "These suffixes usually form nouns that name a quality, state, action, or person.",
+    "ko": "이 접미사들은 보통 성질·상태·행동·사람을 나타내는 명사를 만듭니다."
+  },
+  "sourcePages": [
+    162,
+    163,
+    164,
+    165,
+    166,
+    167
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u29r2",
+    "status": "metadata-imported-audio-not-playback-verified",
+    "note": {
+      "en": "Publisher metadata supports word and context matching. Audio playback has not been verified in this draft.",
+      "ko": "출판사 메타데이터로 단어와 문장을 대조했습니다. 이 초안에서는 음원 재생을 검증하지 않았습니다."
+    }
+  },
+  "words": [
+    {
+      "id": "vanity",
+      "word": "vanity",
+      "core": true,
+      "meaning": {
+        "en": "too much pride in one's appearance or achievements",
+        "ko": "외모나 성취에 대한 지나친 자만심"
+      },
+      "ipa": "/ˈvænəti/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Some movie stars display vanity.",
+          "ko": "일부 영화배우들은 허영심을 드러냅니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "display vanity",
+          "ko": "허영심을 드러내다",
+          "source": "original"
+        },
+        {
+          "en": "an act of vanity",
+          "ko": "허영에서 나온 행동",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vanity-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The actress displays vanity.",
+        "ko": "여배우가 허영심을 드러낸다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vanity-context-g5.mp3",
+        "audioText": "The actress displays vanity.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "humanity",
+      "word": "humanity",
+      "core": true,
+      "meaning": {
+        "en": "all human beings considered as a group",
+        "ko": "인류 전체"
+      },
+      "ipa": "/hjuˈmænəti/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A doctor can help humanity.",
+          "ko": "의사는 인류를 도울 수 있습니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "help humanity",
+          "ko": "인류를 돕다",
+          "source": "original"
+        },
+        {
+          "en": "a benefit to humanity",
+          "ko": "인류에게 주는 이익",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/humanity-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "A doctor can help humanity.",
+        "ko": "의사는 인류를 도울 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/humanity-context-g5.mp3",
+        "audioText": "A doctor can help humanity.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "sickness",
+      "word": "sickness",
+      "core": true,
+      "meaning": {
+        "en": "the condition of being ill",
+        "ko": "아픈 상태, 질병"
+      },
+      "ipa": "/ˈsɪknəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The baby’s sickness lasted a week.",
+          "ko": "아기의 병은 일주일 동안 지속되었습니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "recover from sickness",
+          "ko": "병에서 회복하다",
+          "source": "original"
+        },
+        {
+          "en": "motion sickness",
+          "ko": "멀미",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/sickness-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The baby’s sickness lasted a week.",
+        "ko": "아기의 병은 일주일 동안 지속되었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/sickness-context-g5.mp3",
+        "audioText": "The baby’s sickness lasted a week.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "amusement",
+      "word": "amusement",
+      "core": true,
+      "meaning": {
+        "en": "enjoyment or entertainment",
+        "ko": "즐거움이나 오락"
+      },
+      "ipa": "/əˈmjuːzmənt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A playground provides amusement.",
+          "ko": "놀이터는 즐거움을 선사합니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "provide amusement",
+          "ko": "즐거움을 주다",
+          "source": "original"
+        },
+        {
+          "en": "an amusement park",
+          "ko": "놀이공원",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/amusement-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "A playground provides amusement.",
+        "ko": "놀이터는 즐거움을 선사합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/amusement-context-g5.mp3",
+        "audioText": "A playground provides amusement.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "detective",
+      "word": "detective",
+      "core": true,
+      "meaning": {
+        "en": "a person whose job is to investigate crimes or mysteries",
+        "ko": "범죄나 수수께끼를 조사하는 탐정 또는 수사관"
+      },
+      "ipa": "/dɪˈtektɪv/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A detective looks for evidence.",
+          "ko": "형사는 증거를 찾습니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "a police detective",
+          "ko": "경찰 수사관",
+          "source": "original"
+        },
+        {
+          "en": "the detective found evidence",
+          "ko": "수사관이 증거를 찾았다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/detective-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "A detective looks for evidence.",
+        "ko": "형사는 증거를 찾습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/detective-context-g5.mp3",
+        "audioText": "A detective looks for evidence.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "loyalty",
+      "word": "loyalty",
+      "core": true,
+      "meaning": {
+        "en": "the quality of remaining faithful to a person, group, or idea",
+        "ko": "사람, 집단, 생각을 변함없이 지지하는 충성심"
+      },
+      "ipa": "/ˈlɔɪəlti/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Her loyalty is to her family.",
+          "ko": "그녀의 충성심은 가족에 대한 것입니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "show loyalty",
+          "ko": "충성심을 보이다",
+          "source": "original"
+        },
+        {
+          "en": "loyalty to the team",
+          "ko": "팀에 대한 충성심",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/loyalty-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Her loyalty is to her family.",
+        "ko": "그녀의 충성심은 가족에 대한 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/loyalty-context-g5.mp3",
+        "audioText": "Her loyalty is to her family.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "majority",
+      "word": "majority",
+      "core": true,
+      "meaning": {
+        "en": "more than half of a group",
+        "ko": "한 집단의 절반이 넘는 다수"
+      },
+      "ipa": "/məˈdʒɔːrəti/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The majority of us wanted a party.",
+          "ko": "우리 대부분은 파티를 원했습니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "the majority of students",
+          "ko": "학생 대부분",
+          "source": "original"
+        },
+        {
+          "en": "win a majority",
+          "ko": "과반수를 얻다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/majority-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The majority of us wanted a party.",
+        "ko": "우리 대부분은 파티를 원했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/majority-context-g5.mp3",
+        "audioText": "The majority of us wanted a party.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "gentleness",
+      "word": "gentleness",
+      "core": true,
+      "meaning": {
+        "en": "the quality of being kind, calm, and not rough",
+        "ko": "친절하고 차분하며 부드러운 성품"
+      },
+      "ipa": "/ˈdʒentəlnəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Their gentleness is admirable.",
+          "ko": "그들의 온화함은 감탄할 만하다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "treat it with gentleness",
+          "ko": "부드럽게 다루다",
+          "source": "original"
+        },
+        {
+          "en": "admire her gentleness",
+          "ko": "그녀의 온화함을 칭찬하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/gentleness-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "She admires the doe’s gentleness.",
+        "ko": "그녀는 암사슴의 온유함을 존경합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/gentleness-context-g5.mp3",
+        "audioText": "She admires the doe’s gentleness.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "argument",
+      "word": "argument",
+      "core": true,
+      "meaning": {
+        "en": "a disagreement in which people express different opinions",
+        "ko": "서로 다른 의견을 표현하는 논쟁"
+      },
+      "ipa": "/ˈɑːrɡjəmənt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The argument is about politics.",
+          "ko": "논쟁은 정치에 관한 것입니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "have an argument",
+          "ko": "말다툼하다",
+          "source": "original"
+        },
+        {
+          "en": "settle the argument",
+          "ko": "논쟁을 해결하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/argument-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The argument is about politics.",
+        "ko": "논쟁은 정치에 관한 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/argument-context-g5.mp3",
+        "audioText": "The argument is about politics.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "humidity",
+      "word": "humidity",
+      "core": true,
+      "meaning": {
+        "en": "the amount of water vapor in the air",
+        "ko": "공기 중 수증기의 양, 습도"
+      },
+      "ipa": "/hjuˈmɪdəti/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "This humidity curls my hair.",
+          "ko": "이 습기로 인해 머리카락이 말립니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "high humidity",
+          "ko": "높은 습도",
+          "source": "original"
+        },
+        {
+          "en": "measure the humidity",
+          "ko": "습도를 재다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/humidity-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "This humidity curls my hair.",
+        "ko": "이 습기로 인해 머리카락이 말립니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/humidity-context-g5.mp3",
+        "audioText": "This humidity curls my hair.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "ability",
+      "word": "ability",
+      "core": true,
+      "meaning": {
+        "en": "the skill or power needed to do something",
+        "ko": "무언가를 할 수 있는 능력"
+      },
+      "ipa": "/əˈbɪləti/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Your singing ability is exceptional.",
+          "ko": "당신의 노래 실력은 탁월해요.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "singing ability",
+          "ko": "노래하는 능력",
+          "source": "original"
+        },
+        {
+          "en": "improve your ability",
+          "ko": "능력을 향상하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/ability-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Tim’s singing ability is exceptional.",
+        "ko": "팀의 노래 실력은 탁월하다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/ability-context-g5.mp3",
+        "audioText": "Tim’s singing ability is exceptional.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "blindness",
+      "word": "blindness",
+      "core": true,
+      "meaning": {
+        "en": "the condition of being unable to see",
+        "ko": "볼 수 없는 상태, 실명"
+      },
+      "ipa": "/ˈblaɪndnəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Some blindness begins at birth.",
+          "ko": "일부 실명은 출생 시부터 시작됩니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "prevent blindness",
+          "ko": "실명을 예방하다",
+          "source": "original"
+        },
+        {
+          "en": "live with blindness",
+          "ko": "시각 장애를 지니고 살다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/blindness-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Saul’s blindness began at birth.",
+        "ko": "사울의 눈이 먼 것은 태어날 때부터 시작되었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/blindness-context-g5.mp3",
+        "audioText": "Saul’s blindness began at birth.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "activity",
+      "word": "activity",
+      "core": true,
+      "meaning": {
+        "en": "something that people do for work, learning, or enjoyment",
+        "ko": "일, 학습, 즐거움을 위해 하는 활동"
+      },
+      "ipa": "/ækˈtɪvəti/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "An art activity would be fun.",
+          "ko": "미술 활동이 재미있을 것 같아요.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "an art activity",
+          "ko": "미술 활동",
+          "source": "original"
+        },
+        {
+          "en": "outdoor activity",
+          "ko": "야외 활동",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/activity-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "An art activity would be fun.",
+        "ko": "미술 활동이 재미있을 것 같아요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/activity-context-g5.mp3",
+        "audioText": "An art activity would be fun.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "relative",
+      "word": "relative",
+      "core": true,
+      "meaning": {
+        "en": "a member of your family",
+        "ko": "가족이나 친척 관계인 사람"
+      },
+      "ipa": "/ˈrelətɪv/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I have a relative who is famous.",
+          "ko": "제겐 유명한 친척이 있어요.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "visit a relative",
+          "ko": "친척을 방문하다",
+          "source": "original"
+        },
+        {
+          "en": "a close relative",
+          "ko": "가까운 친척",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/relative-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I have a relative who is famous.",
+        "ko": "제겐 유명한 친척이 있어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/relative-context-g5.mp3",
+        "audioText": "I have a relative who is famous.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "employment",
+      "word": "employment",
+      "core": true,
+      "meaning": {
+        "en": "paid work or the state of having a job",
+        "ko": "보수를 받는 일 또는 고용 상태"
+      },
+      "ipa": "/ɪmˈplɔɪmənt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Rosa needs summer employment.",
+          "ko": "로사는 여름 일자리가 필요합니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "find employment",
+          "ko": "일자리를 구하다",
+          "source": "original"
+        },
+        {
+          "en": "summer employment",
+          "ko": "여름철 일자리",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/employment-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Rosa needs summer employment.",
+        "ko": "로사는 여름 일자리가 필요합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/employment-context-g5.mp3",
+        "audioText": "Rosa needs summer employment.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "specialty",
+      "word": "specialty",
+      "core": true,
+      "meaning": {
+        "en": "a product, skill, or subject for which someone is especially known",
+        "ko": "특히 잘하거나 유명한 전문 분야 또는 특산품"
+      },
+      "ipa": "/ˈspeʃəlti/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Cherry pie is their specialty.",
+          "ko": "체리 파이는 그곳의 대표 메뉴입니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "the chef's specialty",
+          "ko": "요리사의 특선 요리",
+          "source": "original"
+        },
+        {
+          "en": "a medical specialty",
+          "ko": "의학 전문 분야",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/specialty-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Angel food cake is Ali’s specialty.",
+        "ko": "엔젤푸드케이크는 알리의 특산물이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/specialty-context-g5.mp3",
+        "audioText": "Angel food cake is Ali’s specialty.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "creativity",
+      "word": "creativity",
+      "core": true,
+      "meaning": {
+        "en": "the ability to produce new and original ideas",
+        "ko": "새롭고 독창적인 생각을 만드는 창의성"
+      },
+      "ipa": "/ˌkriːeɪˈtɪvəti/",
+      "stress": "third syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 8,
+            "end": 10,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "With creativity, we can improve it.",
+          "ko": "창의성을 발휘하면 이를 개선할 수 있습니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "show creativity",
+          "ko": "창의성을 보이다",
+          "source": "original"
+        },
+        {
+          "en": "encourage creativity",
+          "ko": "창의성을 북돋다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/creativity-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "With creativity, we can improve it.",
+        "ko": "창의성을 발휘하면 이를 개선할 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/creativity-context-g5.mp3",
+        "audioText": "With creativity, we can improve it.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "arrangement",
+      "word": "arrangement",
+      "core": true,
+      "meaning": {
+        "en": "a group of things placed in a particular order or position",
+        "ko": "여러 물건을 특정한 순서나 위치로 배치한 것"
+      },
+      "ipa": "/əˈreɪndʒmənt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 11,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The flower arrangement goes here.",
+          "ko": "꽃꽂이는 여기에 놓습니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "a flower arrangement",
+          "ko": "꽃꽂이",
+          "source": "original"
+        },
+        {
+          "en": "change the seating arrangement",
+          "ko": "좌석 배치를 바꾸다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/arrangement-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The flower arrangement goes here.",
+        "ko": "꽃꽂이는 여기에 놓습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/arrangement-context-g5.mp3",
+        "audioText": "The flower arrangement goes here.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "swiftness",
+      "word": "swiftness",
+      "core": true,
+      "meaning": {
+        "en": "the quality of moving or happening quickly",
+        "ko": "빠르게 움직이거나 일어나는 성질, 신속함"
+      },
+      "ipa": "/ˈswɪftnəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The cheetah is known for swiftness.",
+          "ko": "치타는 빠른 것으로 유명합니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "known for swiftness",
+          "ko": "빠르기로 알려진",
+          "source": "original"
+        },
+        {
+          "en": "act with swiftness",
+          "ko": "신속하게 행동하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/swiftness-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The cheetah is known for swiftness.",
+        "ko": "치타는 빠른 것으로 유명합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/swiftness-context-g5.mp3",
+        "audioText": "The cheetah is known for swiftness.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "tardiness",
+      "word": "tardiness",
+      "core": true,
+      "meaning": {
+        "en": "the habit or condition of being late",
+        "ko": "늦는 습관이나 지각한 상태"
+      },
+      "ipa": "/ˈtɑːrdinəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "This note will explain my tardiness.",
+          "ko": "이 쪽지는 제가 지각한 것에 대해 설명해줄 것입니다.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "en": "explain the tardiness",
+          "ko": "지각을 설명하다",
+          "source": "original"
+        },
+        {
+          "en": "repeated tardiness",
+          "ko": "반복되는 지각",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tardiness-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "This note will explain my tardiness.",
+        "ko": "이 쪽지는 제가 지각한 것에 대해 설명해줄 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tardiness-context-g5.mp3",
+        "audioText": "This note will explain my tardiness.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "agreement",
+      "word": "agreement",
+      "core": false,
+      "meaning": {
+        "en": "a decision or arrangement accepted by two or more people",
+        "ko": "두 사람 이상이 받아들인 합의나 약속"
+      },
+      "ipa": "/əˈɡriːmənt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "According to our agreement, it's your turn to mow the lawn.",
+          "ko": "우리의 합의에 따르면 이제 잔디를 깎을 차례입니다.",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "reach an agreement",
+          "ko": "합의에 이르다",
+          "source": "original"
+        },
+        {
+          "en": "sign an agreement",
+          "ko": "협정에 서명하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/agreement-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "According to our agreement, it's your turn to mow the lawn.",
+        "ko": "우리의 합의에 따르면 이제 잔디를 깎을 차례입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/agreement-context-g5.mp3",
+        "audioText": "According to our agreement, it's your turn to mow the lawn.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "boldness",
+      "word": "boldness",
+      "core": false,
+      "meaning": {
+        "en": "the quality of being confident and willing to take risks",
+        "ko": "자신감 있게 위험을 감수하는 대담함"
+      },
+      "ipa": "/ˈboʊldnəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I admire her boldness and strength in times of difficulty.",
+          "ko": "나는 어려울 때 그녀의 담대함과 강인함을 존경합니다.",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "speak with boldness",
+          "ko": "대담하게 말하다",
+          "source": "original"
+        },
+        {
+          "en": "admire her boldness",
+          "ko": "그녀의 대담함을 높이 평가하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/boldness-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I admire her boldness and strength in times of difficulty.",
+        "ko": "나는 어려울 때 그녀의 담대함과 강인함을 존경합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/boldness-context-g5.mp3",
+        "audioText": "I admire her boldness and strength in times of difficulty.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "fitness",
+      "word": "fitness",
+      "core": false,
+      "meaning": {
+        "en": "the condition of being physically healthy and strong",
+        "ko": "신체가 건강하고 튼튼한 상태, 체력"
+      },
+      "ipa": "/ˈfɪtnəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "In today's fitness class, we worked on strengthening leg muscles.",
+          "ko": "오늘 피트니스 수업에서는 다리 근육 강화 운동을 진행했습니다.",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "improve your fitness",
+          "ko": "체력을 향상하다",
+          "source": "original"
+        },
+        {
+          "en": "a fitness class",
+          "ko": "체력 단련 수업",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/fitness-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "In today's fitness class, we worked on strengthening leg muscles.",
+        "ko": "오늘 피트니스 수업에서는 다리 근육 강화 운동을 진행했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/fitness-context-g5.mp3",
+        "audioText": "In today's fitness class, we worked on strengthening leg muscles.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "sadness",
+      "word": "sadness",
+      "core": false,
+      "meaning": {
+        "en": "the feeling of being unhappy",
+        "ko": "마음이 불행하거나 슬픈 감정"
+      },
+      "ipa": "/ˈsædnəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I laughed so hard, and my sadness went away.",
+          "ko": "나는 너무 많이 웃었고 슬픔이 사라졌습니다.",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "feel deep sadness",
+          "ko": "깊은 슬픔을 느끼다",
+          "source": "original"
+        },
+        {
+          "en": "express sadness",
+          "ko": "슬픔을 표현하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/sadness-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I laughed so hard, and my sadness went away.",
+        "ko": "나는 너무 많이 웃었고 슬픔이 사라졌습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/sadness-context-g5.mp3",
+        "audioText": "I laughed so hard, and my sadness went away.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "treatment",
+      "word": "treatment",
+      "core": false,
+      "meaning": {
+        "en": "medical care given to cure or manage an illness or injury",
+        "ko": "질병이나 부상을 치료하거나 관리하는 의료 행위"
+      },
+      "ipa": "/ˈtriːtmənt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I'm getting treatment for my sprained foot.",
+          "ko": "발을 삐어서 치료를 받고 있어요.",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "receive treatment",
+          "ko": "치료를 받다",
+          "source": "original"
+        },
+        {
+          "en": "medical treatment",
+          "ko": "의학적 치료",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/treatment-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I'm getting treatment for my sprained foot.",
+        "ko": "발을 삐어서 치료를 받고 있어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/treatment-context-g5.mp3",
+        "audioText": "I'm getting treatment for my sprained foot.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "assignment",
+      "word": "assignment",
+      "core": false,
+      "meaning": {
+        "en": "a task given to someone as part of work or study",
+        "ko": "업무나 학습의 일부로 주어진 과제"
+      },
+      "ipa": "/əˈsaɪnmənt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Can you complete the math assignment on time?",
+          "ko": "수학 과제를 제시간에 완료할 수 있나요?",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "finish the assignment",
+          "ko": "과제를 끝내다",
+          "source": "original"
+        },
+        {
+          "en": "a reading assignment",
+          "ko": "읽기 과제",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/assignment-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Can you complete the math assignment on time?",
+        "ko": "수학 과제를 제시간에 완료할 수 있나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/assignment-context-g5.mp3",
+        "audioText": "Can you complete the math assignment on time?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "authority",
+      "word": "authority",
+      "core": false,
+      "meaning": {
+        "en": "the power or right to make decisions and give orders",
+        "ko": "결정하고 명령할 수 있는 권한"
+      },
+      "ipa": "/əˈθɔːrəti/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The play's director has the authority to hire actors.",
+          "ko": "연극감독은 배우를 고용할 권한을 갖고 있다.",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "have the authority",
+          "ko": "권한을 가지다",
+          "source": "original"
+        },
+        {
+          "en": "local authority",
+          "ko": "지방 당국",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/authority-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The play's director has the authority to hire actors.",
+        "ko": "연극감독은 배우를 고용할 권한을 갖고 있다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/authority-context-g5.mp3",
+        "audioText": "The play's director has the authority to hire actors.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "development",
+      "word": "development",
+      "core": false,
+      "meaning": {
+        "en": "the process of growing, changing, or becoming more advanced",
+        "ko": "성장하거나 변화하여 발전하는 과정"
+      },
+      "ipa": "/dɪˈveləpmənt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 11,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I'm working on the development of my writing skills.",
+          "ko": "나는 글쓰기 능력을 개발하기 위해 노력하고 있습니다.",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "child development",
+          "ko": "아동 발달",
+          "source": "original"
+        },
+        {
+          "en": "support development",
+          "ko": "발전을 지원하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/development-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I'm working on the development of my writing skills.",
+        "ko": "나는 글쓰기 능력을 개발하기 위해 노력하고 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/development-context-g5.mp3",
+        "audioText": "I'm working on the development of my writing skills.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "document",
+      "word": "document",
+      "core": false,
+      "meaning": {
+        "en": "a written or digital record that provides information",
+        "ko": "정보를 제공하는 문서나 디지털 기록"
+      },
+      "ipa": "/ˈdɑːkjəmənt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Proofread the document and correct any errors.",
+          "ko": "문서를 교정하고 오류가 있으면 수정하세요.",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "sign the document",
+          "ko": "문서에 서명하다",
+          "source": "original"
+        },
+        {
+          "en": "an official document",
+          "ko": "공식 문서",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/document-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Proofread the document and correct any errors.",
+        "ko": "문서를 교정하고 오류가 있으면 수정하세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/document-context-g5.mp3",
+        "audioText": "Proofread the document and correct any errors.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "opportunity",
+      "word": "opportunity",
+      "core": false,
+      "meaning": {
+        "en": "a chance to do something",
+        "ko": "무언가를 할 수 있는 기회"
+      },
+      "ipa": "/ˌɑːpərˈtuːnəti/",
+      "stress": "third syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 11,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "This business opportunity sounds too good to be true.",
+          "ko": "이 사업 기회는 믿기 어려울 만큼 좋은 것 같습니다.",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "have an opportunity",
+          "ko": "기회를 얻다",
+          "source": "original"
+        },
+        {
+          "en": "a learning opportunity",
+          "ko": "학습 기회",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/opportunity-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "This business opportunity sounds too good to be true.",
+        "ko": "이 사업 기회는 믿기 어려울 만큼 좋은 것 같습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/opportunity-context-g5.mp3",
+        "audioText": "This business opportunity sounds too good to be true.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "replacement",
+      "word": "replacement",
+      "core": false,
+      "meaning": {
+        "en": "a person or thing that takes the place of another",
+        "ko": "다른 사람이나 물건을 대신하는 대체물"
+      },
+      "ipa": "/rɪˈpleɪsmənt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 11,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The repair shop ordered a replacement part.",
+          "ko": "수리점에서 교체 부품을 주문했습니다.",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "find a replacement",
+          "ko": "대체할 사람이나 물건을 찾다",
+          "source": "original"
+        },
+        {
+          "en": "a replacement part",
+          "ko": "교체 부품",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/replacement-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The repair shop ordered a replacement part.",
+        "ko": "수리점에서 교체 부품을 주문했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/replacement-context-g5.mp3",
+        "audioText": "The repair shop ordered a replacement part.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "promptness",
+      "word": "promptness",
+      "core": false,
+      "meaning": {
+        "en": "the quality of doing something without delay",
+        "ko": "지체 없이 일을 하는 신속함"
+      },
+      "ipa": "/ˈprɑːmptnəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I appreciate your promptness at work.",
+          "ko": "직장에서의 신속성에 감사드립니다.",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "appreciate your promptness",
+          "ko": "신속한 대응에 감사하다",
+          "source": "original"
+        },
+        {
+          "en": "known for promptness",
+          "ko": "신속함으로 알려진",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/promptness-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I appreciate your promptness at work.",
+        "ko": "직장에서의 신속성에 감사드립니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/promptness-context-g5.mp3",
+        "audioText": "I appreciate your promptness at work.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "mobility",
+      "word": "mobility",
+      "core": false,
+      "meaning": {
+        "en": "the ability to move freely and easily",
+        "ko": "자유롭고 쉽게 움직일 수 있는 능력, 이동성"
+      },
+      "ipa": "/moʊˈbɪləti/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Physical therapists can help with mobility problems.",
+          "ko": "물리 치료사는 이동성 문제에 도움을 줄 수 있습니다.",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "improve mobility",
+          "ko": "이동 능력을 향상하다",
+          "source": "original"
+        },
+        {
+          "en": "limited mobility",
+          "ko": "제한된 이동 능력",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mobility-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Physical therapists can help with mobility problems.",
+        "ko": "물리 치료사는 이동성 문제에 도움을 줄 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mobility-context-g5.mp3",
+        "audioText": "Physical therapists can help with mobility problems.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "refreshment",
+      "word": "refreshment",
+      "core": false,
+      "meaning": {
+        "en": "a light snack or drink provided at an event",
+        "ko": "행사에서 제공하는 가벼운 음식이나 음료"
+      },
+      "ipa": "/rɪˈfreʃmənt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 11,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The refreshment stand sold drinks and snacks.",
+          "ko": "매점에서는 음료와 스낵을 판매하고 있었습니다.",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "serve refreshments",
+          "ko": "다과를 제공하다",
+          "source": "original"
+        },
+        {
+          "en": "a light refreshment",
+          "ko": "가벼운 다과",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/refreshment-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The refreshment stand sold drinks and snacks.",
+        "ko": "매점에서는 음료와 스낵을 판매하고 있었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/refreshment-context-g5.mp3",
+        "audioText": "The refreshment stand sold drinks and snacks.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "usefulness",
+      "word": "usefulness",
+      "core": false,
+      "meaning": {
+        "en": "the quality of being helpful or practical",
+        "ko": "도움이 되거나 실용적인 성질, 유용성"
+      },
+      "ipa": "/ˈjuːsfəlnəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "If a knife is dull, it has lost its usefulness.",
+          "ko": "칼이 무뎌지면 쓸모가 없어집니다.",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "prove its usefulness",
+          "ko": "유용성을 입증하다",
+          "source": "original"
+        },
+        {
+          "en": "the usefulness of maps",
+          "ko": "지도의 유용성",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/usefulness-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "If a knife is dull, it has lost its usefulness.",
+        "ko": "칼이 무뎌지면 쓸모가 없어집니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/usefulness-context-g5.mp3",
+        "audioText": "If a knife is dull, it has lost its usefulness.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "maturity",
+      "word": "maturity",
+      "core": false,
+      "meaning": {
+        "en": "the quality of behaving like a responsible adult",
+        "ko": "책임감 있는 어른처럼 행동하는 성숙함"
+      },
+      "ipa": "/məˈtʃʊrəti/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A deer usually reaches maturity at a year old.",
+          "ko": "사슴은 보통 1살이 되면 성숙해집니다.",
+          "source": "publisher-online",
+          "sourcePage": 166
+        },
+        {
+          "en": "show maturity",
+          "ko": "성숙함을 보이다",
+          "source": "original"
+        },
+        {
+          "en": "emotional maturity",
+          "ko": "정서적 성숙",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/maturity-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "A deer usually reaches maturity at a year old.",
+        "ko": "사슴은 보통 1살이 되면 성숙해집니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/maturity-context-g5.mp3",
+        "audioText": "A deer usually reaches maturity at a year old.",
+        "source": "publisher-online"
+      }
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "title": {
+        "en": "Notice the pattern",
+        "ko": "규칙 찾기"
+      },
+      "body": {
+        "en": "These suffixes usually form nouns that name a quality, state, action, or person.",
+        "ko": "이 접미사들은 보통 성질·상태·행동·사람을 나타내는 명사를 만듭니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Say, mark, and spell",
+        "ko": "말하고 표시하고 철자 쓰기"
+      },
+      "body": {
+        "en": "Say each word, mark the stressed syllable, highlight the focus letters, and spell the word aloud.",
+        "ko": "각 단어를 말하고, 강세 음절과 핵심 철자를 표시한 뒤 철자를 소리 내어 말하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Use meaning and context",
+        "ko": "뜻과 문맥 활용하기"
+      },
+      "body": {
+        "en": "Read the source sentence, explain the word in Korean and English, and use it in a new sentence.",
+        "ko": "출처 문장을 읽고 단어 뜻을 한국어와 영어로 설명한 뒤 새 문장을 만드세요."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "u29-activity-1",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 29 word means “too much pride in one's appearance or achievements”?",
+        "ko": "‘외모나 성취에 대한 지나친 자만심’라는 뜻의 29단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "vanity"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 162,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u29-activity-2",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 29 word means “all human beings considered as a group”?",
+        "ko": "‘인류 전체’라는 뜻의 29단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "humanity"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 162,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u29-activity-3",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 29 word means “the condition of being ill”?",
+        "ko": "‘아픈 상태, 질병’라는 뜻의 29단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "sickness"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 162,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u29-activity-4",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 29 word means “enjoyment or entertainment”?",
+        "ko": "‘즐거움이나 오락’라는 뜻의 29단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "amusement"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 162,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u29-activity-5",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 29 word means “a person whose job is to investigate crimes or mysteries”?",
+        "ko": "‘범죄나 수수께끼를 조사하는 탐정 또는 수사관’라는 뜻의 29단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "detective"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 162,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u29-activity-6",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 29 word means “the quality of remaining faithful to a person, group, or idea”?",
+        "ko": "‘사람, 집단, 생각을 변함없이 지지하는 충성심’라는 뜻의 29단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "loyalty"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 162,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u29-activity-7",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 29 word means “more than half of a group”?",
+        "ko": "‘한 집단의 절반이 넘는 다수’라는 뜻의 29단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "majority"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 162,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u29-activity-8",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 29 word means “the quality of being kind, calm, and not rough”?",
+        "ko": "‘친절하고 차분하며 부드러운 성품’라는 뜻의 29단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "gentleness"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 162,
+      "kind": "meaning-practice"
+    }
+  ]
+}

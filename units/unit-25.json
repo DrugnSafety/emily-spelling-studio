@@ -1,0 +1,2712 @@
+{
+  "id": "unit-25",
+  "number": 25,
+  "title": {
+    "en": "Unit 25 Word Study",
+    "ko": "25단원 단어 학습"
+  },
+  "topic": {
+    "en": "Suffixes: -or, -er, -ist",
+    "ko": "접미사 -or, -er, -ist"
+  },
+  "overview": {
+    "en": "Use -or, -er, and -ist to name a person who performs an action or role.",
+    "ko": "-or, -er, -ist를 사용하여 행동이나 역할을 하는 사람을 나타내세요."
+  },
+  "sourcePages": [
+    138,
+    139,
+    140,
+    141,
+    142,
+    143
+  ],
+  "sourcePdfPages": [
+    141,
+    142,
+    143,
+    144,
+    145,
+    146
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u25r2",
+    "status": "publisher-metadata-crosschecked",
+    "note": {
+      "en": "Publisher metadata is a cross-check; textbook OCR is the source for core order and core sentences.",
+      "ko": "출판사 메타데이터는 교차 확인용이며 기본 단어 순서와 문장은 교과서 OCR을 따릅니다."
+    }
+  },
+  "words": [
+    {
+      "id": "director",
+      "word": "director",
+      "core": true,
+      "meaning": {
+        "en": "a person who directs a play, film, or organization",
+        "ko": "연극·영화·조직을 지휘하는 감독 또는 책임자"
+      },
+      "ipa": "/dəˈrektər/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The play has a great director.",
+          "ko": "그 연극에는 훌륭한 감독이 있다.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "a film director",
+          "ko": "영화감독",
+          "source": "original"
+        },
+        {
+          "en": "the director of the play",
+          "ko": "연극의 감독",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/director-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The director of the play is Arnie.",
+        "ko": "연극의 감독은 Arnie입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/director-context-g5.mp3",
+        "audioText": "The director of the play is Arnie.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "pitcher",
+      "word": "pitcher",
+      "core": true,
+      "meaning": {
+        "en": "a baseball player who throws the ball to the batter",
+        "ko": "야구에서 타자에게 공을 던지는 투수"
+      },
+      "ipa": "/ˈpɪtʃər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The pitcher threw a fastball.",
+          "ko": "투수 threw a fastball.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "the starting pitcher",
+          "ko": "선발 투수",
+          "source": "original"
+        },
+        {
+          "en": "the pitcher threw a fastball",
+          "ko": "투수가 빠른 공을 던졌다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pitcher-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The pitcher threw with his left hand.",
+        "ko": "그의 왼쪽 손으로 투수.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pitcher-context-g5.mp3",
+        "audioText": "The pitcher threw with his left hand.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "commander",
+      "word": "commander",
+      "core": true,
+      "meaning": {
+        "en": "a person in charge of a military group or operation",
+        "ko": "군대나 작전을 지휘하는 지휘관"
+      },
+      "ipa": "/kəˈmændər/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "They saluted their commander.",
+          "ko": "그들은 명령자를 구합니다.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "the army commander",
+          "ko": "육군 지휘관",
+          "source": "original"
+        },
+        {
+          "en": "follow the commander",
+          "ko": "지휘관을 따르다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/commander-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "They saluted their commander.",
+        "ko": "그들은 명령자를 구합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/commander-context-g5.mp3",
+        "audioText": "They saluted their commander.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "colonist",
+      "word": "colonist",
+      "core": true,
+      "meaning": {
+        "en": "a person who settles in a new colony",
+        "ko": "새로운 식민지에 정착한 사람"
+      },
+      "ipa": "/ˈkɑːlənɪst/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A colonist settled in Jamestown.",
+          "ko": "Jamestown에 정착 된 식민지.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "an early colonist",
+          "ko": "초기 식민지 정착민",
+          "source": "original"
+        },
+        {
+          "en": "the colonist built a cabin",
+          "ko": "정착민이 오두막을 지었다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/colonist-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "A colonist settled in Jamestown.",
+        "ko": "Jamestown에 정착 된 식민지.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/colonist-context-g5.mp3",
+        "audioText": "A colonist settled in Jamestown.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "typist",
+      "word": "typist",
+      "core": true,
+      "meaning": {
+        "en": "a person whose job is typing documents",
+        "ko": "문서를 타이핑하는 일을 하는 사람"
+      },
+      "ipa": "/ˈtaɪpɪst/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Are you a fast typist?",
+          "ko": "빠른 타이티입니까?",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "a skilled typist",
+          "ko": "숙련된 타이피스트",
+          "source": "original"
+        },
+        {
+          "en": "the typist prepared the letter",
+          "ko": "타이피스트가 편지를 작성했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/typist-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "A typist will prepare this letter.",
+        "ko": "이 편지를 준비합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/typist-context-g5.mp3",
+        "audioText": "A typist will prepare this letter.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "scientist",
+      "word": "scientist",
+      "core": true,
+      "meaning": {
+        "en": "a person who studies or works in science",
+        "ko": "과학을 연구하거나 과학 분야에서 일하는 과학자"
+      },
+      "ipa": "/ˈsaɪəntɪst/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The scientist studied sea life.",
+          "ko": "과학자는 바다 생활을 공부.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "a research scientist",
+          "ko": "연구 과학자",
+          "source": "original"
+        },
+        {
+          "en": "the scientist tested the sample",
+          "ko": "과학자가 표본을 검사했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/scientist-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The scientist studied sea life.",
+        "ko": "과학자는 바다 생활을 공부.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/scientist-context-g5.mp3",
+        "audioText": "The scientist studied sea life.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "editor",
+      "word": "editor",
+      "core": true,
+      "meaning": {
+        "en": "a person who prepares writing for publication",
+        "ko": "글을 출판할 수 있도록 다듬는 편집자"
+      },
+      "ipa": "/ˈedɪtər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "An editor corrects errors in writing.",
+          "ko": "편집기는 쓰기 오류를 수정합니다.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "a newspaper editor",
+          "ko": "신문 편집자",
+          "source": "original"
+        },
+        {
+          "en": "the editor revised the article",
+          "ko": "편집자가 기사를 고쳤다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/editor-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "An editor spots story problems.",
+        "ko": "편집자 반점 이야기 문제.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/editor-context-g5.mp3",
+        "audioText": "An editor spots story problems.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "homemaker",
+      "word": "homemaker",
+      "core": true,
+      "meaning": {
+        "en": "a person who manages a home and household",
+        "ko": "가정과 집안일을 돌보는 사람"
+      },
+      "ipa": "/ˈhoʊmˌmeɪkər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A homemaker manages the home.",
+          "ko": "가정을 돌보는 사람은 집안일을 관리한다.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "a full-time homemaker",
+          "ko": "전업으로 가정을 돌보는 사람",
+          "source": "original"
+        },
+        {
+          "en": "the homemaker planned the meals",
+          "ko": "가정을 돌보는 사람이 식단을 계획했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/homemaker-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "A homemaker manages the home.",
+        "ko": "가정을 돌보는 사람은 집안일을 관리한다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/homemaker-context-g5.mp3",
+        "audioText": "A homemaker manages the home.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "operator",
+      "word": "operator",
+      "core": true,
+      "meaning": {
+        "en": "a person who operates a machine or system",
+        "ko": "기계나 시스템을 조작하는 사람"
+      },
+      "ipa": "/ˈɑːpəˌreɪtər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The machine needs one operator.",
+          "ko": "그 기계에는 조작자 한 명이 필요하다.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "a machine operator",
+          "ko": "기계 조작자",
+          "source": "original"
+        },
+        {
+          "en": "the operator started the machine",
+          "ko": "조작자가 기계를 가동했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/operator-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The phone operator speaks clearly.",
+        "ko": "전화 연산자는 명확하게 말한다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/operator-context-g5.mp3",
+        "audioText": "The phone operator speaks clearly.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "professor",
+      "word": "professor",
+      "core": true,
+      "meaning": {
+        "en": "a teacher at a college or university",
+        "ko": "대학에서 가르치는 교수"
+      },
+      "ipa": "/prəˈfesər/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "My neighbor is a college professor.",
+          "ko": "내 이웃은 대학 교수입니다.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "a history professor",
+          "ko": "역사학 교수",
+          "source": "original"
+        },
+        {
+          "en": "the professor gave a lecture",
+          "ko": "교수가 강의했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/professor-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Hans’s mother is a college professor.",
+        "ko": "한스 어머니는 대학 교수입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/professor-context-g5.mp3",
+        "audioText": "Hans’s mother is a college professor.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "creditor",
+      "word": "creditor",
+      "core": true,
+      "meaning": {
+        "en": "a person or organization to whom money is owed",
+        "ko": "돈을 받을 권리가 있는 채권자"
+      },
+      "ipa": "/ˈkredɪtər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A creditor expects to be paid.",
+          "ko": "크레딧은 지불 될 것으로 예상됩니다.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "pay the creditor",
+          "ko": "채권자에게 돈을 갚다",
+          "source": "original"
+        },
+        {
+          "en": "the bank is a creditor",
+          "ko": "그 은행은 채권자이다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/creditor-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "A creditor expects to be paid.",
+        "ko": "크레딧은 지불 될 것으로 예상됩니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/creditor-context-g5.mp3",
+        "audioText": "A creditor expects to be paid.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "instructor",
+      "word": "instructor",
+      "core": true,
+      "meaning": {
+        "en": "a person who teaches a subject or skill",
+        "ko": "과목이나 기술을 가르치는 강사"
+      },
+      "ipa": "/ɪnˈstrʌktər/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "My piano instructor is talented.",
+          "ko": "내 피아노 강사는 재능이 있습니다.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "a swimming instructor",
+          "ko": "수영 강사",
+          "source": "original"
+        },
+        {
+          "en": "ask the instructor",
+          "ko": "강사에게 묻다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/instructor-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Meg’s gym instructor teaches well.",
+        "ko": "Meg의 체육관 강사는 잘 가르칩니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/instructor-context-g5.mp3",
+        "audioText": "Meg’s gym instructor teaches well.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "artist",
+      "word": "artist",
+      "core": true,
+      "meaning": {
+        "en": "a person who creates art",
+        "ko": "예술 작품을 만드는 예술가"
+      },
+      "ipa": "/ˈɑːrtɪst/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The sidewalk artist draws with chalk.",
+          "ko": "보도 예술가는 chalk로 그릴.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "a local artist",
+          "ko": "지역 예술가",
+          "source": "original"
+        },
+        {
+          "en": "the artist painted a mural",
+          "ko": "예술가가 벽화를 그렸다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/artist-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The sidewalk artist draws with chalk.",
+        "ko": "보도 예술가는 chalk로 그릴.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/artist-context-g5.mp3",
+        "audioText": "The sidewalk artist draws with chalk.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "passenger",
+      "word": "passenger",
+      "core": true,
+      "meaning": {
+        "en": "a person traveling in a vehicle but not driving it",
+        "ko": "차량을 운전하지 않고 타고 가는 승객"
+      },
+      "ipa": "/ˈpæsɪndʒər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A passenger boards the bus.",
+          "ko": "승용차 탑승",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "a train passenger",
+          "ko": "기차 승객",
+          "source": "original"
+        },
+        {
+          "en": "the passenger found a seat",
+          "ko": "승객이 자리를 찾았다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/passenger-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "A passenger boards the bus.",
+        "ko": "승용차 탑승",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/passenger-context-g5.mp3",
+        "audioText": "A passenger boards the bus.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "inventor",
+      "word": "inventor",
+      "core": true,
+      "meaning": {
+        "en": "a person who creates a new device or process",
+        "ko": "새로운 장치나 방법을 발명하는 발명가"
+      },
+      "ipa": "/ɪnˈventər/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Thomas Edison was an inventor.",
+          "ko": "Thomas Edison은 발명가였습니다.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "a famous inventor",
+          "ko": "유명한 발명가",
+          "source": "original"
+        },
+        {
+          "en": "the inventor built a model",
+          "ko": "발명가가 모형을 만들었다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/inventor-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Thomas Edison was an inventor.",
+        "ko": "Thomas Edison은 발명가였습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/inventor-context-g5.mp3",
+        "audioText": "Thomas Edison was an inventor.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "tourist",
+      "word": "tourist",
+      "core": true,
+      "meaning": {
+        "en": "a person who visits a place for pleasure",
+        "ko": "즐거움을 위해 다른 곳을 방문하는 관광객"
+      },
+      "ipa": "/ˈtʊrɪst/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The tourist visited a historic house.",
+          "ko": "관광객은 역사적인 집을 방문했습니다.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "a foreign tourist",
+          "ko": "외국인 관광객",
+          "source": "original"
+        },
+        {
+          "en": "the tourist took photos",
+          "ko": "관광객이 사진을 찍었다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tourist-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The tourist visited a historic house.",
+        "ko": "관광객은 역사적인 집을 방문했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tourist-context-g5.mp3",
+        "audioText": "The tourist visited a historic house.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "cyclist",
+      "word": "cyclist",
+      "core": true,
+      "meaning": {
+        "en": "a person who rides a bicycle",
+        "ko": "자전거를 타는 사람"
+      },
+      "ipa": "/ˈsaɪklɪst/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Every cyclist needs a helmet.",
+          "ko": "모든 사이클리스트는 헬멧을 필요로 합니다.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "a careful cyclist",
+          "ko": "조심해서 타는 자전거 이용자",
+          "source": "original"
+        },
+        {
+          "en": "the cyclist wore a helmet",
+          "ko": "자전거 이용자가 헬멧을 썼다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cyclist-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Every cyclist needs a helmet.",
+        "ko": "모든 사이클리스트는 헬멧을 필요로 합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cyclist-context-g5.mp3",
+        "audioText": "Every cyclist needs a helmet.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "actor",
+      "word": "actor",
+      "core": true,
+      "meaning": {
+        "en": "a person who performs a role in a play or film",
+        "ko": "연극이나 영화에서 역할을 연기하는 배우"
+      },
+      "ipa": "/ˈæktər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The actor bowed and left the stage.",
+          "ko": "배우는 활과 무대를 떠났다.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "a talented actor",
+          "ko": "재능 있는 배우",
+          "source": "original"
+        },
+        {
+          "en": "the actor learned the lines",
+          "ko": "배우가 대사를 외웠다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/actor-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The actor bowed and left the stage.",
+        "ko": "배우는 활과 무대를 떠났다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/actor-context-g5.mp3",
+        "audioText": "The actor bowed and left the stage.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "publisher",
+      "word": "publisher",
+      "core": true,
+      "meaning": {
+        "en": "a person or company that produces books or other works for sale",
+        "ko": "책이나 작품을 제작해 판매하는 출판사 또는 출판인"
+      },
+      "ipa": "/ˈpʌblɪʃər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A publisher makes and sells books.",
+          "ko": "출판사는 책과 판매합니다.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "a book publisher",
+          "ko": "도서 출판사",
+          "source": "original"
+        },
+        {
+          "en": "the publisher released the novel",
+          "ko": "출판사가 소설을 출간했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/publisher-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "A publisher makes and sells books.",
+        "ko": "출판사는 책과 판매합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/publisher-context-g5.mp3",
+        "audioText": "A publisher makes and sells books.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "gardener",
+      "word": "gardener",
+      "core": true,
+      "meaning": {
+        "en": "a person who grows and cares for plants",
+        "ko": "식물을 기르고 돌보는 정원사"
+      },
+      "ipa": "/ˈɡɑːrdənər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "That gardener is fond of roses.",
+          "ko": "그 정원사는 장미의 fond입니다.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "en": "an experienced gardener",
+          "ko": "경험 많은 정원사",
+          "source": "original"
+        },
+        {
+          "en": "the gardener planted roses",
+          "ko": "정원사가 장미를 심었다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/gardener-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "That gardener is fond of roses.",
+        "ko": "그 정원사는 장미의 fond입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/gardener-context-g5.mp3",
+        "audioText": "That gardener is fond of roses.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "camper",
+      "word": "camper",
+      "core": false,
+      "meaning": {
+        "en": "a person staying outdoors in a tent or camp",
+        "ko": "텐트나 야영지에서 지내는 야영객"
+      },
+      "ipa": "/ˈkæmpər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The camper looked forward to the canoe trip.",
+          "ko": "카누 여행에 앞서가는 야영자.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a young camper",
+          "ko": "어린 야영객",
+          "source": "original"
+        },
+        {
+          "en": "the camper packed a tent",
+          "ko": "야영객이 텐트를 챙겼다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/camper-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The camper looked forward to the canoe trip.",
+        "ko": "카누 여행에 앞서가는 야영자.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/camper-context-g5.mp3",
+        "audioText": "The camper looked forward to the canoe trip.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "farmer",
+      "word": "farmer",
+      "core": false,
+      "meaning": {
+        "en": "a person who grows crops or raises animals",
+        "ko": "작물을 기르거나 가축을 키우는 농부"
+      },
+      "ipa": "/ˈfɑːrmər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The farmer was happy with the corn crop.",
+          "ko": "농부는 옥수수 작물과 행복했다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a corn farmer",
+          "ko": "옥수수 농부",
+          "source": "original"
+        },
+        {
+          "en": "the farmer fed the cows",
+          "ko": "농부가 소에게 먹이를 주었다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/farmer-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The farmer was happy with the corn crop.",
+        "ko": "농부는 옥수수 작물과 행복했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/farmer-context-g5.mp3",
+        "audioText": "The farmer was happy with the corn crop.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "leader",
+      "word": "leader",
+      "core": false,
+      "meaning": {
+        "en": "a person who guides or directs a group",
+        "ko": "집단을 이끌고 지도하는 사람"
+      },
+      "ipa": "/ˈliːdər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The leader of the band stepped up to the microphone.",
+          "ko": "밴드의 지도자는 마이크까지 족답했습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a team leader",
+          "ko": "팀장",
+          "source": "original"
+        },
+        {
+          "en": "the leader explained the plan",
+          "ko": "지도자가 계획을 설명했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/leader-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The leader of the band stepped up to the microphone.",
+        "ko": "밴드의 지도자는 마이크까지 족답했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/leader-context-g5.mp3",
+        "audioText": "The leader of the band stepped up to the microphone.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "listener",
+      "word": "listener",
+      "core": false,
+      "meaning": {
+        "en": "a person who listens",
+        "ko": "말이나 소리를 듣는 사람"
+      },
+      "ipa": "/ˈlɪsənər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "My friend John is a good listener.",
+          "ko": "내 친구 존은 좋은 청중입니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a careful listener",
+          "ko": "주의 깊게 듣는 사람",
+          "source": "original"
+        },
+        {
+          "en": "the listener asked a question",
+          "ko": "듣던 사람이 질문했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/listener-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "My friend John is a good listener.",
+        "ko": "내 친구 존은 좋은 청중입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/listener-context-g5.mp3",
+        "audioText": "My friend John is a good listener.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "speaker",
+      "word": "speaker",
+      "core": false,
+      "meaning": {
+        "en": "a person who gives a speech or talks to an audience",
+        "ko": "청중에게 연설하거나 발표하는 사람"
+      },
+      "ipa": "/ˈspiːkər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The speaker had practiced delivering the speech many times.",
+          "ko": "그 연설자는 연설을 여러 번 연습했다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a guest speaker",
+          "ko": "초청 연사",
+          "source": "original"
+        },
+        {
+          "en": "the speaker faced the audience",
+          "ko": "연설자가 청중을 바라보았다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/speaker-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The speaker had practiced delivering the speech many times.",
+        "ko": "그 연설자는 연설을 여러 번 연습했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/speaker-context-g5.mp3",
+        "audioText": "The speaker had practiced delivering the speech many times.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "autobiographer",
+      "word": "autobiographer",
+      "core": false,
+      "meaning": {
+        "en": "a person who writes the story of their own life",
+        "ko": "자신의 삶을 자서전으로 쓰는 사람"
+      },
+      "ipa": "/ˌɔːtoʊbaɪˈɑːɡrəfər/",
+      "stress": "fourth syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 14,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 10,
+            "end": 12,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The autobiographer interviewed his subject many times.",
+          "ko": "autobiographer 인터뷰 그의 주제 많은 시간.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a famous autobiographer",
+          "ko": "유명한 자서전 작가",
+          "source": "original"
+        },
+        {
+          "en": "the autobiographer recalled childhood",
+          "ko": "자서전 작가가 어린 시절을 회상했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/autobiographer-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The autobiographer interviewed his subject many times.",
+        "ko": "autobiographer 인터뷰 그의 주제 많은 시간.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/autobiographer-context-g5.mp3",
+        "audioText": "The autobiographer interviewed his subject many times.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "geographer",
+      "word": "geographer",
+      "core": false,
+      "meaning": {
+        "en": "a scientist who studies places and the earth's surface",
+        "ko": "지역과 지표면을 연구하는 지리학자"
+      },
+      "ipa": "/dʒiˈɑːɡrəfər/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "They called in the geographer to help with the maps.",
+          "ko": "그들은지도에 도움이 geographer에 호출.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a human geographer",
+          "ko": "인문지리학자",
+          "source": "original"
+        },
+        {
+          "en": "the geographer studied the map",
+          "ko": "지리학자가 지도를 연구했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/geographer-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "They called in the geographer to help with the maps.",
+        "ko": "그들은지도에 도움이 geographer에 호출.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/geographer-context-g5.mp3",
+        "audioText": "They called in the geographer to help with the maps.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "oceanographer",
+      "word": "oceanographer",
+      "core": false,
+      "meaning": {
+        "en": "a scientist who studies oceans",
+        "ko": "바다를 연구하는 해양학자"
+      },
+      "ipa": "/ˌoʊʃəˈnɑːɡrəfər/",
+      "stress": "third syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 13,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The oceanographer specializes in marine life.",
+          "ko": "해양생물 전문.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a marine oceanographer",
+          "ko": "해양학자",
+          "source": "original"
+        },
+        {
+          "en": "the oceanographer collected seawater",
+          "ko": "해양학자가 바닷물을 채취했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/oceanographer-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The oceanographer specializes in marine life.",
+        "ko": "해양생물 전문.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/oceanographer-context-g5.mp3",
+        "audioText": "The oceanographer specializes in marine life.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "visitor",
+      "word": "visitor",
+      "core": false,
+      "meaning": {
+        "en": "a person who visits a place or person",
+        "ko": "장소나 사람을 찾아온 방문객"
+      },
+      "ipa": "/ˈvɪzɪtər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The visitor side of the stadium was full of people.",
+          "ko": "경기장의 방문자 측은 사람들의 가득이었습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a museum visitor",
+          "ko": "박물관 방문객",
+          "source": "original"
+        },
+        {
+          "en": "the visitor signed in",
+          "ko": "방문객이 방문 기록을 작성했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/visitor-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The visitor side of the stadium was full of people.",
+        "ko": "경기장의 방문자 측은 사람들의 가득이었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/visitor-context-g5.mp3",
+        "audioText": "The visitor side of the stadium was full of people.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "geologist",
+      "word": "geologist",
+      "core": false,
+      "meaning": {
+        "en": "a scientist who studies rocks and the earth",
+        "ko": "암석과 지구를 연구하는 지질학자"
+      },
+      "ipa": "/dʒiˈɑːlədʒɪst/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Can the geologist identify this rock?",
+          "ko": "geologist이 바위를 식별 할 수 있습니까?",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a field geologist",
+          "ko": "현장 지질학자",
+          "source": "original"
+        },
+        {
+          "en": "the geologist examined the rock",
+          "ko": "지질학자가 암석을 조사했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/geologist-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Can the geologist identify this rock?",
+        "ko": "geologist이 바위를 식별 할 수 있습니까?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/geologist-context-g5.mp3",
+        "audioText": "Can the geologist identify this rock?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "aviator",
+      "word": "aviator",
+      "core": false,
+      "meaning": {
+        "en": "a person who flies an aircraft",
+        "ko": "항공기를 조종하는 비행사"
+      },
+      "ipa": "/ˈeɪviˌeɪtər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The aviator sat at the controls of the aircraft.",
+          "ko": "항공기의 통제에 aviator sat.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a skilled aviator",
+          "ko": "숙련된 비행사",
+          "source": "original"
+        },
+        {
+          "en": "the aviator landed safely",
+          "ko": "비행사가 안전하게 착륙했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/aviator-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The aviator sat at the controls of the aircraft.",
+        "ko": "항공기의 통제에 aviator sat.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/aviator-context-g5.mp3",
+        "audioText": "The aviator sat at the controls of the aircraft.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "discoverer",
+      "word": "discoverer",
+      "core": false,
+      "meaning": {
+        "en": "a person who finds something for the first time",
+        "ko": "무언가를 처음 찾아낸 발견자"
+      },
+      "ipa": "/dɪˈskʌvərər/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The book was about a discoverer of a new solar system.",
+          "ko": "이 책은 새로운 태양계의 발견자에 관한 것입니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "the discoverer of the comet",
+          "ko": "그 혜성의 발견자",
+          "source": "original"
+        },
+        {
+          "en": "the discoverer reported the find",
+          "ko": "발견자가 발견 사실을 알렸다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/discoverer-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The book was about a discoverer of a new solar system.",
+        "ko": "이 책은 새로운 태양계의 발견자에 관한 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/discoverer-context-g5.mp3",
+        "audioText": "The book was about a discoverer of a new solar system.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "cartoonist",
+      "word": "cartoonist",
+      "core": false,
+      "meaning": {
+        "en": "an artist who draws cartoons",
+        "ko": "만화를 그리는 만화가"
+      },
+      "ipa": "/kɑːrˈtuːnɪst/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I like to draw and think I would be a good cartoonist.",
+          "ko": "나는 그리고 생각합니다 나는 좋은 만화가 될 것입니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a newspaper cartoonist",
+          "ko": "신문 만화가",
+          "source": "original"
+        },
+        {
+          "en": "the cartoonist drew a funny scene",
+          "ko": "만화가가 재미있는 장면을 그렸다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cartoonist-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I like to draw and think I would be a good cartoonist.",
+        "ko": "나는 그리고 생각합니다 나는 좋은 만화가 될 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cartoonist-context-g5.mp3",
+        "audioText": "I like to draw and think I would be a good cartoonist.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "commentator",
+      "word": "commentator",
+      "core": false,
+      "meaning": {
+        "en": "a person who describes or discusses an event for an audience",
+        "ko": "행사를 설명하거나 논평하는 해설자"
+      },
+      "ipa": "/ˈkɑːmənˌteɪtər/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 9,
+            "end": 11,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The commentator on the radio described the exciting events.",
+          "ko": "라디오에 대한 논평은 흥미로운 사건을 설명했다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a sports commentator",
+          "ko": "스포츠 해설자",
+          "source": "original"
+        },
+        {
+          "en": "the commentator described the race",
+          "ko": "해설자가 경기를 설명했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/commentator-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The commentator on the radio described the exciting events.",
+        "ko": "라디오에 대한 논평은 흥미로운 사건을 설명했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/commentator-context-g5.mp3",
+        "audioText": "The commentator on the radio described the exciting events.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "adventurer",
+      "word": "adventurer",
+      "core": false,
+      "meaning": {
+        "en": "a person who seeks exciting or risky experiences",
+        "ko": "흥미롭거나 위험한 경험을 찾아 나서는 모험가"
+      },
+      "ipa": "/ədˈventʃərər/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "My aunt is an adventurer who travels all over the world.",
+          "ko": "나의 이모는 전 세계 여행하는 모험가입니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a brave adventurer",
+          "ko": "용감한 모험가",
+          "source": "original"
+        },
+        {
+          "en": "the adventurer crossed the desert",
+          "ko": "모험가가 사막을 건넜다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/adventurer-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "My aunt is an adventurer who travels all over the world.",
+        "ko": "나의 이모는 전 세계 여행하는 모험가입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/adventurer-context-g5.mp3",
+        "audioText": "My aunt is an adventurer who travels all over the world.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "specialist",
+      "word": "specialist",
+      "core": false,
+      "meaning": {
+        "en": "a person with expert knowledge in one field",
+        "ko": "한 분야에 전문 지식을 가진 전문가"
+      },
+      "ipa": "/ˈspeʃəlɪst/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We may have to call in a specialist to help us solve this problem.",
+          "ko": "우리는이 문제를 해결하는 데 도움이 전문가에 전화 할 수있다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a heart specialist",
+          "ko": "심장 전문의",
+          "source": "original"
+        },
+        {
+          "en": "ask a specialist",
+          "ko": "전문가에게 묻다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/specialist-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "We may have to call in a specialist to help us solve this problem.",
+        "ko": "우리는이 문제를 해결하는 데 도움이 전문가에 전화 할 수있다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/specialist-context-g5.mp3",
+        "audioText": "We may have to call in a specialist to help us solve this problem.",
+        "source": "publisher-online"
+      }
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "title": {
+        "en": "Suffixes: -or, -er, -ist",
+        "ko": "접미사 -or, -er, -ist"
+      },
+      "body": {
+        "en": "Use -or, -er, and -ist to name a person who performs an action or role.",
+        "ko": "-or, -er, -ist를 사용하여 행동이나 역할을 하는 사람을 나타내세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Hear, inspect, then spell",
+        "ko": "듣고, 살피고, 철자를 말해요"
+      },
+      "body": {
+        "en": "Say the word slowly, locate the target pattern, and spell the whole word.",
+        "ko": "단어를 천천히 말하고 목표 규칙을 찾은 뒤 전체 철자를 말하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Use meaning to confirm spelling",
+        "ko": "뜻으로 철자를 확인해요"
+      },
+      "body": {
+        "en": "Read the complete sentence before choosing a spelling.",
+        "ko": "철자를 고르기 전에 전체 문장을 읽으세요."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "activity-1",
+      "section": {
+        "en": "Activity 1",
+        "ko": "활동 1"
+      },
+      "prompt": {
+        "en": "Sort and spell these words: director, pitcher, commander.",
+        "ko": "다음 단어를 분류하고 철자를 말하세요: director, pitcher, commander."
+      },
+      "answers": [
+        "director",
+        "pitcher",
+        "commander"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 138,
+      "kind": "sort"
+    },
+    {
+      "id": "activity-2",
+      "section": {
+        "en": "Activity 2",
+        "ko": "활동 2"
+      },
+      "prompt": {
+        "en": "Which spelling word means “a baseball player who throws the ball to the batter” ?",
+        "ko": "‘야구에서 타자에게 공을 던지는 투수’라는 뜻의 철자 단어는 무엇인가요?"
+      },
+      "answers": [
+        "pitcher"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 138,
+      "kind": "fill"
+    },
+    {
+      "id": "activity-3",
+      "section": {
+        "en": "Activity 3",
+        "ko": "활동 3"
+      },
+      "prompt": {
+        "en": "Complete the sentence: They saluted their ___.",
+        "ko": "문장을 완성하세요: 그들은 명령자를 구합니다."
+      },
+      "answers": [
+        "commander"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 139,
+      "kind": "context"
+    },
+    {
+      "id": "activity-4",
+      "section": {
+        "en": "Activity 4",
+        "ko": "활동 4"
+      },
+      "prompt": {
+        "en": "Mark the Unit 25 spelling pattern in colonist.",
+        "ko": "colonist에서 25단원 철자 규칙 부분을 표시하세요."
+      },
+      "answers": [
+        "colonist"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 139,
+      "kind": "pattern"
+    },
+    {
+      "id": "activity-5",
+      "section": {
+        "en": "Activity 5",
+        "ko": "활동 5"
+      },
+      "prompt": {
+        "en": "Listen, say, and spell typist; then read its first expression.",
+        "ko": "typist를 듣고 말하고 철자를 말한 뒤 첫 표현을 읽으세요."
+      },
+      "answers": [
+        "typist"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 140,
+      "kind": "speaking"
+    },
+    {
+      "id": "activity-6",
+      "section": {
+        "en": "Activity 6",
+        "ko": "활동 6"
+      },
+      "prompt": {
+        "en": "Which spelling word means “a person who studies or works in science” ?",
+        "ko": "‘과학을 연구하거나 과학 분야에서 일하는 과학자’라는 뜻의 철자 단어는 무엇인가요?"
+      },
+      "answers": [
+        "scientist"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 140,
+      "kind": "fill"
+    },
+    {
+      "id": "activity-7",
+      "section": {
+        "en": "Activity 7",
+        "ko": "활동 7"
+      },
+      "prompt": {
+        "en": "Sort and spell these words: scientist, editor, homemaker, camper.",
+        "ko": "다음 단어를 분류하고 철자를 말하세요: scientist, editor, homemaker, camper."
+      },
+      "answers": [
+        "scientist",
+        "editor",
+        "homemaker",
+        "camper"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 141,
+      "kind": "sort"
+    },
+    {
+      "id": "activity-8",
+      "section": {
+        "en": "Activity 8",
+        "ko": "활동 8"
+      },
+      "prompt": {
+        "en": "Complete the sentence: A ___ manages the home.",
+        "ko": "문장을 완성하세요: 가정을 돌보는 사람은 집안일을 관리한다."
+      },
+      "answers": [
+        "homemaker"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 141,
+      "kind": "context"
+    },
+    {
+      "id": "activity-9",
+      "section": {
+        "en": "Activity 9",
+        "ko": "활동 9"
+      },
+      "prompt": {
+        "en": "Mark the Unit 25 spelling pattern in camper.",
+        "ko": "camper에서 25단원 철자 규칙 부분을 표시하세요."
+      },
+      "answers": [
+        "camper"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 142,
+      "kind": "pattern"
+    },
+    {
+      "id": "activity-10",
+      "section": {
+        "en": "Activity 10",
+        "ko": "활동 10"
+      },
+      "prompt": {
+        "en": "Listen, say, and spell farmer; then read its first expression.",
+        "ko": "farmer를 듣고 말하고 철자를 말한 뒤 첫 표현을 읽으세요."
+      },
+      "answers": [
+        "farmer"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 142,
+      "kind": "speaking"
+    }
+  ],
+  "presentation": {
+    "hero": {
+      "title": {
+        "en": "Suffixes: -or, -er, -ist",
+        "ko": "접미사 -or, -er, -ist"
+      },
+      "intro": {
+        "en": "Use -or, -er, and -ist to name a person who performs an action or role.",
+        "ko": "-or, -er, -ist를 사용하여 행동이나 역할을 하는 사람을 나타내세요."
+      }
+    },
+    "weeklyPlan": [
+      {
+        "en": "Read and hear the core words",
+        "ko": "기본 단어를 읽고 들어요"
+      },
+      {
+        "en": "Mark the unit spelling pattern",
+        "ko": "단원의 철자 규칙을 표시해요"
+      },
+      {
+        "en": "Study extension or review words",
+        "ko": "확장 또는 복습 단어를 배워요"
+      },
+      {
+        "en": "Spell each word aloud",
+        "ko": "각 단어의 철자를 소리 내어 말해요"
+      },
+      {
+        "en": "Complete source-based activities",
+        "ko": "교과서 기반 활동을 완료해요"
+      }
+    ]
+  }
+}

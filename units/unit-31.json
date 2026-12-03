@@ -1,0 +1,2413 @@
+{
+  "id": "unit-31",
+  "number": 31,
+  "title": {
+    "en": "Unit 31 Word Study",
+    "ko": "31단원 단어 학습"
+  },
+  "topic": {
+    "en": "Frequently Misspelled Words",
+    "ko": "자주 틀리는 단어"
+  },
+  "overview": {
+    "en": "These words need extra attention because spelling and pronunciation do not always match predictable rules.",
+    "ko": "철자와 발음이 일정한 규칙대로 맞지 않아 특별히 주의해야 하는 단어입니다."
+  },
+  "sourcePages": [
+    172,
+    173,
+    174,
+    175,
+    176,
+    177
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u31r2",
+    "status": "metadata-imported-audio-not-playback-verified",
+    "note": {
+      "en": "Publisher metadata supports word and context matching. Audio playback has not been verified in this draft.",
+      "ko": "출판사 메타데이터로 단어와 문장을 대조했습니다. 이 초안에서는 음원 재생을 검증하지 않았습니다."
+    }
+  },
+  "words": [
+    {
+      "id": "diamond",
+      "word": "diamond",
+      "core": true,
+      "meaning": {
+        "en": "a very hard, valuable clear stone",
+        "ko": "매우 단단하고 귀한 투명 보석, 다이아몬드"
+      },
+      "ipa": "/ˈdaɪəmənd/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The diamond sparkled in the light.",
+          "ko": "다이아몬드가 빛을 받아 반짝였습니다.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "a sparkling diamond",
+          "ko": "반짝이는 다이아몬드",
+          "source": "original"
+        },
+        {
+          "en": "the diamond caught the light",
+          "ko": "다이아몬드가 빛을 받아 반짝였다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/diamond-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "She wore a diamond ring.",
+        "ko": "그녀는 다이아몬드 반지를 끼고 있었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/diamond-context-g5.mp3",
+        "audioText": "She wore a diamond ring.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "handsome",
+      "word": "handsome",
+      "core": true,
+      "meaning": {
+        "en": "attractive in appearance",
+        "ko": "외모가 잘생기거나 보기 좋은"
+      },
+      "ipa": "/ˈhænsəm/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Morris is a handsome cat.",
+          "ko": "모리스는 잘생긴 고양이입니다.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "a handsome cat",
+          "ko": "멋진 고양이",
+          "source": "original"
+        },
+        {
+          "en": "a handsome young man",
+          "ko": "잘생긴 젊은 남자",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/handsome-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Morris is a handsome boy.",
+        "ko": "모리스는 잘생긴 소년이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/handsome-context-g5.mp3",
+        "audioText": "Morris is a handsome boy.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "truly",
+      "word": "truly",
+      "core": true,
+      "meaning": {
+        "en": "really or sincerely",
+        "ko": "정말로 또는 진심으로"
+      },
+      "ipa": "/ˈtruːli/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adverb",
+        "ko": "부사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The class truly enjoys doing math.",
+          "ko": "우리 반 학생들은 수학 공부를 정말 좋아합니다.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "truly enjoy math",
+          "ko": "수학을 정말 좋아하다",
+          "source": "original"
+        },
+        {
+          "en": "truly sorry",
+          "ko": "진심으로 미안한",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/truly-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Sara truly enjoys doing math.",
+        "ko": "Sara는 수학하는 것을 정말 좋아합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/truly-context-g5.mp3",
+        "audioText": "Sara truly enjoys doing math.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "camera",
+      "word": "camera",
+      "core": true,
+      "meaning": {
+        "en": "a device used to take photographs or videos",
+        "ko": "사진이나 영상을 찍는 카메라"
+      },
+      "ipa": "/ˈkæmərə/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We will not forget the camera.",
+          "ko": "우리는 카메라를 잊지 않을 것입니다.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "bring the camera",
+          "ko": "카메라를 가져오다",
+          "source": "original"
+        },
+        {
+          "en": "a digital camera",
+          "ko": "디지털카메라",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/camera-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "We will not forget the camera.",
+        "ko": "우리는 카메라를 잊지 않을 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/camera-context-g5.mp3",
+        "audioText": "We will not forget the camera.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "language",
+      "word": "language",
+      "core": true,
+      "meaning": {
+        "en": "a system of words used for communication",
+        "ko": "의사소통에 사용하는 말과 글의 체계, 언어"
+      },
+      "ipa": "/ˈlæŋɡwɪdʒ/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "How do babies learn a language?",
+          "ko": "아기들은 어떻게 언어를 배우나요?",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "learn a language",
+          "ko": "언어를 배우다",
+          "source": "original"
+        },
+        {
+          "en": "spoken language",
+          "ko": "말로 사용하는 언어",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/language-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "His first language is Filipino.",
+        "ko": "그의 모국어는 필리핀어입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/language-context-g5.mp3",
+        "audioText": "His first language is Filipino.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "beautiful",
+      "word": "beautiful",
+      "core": true,
+      "meaning": {
+        "en": "very attractive or pleasing",
+        "ko": "매우 아름답거나 보기 좋은"
+      },
+      "ipa": "/ˈbjuːtəfəl/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Look at the beautiful bird.",
+          "ko": "아름다운 새를 보세요.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "a beautiful bird",
+          "ko": "아름다운 새",
+          "source": "original"
+        },
+        {
+          "en": "a beautiful view",
+          "ko": "아름다운 경치",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/beautiful-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Look at the beautiful bird.",
+        "ko": "아름다운 새를 보세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/beautiful-context-g5.mp3",
+        "audioText": "Look at the beautiful bird.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "government",
+      "word": "government",
+      "core": true,
+      "meaning": {
+        "en": "the group of people who officially control a country or area",
+        "ko": "국가나 지역을 공식적으로 다스리는 정부"
+      },
+      "ipa": "/ˈɡʌvərnmənt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The city government approved the tax.",
+          "ko": "시 정부는 세금을 승인했습니다.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "the city government",
+          "ko": "시 정부",
+          "source": "original"
+        },
+        {
+          "en": "government officials",
+          "ko": "정부 관리들",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/government-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The city government approved the tax.",
+        "ko": "시 정부는 세금을 승인했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/government-context-g5.mp3",
+        "audioText": "The city government approved the tax.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "umbrella",
+      "word": "umbrella",
+      "core": true,
+      "meaning": {
+        "en": "a folding cover used for protection from rain or sun",
+        "ko": "비나 햇빛을 막는 접이식 우산 또는 양산"
+      },
+      "ipa": "/ʌmˈbrelə/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We sat under the beach umbrella.",
+          "ko": "우리는 해변 파라솔 아래에 앉았습니다.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "open the umbrella",
+          "ko": "우산을 펴다",
+          "source": "original"
+        },
+        {
+          "en": "a beach umbrella",
+          "ko": "해변용 파라솔",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/umbrella-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "We sat under the beach umbrella.",
+        "ko": "우리는 해변 파라솔 아래에 앉았습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/umbrella-context-g5.mp3",
+        "audioText": "We sat under the beach umbrella.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "thorough",
+      "word": "thorough",
+      "core": true,
+      "meaning": {
+        "en": "careful and complete",
+        "ko": "꼼꼼하고 철저한"
+      },
+      "ipa": "/ˈθɜːroʊ/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "That house painter is very thorough.",
+          "ko": "그 집 화가는 아주 철저해요.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "a thorough inspection",
+          "ko": "철저한 점검",
+          "source": "original"
+        },
+        {
+          "en": "do a thorough job",
+          "ko": "일을 꼼꼼히 하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/thorough-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "That house painter is very thorough.",
+        "ko": "그 집 화가는 아주 철저해요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/thorough-context-g5.mp3",
+        "audioText": "That house painter is very thorough.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "judgment",
+      "word": "judgment",
+      "core": true,
+      "meaning": {
+        "en": "the ability to make sensible decisions",
+        "ko": "현명하게 판단하는 능력, 판단력"
+      },
+      "ipa": "/ˈdʒʌdʒmənt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Always use your best judgment.",
+          "ko": "항상 최선의 판단을 내리십시오.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "use good judgment",
+          "ko": "올바른 판단을 하다",
+          "source": "original"
+        },
+        {
+          "en": "trust your judgment",
+          "ko": "자신의 판단을 믿다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/judgment-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "He always tries to use good judgment.",
+        "ko": "그는 항상 좋은 판단을 내리려고 노력합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/judgment-context-g5.mp3",
+        "audioText": "He always tries to use good judgment.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "separate",
+      "word": "separate",
+      "core": true,
+      "meaning": {
+        "en": "to divide or move things apart",
+        "ko": "서로 나누거나 떨어뜨리다"
+      },
+      "ipa": "/ˈsepəˌreɪt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I can separate the coins from the bills.",
+          "ko": "동전과 지폐를 분리할 수 있어요.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "separate the coins",
+          "ko": "동전을 나누다",
+          "source": "original"
+        },
+        {
+          "en": "separate paper from plastic",
+          "ko": "종이와 플라스틱을 분리하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/separate-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I can separate the coins from the bills.",
+        "ko": "동전과 지폐를 분리할 수 있어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/separate-context-g5.mp3",
+        "audioText": "I can separate the coins from the bills.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "suppose",
+      "word": "suppose",
+      "core": true,
+      "meaning": {
+        "en": "to think that something is probably true",
+        "ko": "무언가가 아마 사실이라고 생각하다"
+      },
+      "ipa": "/səˈpoʊz/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do you suppose they got lost?",
+          "ko": "그들이 길을 잃었을 것 같나요?",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "suppose they got lost",
+          "ko": "그들이 길을 잃었다고 생각하다",
+          "source": "original"
+        },
+        {
+          "en": "I suppose you are right",
+          "ko": "네 말이 맞는 것 같다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/suppose-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Do you suppose they got lost?",
+        "ko": "그들이 길을 잃었을 것 같나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/suppose-context-g5.mp3",
+        "audioText": "Do you suppose they got lost?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "chocolate",
+      "word": "chocolate",
+      "core": true,
+      "meaning": {
+        "en": "a sweet food made from cacao beans",
+        "ko": "카카오콩으로 만든 단 음식, 초콜릿"
+      },
+      "ipa": "/ˈtʃɑːklət/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "It was a chocolate birthday cake.",
+          "ko": "초콜렛 생일 케이크였어요.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "chocolate cake",
+          "ko": "초콜릿 케이크",
+          "source": "original"
+        },
+        {
+          "en": "a piece of chocolate",
+          "ko": "초콜릿 한 조각",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/chocolate-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Kai had a chocolate birthday cake.",
+        "ko": "카이는 초콜릿 생일 케이크를 먹었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/chocolate-context-g5.mp3",
+        "audioText": "Kai had a chocolate birthday cake.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "route",
+      "word": "route",
+      "core": true,
+      "meaning": {
+        "en": "a way from one place to another",
+        "ko": "한 장소에서 다른 장소로 가는 길이나 경로"
+      },
+      "ipa": "/ruːt/",
+      "stress": "one syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": []
+      },
+      "examples": [
+        {
+          "en": "This route goes across the river.",
+          "ko": "이 길은 강을 건너는 길이다.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "take this route",
+          "ko": "이 경로로 가다",
+          "source": "original"
+        },
+        {
+          "en": "a bus route",
+          "ko": "버스 노선",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/route-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "This route goes across the river.",
+        "ko": "이 길은 강을 건너는 길이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/route-context-g5.mp3",
+        "audioText": "This route goes across the river.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "cousin",
+      "word": "cousin",
+      "core": true,
+      "meaning": {
+        "en": "a child of your aunt or uncle",
+        "ko": "이모·고모·삼촌·외삼촌의 자녀, 사촌"
+      },
+      "ipa": "/ˈkʌzən/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "My cousin lives nearby.",
+          "ko": "내 사촌이 근처에 산다.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "visit my cousin",
+          "ko": "사촌을 방문하다",
+          "source": "original"
+        },
+        {
+          "en": "my older cousin",
+          "ko": "나이가 더 많은 사촌",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cousin-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "My cousin Melvin plays basketball.",
+        "ko": "내 사촌 멜빈은 농구를 합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cousin-context-g5.mp3",
+        "audioText": "My cousin Melvin plays basketball.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "sincerely",
+      "word": "sincerely",
+      "core": true,
+      "meaning": {
+        "en": "in an honest and genuine way",
+        "ko": "진심으로, 성실하게"
+      },
+      "ipa": "/sɪnˈsɪrli/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adverb",
+        "ko": "부사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I sincerely hope he arrives early.",
+          "ko": "그가 일찍 도착하기를 진심으로 바랍니다.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "sincerely hope",
+          "ko": "진심으로 바라다",
+          "source": "original"
+        },
+        {
+          "en": "sincerely apologize",
+          "ko": "진심으로 사과하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/sincerely-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I sincerely hope he arrives early.",
+        "ko": "그가 일찍 도착하기를 진심으로 바랍니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/sincerely-context-g5.mp3",
+        "audioText": "I sincerely hope he arrives early.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "address",
+      "word": "address",
+      "core": true,
+      "meaning": {
+        "en": "the details of where a person or place can be found",
+        "ko": "사람이나 장소의 위치를 나타내는 주소"
+      },
+      "ipa": "/ˈædres/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Our new address is 12 Spring Lane.",
+          "ko": "새 주소는 12 Spring Lane입니다.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "write the address",
+          "ko": "주소를 쓰다",
+          "source": "original"
+        },
+        {
+          "en": "a home address",
+          "ko": "집 주소",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/address-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Our new address is 12 Spring Lane.",
+        "ko": "새 주소는 12 Spring Lane입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/address-context-g5.mp3",
+        "audioText": "Our new address is 12 Spring Lane.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "poison",
+      "word": "poison",
+      "core": true,
+      "meaning": {
+        "en": "a substance that can cause illness or death",
+        "ko": "질병이나 죽음을 일으킬 수 있는 독"
+      },
+      "ipa": "/ˈpɔɪzən/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The skull symbolizes poison.",
+          "ko": "해골은 독을 상징합니다.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "a poison warning",
+          "ko": "독극물 경고",
+          "source": "original"
+        },
+        {
+          "en": "keep poison locked away",
+          "ko": "독극물을 잠가 보관하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/poison-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The skull symbolizes poison.",
+        "ko": "해골은 독을 상징합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/poison-context-g5.mp3",
+        "audioText": "The skull symbolizes poison.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "although",
+      "word": "although",
+      "core": true,
+      "meaning": {
+        "en": "despite the fact that",
+        "ko": "비록 ~이지만"
+      },
+      "ipa": "/ɔːlˈðoʊ/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "conjunction",
+        "ko": "접속사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I’ll help, although I’m not sure how.",
+          "ko": "어떻게 도와드릴지는 모르겠지만 도와드리겠습니다.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "although I was tired",
+          "ko": "비록 피곤했지만",
+          "source": "original"
+        },
+        {
+          "en": "although it was raining",
+          "ko": "비가 오고 있었지만",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/although-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Lib is here, although he looks sick.",
+        "ko": "리브가 여기 있어요, 비록 아픈 것 같긴 하지만요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/although-context-g5.mp3",
+        "audioText": "Lib is here, although he looks sick.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "skiing",
+      "word": "skiing",
+      "core": true,
+      "meaning": {
+        "en": "the activity of traveling over snow on skis",
+        "ko": "스키를 타고 눈 위를 이동하는 활동"
+      },
+      "ipa": "/ˈskiːɪŋ/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I’ve never been skiing.",
+          "ko": "나는 스키를 타본 적이 없습니다.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "en": "go skiing",
+          "ko": "스키를 타러 가다",
+          "source": "original"
+        },
+        {
+          "en": "skiing lessons",
+          "ko": "스키 강습",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/skiing-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Neesa likes cross-country skiing.",
+        "ko": "Neesa는 크로스컨트리 스키를 좋아합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/skiing-context-g5.mp3",
+        "audioText": "Neesa likes cross-country skiing.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "alive",
+      "word": "alive",
+      "core": false,
+      "meaning": {
+        "en": "living and not dead",
+        "ko": "살아 있는"
+      },
+      "ipa": "/əˈlaɪv/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "She is alive and well.",
+          "ko": "그녀는 살아 있고 건강합니다.",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "still alive",
+          "ko": "아직 살아 있는",
+          "source": "original"
+        },
+        {
+          "en": "keep the plant alive",
+          "ko": "식물을 살아 있게 하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/alive-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "She is alive and well.",
+        "ko": "그녀는 살아 있고 건강합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/alive-context-g5.mp3",
+        "audioText": "She is alive and well.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "everyday",
+      "word": "everyday",
+      "core": false,
+      "meaning": {
+        "en": "ordinary or used every day",
+        "ko": "평범하거나 매일 사용하는"
+      },
+      "ipa": "/ˈevriˌdeɪ/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Keep up with your everyday garden tasks.",
+          "ko": "일상적인 정원 작업을 계속 수행하십시오.",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "everyday clothes",
+          "ko": "평상복",
+          "source": "original"
+        },
+        {
+          "en": "an everyday problem",
+          "ko": "일상적인 문제",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/everyday-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Keep up with your everyday garden tasks.",
+        "ko": "일상적인 정원 작업을 계속 수행하십시오.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/everyday-context-g5.mp3",
+        "audioText": "Keep up with your everyday garden tasks.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "enough",
+      "word": "enough",
+      "core": false,
+      "meaning": {
+        "en": "as much or as many as needed",
+        "ko": "필요한 만큼 충분한"
+      },
+      "ipa": "/ɪˈnʌf/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "determiner/adverb",
+        "ko": "한정사·부사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Did you drink enough water today?",
+          "ko": "오늘 물을 충분히 마셨나요?",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "enough water",
+          "ko": "충분한 물",
+          "source": "original"
+        },
+        {
+          "en": "old enough",
+          "ko": "충분히 나이가 든",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/enough-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Did you drink enough water today?",
+        "ko": "오늘 물을 충분히 마셨나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/enough-context-g5.mp3",
+        "audioText": "Did you drink enough water today?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "surprise",
+      "word": "surprise",
+      "core": false,
+      "meaning": {
+        "en": "an unexpected event or feeling",
+        "ko": "뜻밖의 일 또는 놀라움"
+      },
+      "ipa": "/sərˈpraɪz/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "It was a surprise to open the door and see a horse!",
+          "ko": "문을 열고 말을 보니 깜짝 놀랐어요!",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "a birthday surprise",
+          "ko": "생일 깜짝 선물",
+          "source": "original"
+        },
+        {
+          "en": "express surprise",
+          "ko": "놀라움을 나타내다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/surprise-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "It was a surprise to open the door and see a horse!",
+        "ko": "문을 열고 말을 보니 깜짝 놀랐어요!",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/surprise-context-g5.mp3",
+        "audioText": "It was a surprise to open the door and see a horse!",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "trouble",
+      "word": "trouble",
+      "core": false,
+      "meaning": {
+        "en": "difficulty or a problem",
+        "ko": "어려움이나 문제"
+      },
+      "ipa": "/ˈtrʌbəl/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I sometimes have trouble opening my locker.",
+          "ko": "가끔 사물함을 여는 데 어려움을 겪을 때가 있습니다.",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "have trouble sleeping",
+          "ko": "잠드는 데 어려움을 겪다",
+          "source": "original"
+        },
+        {
+          "en": "stay out of trouble",
+          "ko": "문제를 일으키지 않다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/trouble-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I sometimes have trouble opening my locker.",
+        "ko": "가끔 사물함을 여는 데 어려움을 겪을 때가 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/trouble-context-g5.mp3",
+        "audioText": "I sometimes have trouble opening my locker.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "beyond",
+      "word": "beyond",
+      "core": false,
+      "meaning": {
+        "en": "farther than a place or limit",
+        "ko": "장소나 한계를 넘어서"
+      },
+      "ipa": "/biˈjɑːnd/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "preposition/adverb",
+        "ko": "전치사·부사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The travelers hiked beyond the mountains.",
+          "ko": "여행자들은 산 너머로 하이킹을 했습니다.",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "beyond the bridge",
+          "ko": "다리 너머에",
+          "source": "original"
+        },
+        {
+          "en": "beyond our control",
+          "ko": "우리의 통제를 벗어난",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/beyond-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The travelers hiked beyond the mountains.",
+        "ko": "여행자들은 산 너머로 하이킹을 했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/beyond-context-g5.mp3",
+        "audioText": "The travelers hiked beyond the mountains.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "all-right",
+      "word": "all right",
+      "core": false,
+      "meaning": {
+        "en": "satisfactory, safe, or acceptable",
+        "ko": "괜찮은, 무사한, 받아들일 만한"
+      },
+      "ipa": "/ˌɔːl ˈraɪt/",
+      "stress": "right",
+      "partOfSpeech": {
+        "en": "adjective/adverb",
+        "ko": "형용사·부사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Everything will be all right.",
+          "ko": "모든 것이 잘 될 것입니다.",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "feel all right",
+          "ko": "몸 상태가 괜찮다",
+          "source": "original"
+        },
+        {
+          "en": "Everything is all right.",
+          "ko": "모든 것이 괜찮다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/all_right-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Everything will be all right.",
+        "ko": "모든 것이 잘 될 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/all_right-context-g5.mp3",
+        "audioText": "Everything will be all right.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "favorite",
+      "word": "favorite",
+      "core": false,
+      "meaning": {
+        "en": "liked more than others",
+        "ko": "다른 것보다 가장 좋아하는"
+      },
+      "ipa": "/ˈfeɪvərɪt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "That's my favorite dessert.",
+          "ko": "제가 제일 좋아하는 디저트예요.",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "my favorite book",
+          "ko": "내가 가장 좋아하는 책",
+          "source": "original"
+        },
+        {
+          "en": "a favorite song",
+          "ko": "가장 좋아하는 노래",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/favorite-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "That's my favorite dessert.",
+        "ko": "제가 제일 좋아하는 디저트예요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/favorite-context-g5.mp3",
+        "audioText": "That's my favorite dessert.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "finally",
+      "word": "finally",
+      "core": false,
+      "meaning": {
+        "en": "at last or at the end",
+        "ko": "마침내 또는 마지막으로"
+      },
+      "ipa": "/ˈfaɪnəli/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adverb",
+        "ko": "부사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I finally finished my homework.",
+          "ko": "드디어 숙제를 마쳤습니다.",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "finally arrived",
+          "ko": "마침내 도착했다",
+          "source": "original"
+        },
+        {
+          "en": "finally finished the work",
+          "ko": "마침내 일을 끝냈다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/finally-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I finally finished my homework.",
+        "ko": "드디어 숙제를 마쳤습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/finally-context-g5.mp3",
+        "audioText": "I finally finished my homework.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "information",
+      "word": "information",
+      "core": false,
+      "meaning": {
+        "en": "facts or details about something",
+        "ko": "어떤 것에 관한 사실이나 정보"
+      },
+      "ipa": "/ˌɪnfərˈmeɪʃən/",
+      "stress": "third syllable",
+      "partOfSpeech": {
+        "en": "uncountable noun",
+        "ko": "불가산 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 11,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "What information do you need?",
+          "ko": "어떤 정보가 필요합니까?",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "useful information",
+          "ko": "유용한 정보",
+          "source": "original"
+        },
+        {
+          "en": "ask for information",
+          "ko": "정보를 요청하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/information-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "What information do you need?",
+        "ko": "어떤 정보가 필요합니까?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/information-context-g5.mp3",
+        "audioText": "What information do you need?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "waive",
+      "word": "waive",
+      "core": false,
+      "meaning": {
+        "en": "to choose not to require or use a right or rule",
+        "ko": "권리나 규정의 적용을 포기하거나 면제하다"
+      },
+      "ipa": "/weɪv/",
+      "stress": "one syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": []
+      },
+      "examples": [
+        {
+          "en": "Can you waive the fee for entry?",
+          "ko": "입장료를 면제해 주실 수 있나요?",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "waive the fee",
+          "ko": "수수료를 면제하다",
+          "source": "original"
+        },
+        {
+          "en": "waive the requirement",
+          "ko": "요건을 면제하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/waive-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Can you waive the fee for entry?",
+        "ko": "입장료를 면제해 주실 수 있나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/waive-context-g5.mp3",
+        "audioText": "Can you waive the fee for entry?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "croquet",
+      "word": "croquet",
+      "core": false,
+      "meaning": {
+        "en": "a lawn game played by hitting balls through hoops",
+        "ko": "공을 쳐서 잔디 위의 문을 통과시키는 크로케 경기"
+      },
+      "ipa": "/kroʊˈkeɪ/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "You play croquet with balls, hoops, and mallets.",
+          "ko": "공, 후프, 망치를 사용하여 크로케를 합니다.",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "play croquet",
+          "ko": "크로케를 하다",
+          "source": "original"
+        },
+        {
+          "en": "a croquet mallet",
+          "ko": "크로케용 망치",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/croquet-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "You play croquet with balls, hoops, and mallets.",
+        "ko": "공, 후프, 망치를 사용하여 크로케를 합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/croquet-context-g5.mp3",
+        "audioText": "You play croquet with balls, hoops, and mallets.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "sergeant",
+      "word": "sergeant",
+      "core": false,
+      "meaning": {
+        "en": "a military or police rank below an officer",
+        "ko": "군대나 경찰의 계급인 하사 또는 경사"
+      },
+      "ipa": "/ˈsɑːrdʒənt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The police sergeant asked if I needed help.",
+          "ko": "경찰 상사는 나에게 도움이 필요한지 물었습니다.",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "an army sergeant",
+          "ko": "육군 하사",
+          "source": "original"
+        },
+        {
+          "en": "the sergeant gave an order",
+          "ko": "하사가 명령했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/sergeant-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The police sergeant asked if I needed help.",
+        "ko": "경찰 상사는 나에게 도움이 필요한지 물었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/sergeant-context-g5.mp3",
+        "audioText": "The police sergeant asked if I needed help.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "gradual",
+      "word": "gradual",
+      "core": false,
+      "meaning": {
+        "en": "happening slowly over time",
+        "ko": "시간을 두고 서서히 일어나는"
+      },
+      "ipa": "/ˈɡrædʒuəl/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "He expects a gradual improvement.",
+          "ko": "점진적인 개선을 기대하고 있습니다.",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "a gradual change",
+          "ko": "점진적인 변화",
+          "source": "original"
+        },
+        {
+          "en": "gradual improvement",
+          "ko": "서서히 이루어지는 향상",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/gradual-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "He expects a gradual improvement.",
+        "ko": "점진적인 개선을 기대하고 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/gradual-context-g5.mp3",
+        "audioText": "He expects a gradual improvement.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "acquire",
+      "word": "acquire",
+      "core": false,
+      "meaning": {
+        "en": "to gain or obtain something",
+        "ko": "무언가를 얻거나 습득하다"
+      },
+      "ipa": "/əˈkwaɪər/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "For the play we will need to acquire costumes.",
+          "ko": "연극을 위해서는 의상을 구입해야 합니다.",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "acquire new skills",
+          "ko": "새 기술을 습득하다",
+          "source": "original"
+        },
+        {
+          "en": "acquire a collection",
+          "ko": "수집품을 손에 넣다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/acquire-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "For the play we will need to acquire costumes.",
+        "ko": "연극을 위해서는 의상을 구입해야 합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/acquire-context-g5.mp3",
+        "audioText": "For the play we will need to acquire costumes.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "poinsettia",
+      "word": "poinsettia",
+      "core": false,
+      "meaning": {
+        "en": "a plant with bright red leaves often used at Christmas",
+        "ko": "크리스마스 장식에 흔히 쓰는 붉은 잎의 포인세티아"
+      },
+      "ipa": "/pɔɪnˈsetiə/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A poinsettia makes a nice decoration during the holidays.",
+          "ko": "포인세티아는 휴일 동안 멋진 장식이 됩니다.",
+          "source": "publisher-online",
+          "sourcePage": 176
+        },
+        {
+          "en": "a red poinsettia",
+          "ko": "붉은 포인세티아",
+          "source": "original"
+        },
+        {
+          "en": "water the poinsettia",
+          "ko": "포인세티아에 물을 주다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/poinsettia-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "A poinsettia makes a nice decoration during the holidays.",
+        "ko": "포인세티아는 휴일 동안 멋진 장식이 됩니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/poinsettia-context-g5.mp3",
+        "audioText": "A poinsettia makes a nice decoration during the holidays.",
+        "source": "publisher-online"
+      }
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "title": {
+        "en": "Notice the pattern",
+        "ko": "규칙 찾기"
+      },
+      "body": {
+        "en": "These words need extra attention because spelling and pronunciation do not always match predictable rules.",
+        "ko": "철자와 발음이 일정한 규칙대로 맞지 않아 특별히 주의해야 하는 단어입니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Say, mark, and spell",
+        "ko": "말하고 표시하고 철자 쓰기"
+      },
+      "body": {
+        "en": "Say each word, mark the stressed syllable, highlight the focus letters, and spell the word aloud.",
+        "ko": "각 단어를 말하고, 강세 음절과 핵심 철자를 표시한 뒤 철자를 소리 내어 말하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Use meaning and context",
+        "ko": "뜻과 문맥 활용하기"
+      },
+      "body": {
+        "en": "Read the source sentence, explain the word in Korean and English, and use it in a new sentence.",
+        "ko": "출처 문장을 읽고 단어 뜻을 한국어와 영어로 설명한 뒤 새 문장을 만드세요."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "u31-activity-1",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 31 word means “a very hard, valuable clear stone”?",
+        "ko": "‘매우 단단하고 귀한 투명 보석, 다이아몬드’라는 뜻의 31단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "diamond"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 172,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u31-activity-2",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 31 word means “attractive in appearance”?",
+        "ko": "‘외모가 잘생기거나 보기 좋은’라는 뜻의 31단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "handsome"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 172,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u31-activity-3",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 31 word means “really or sincerely”?",
+        "ko": "‘정말로 또는 진심으로’라는 뜻의 31단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "truly"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 172,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u31-activity-4",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 31 word means “a device used to take photographs or videos”?",
+        "ko": "‘사진이나 영상을 찍는 카메라’라는 뜻의 31단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "camera"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 172,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u31-activity-5",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 31 word means “a system of words used for communication”?",
+        "ko": "‘의사소통에 사용하는 말과 글의 체계, 언어’라는 뜻의 31단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "language"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 172,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u31-activity-6",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 31 word means “very attractive or pleasing”?",
+        "ko": "‘매우 아름답거나 보기 좋은’라는 뜻의 31단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "beautiful"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 172,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u31-activity-7",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 31 word means “the group of people who officially control a country or area”?",
+        "ko": "‘국가나 지역을 공식적으로 다스리는 정부’라는 뜻의 31단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "government"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 172,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u31-activity-8",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 31 word means “a folding cover used for protection from rain or sun”?",
+        "ko": "‘비나 햇빛을 막는 접이식 우산 또는 양산’라는 뜻의 31단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "umbrella"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 172,
+      "kind": "meaning-practice"
+    }
+  ]
+}

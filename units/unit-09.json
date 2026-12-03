@@ -1,0 +1,4503 @@
+{
+  "id": "unit-09",
+  "number": 9,
+  "title": {
+    "en": "Unit 9 Word Study",
+    "ko": "9단원 단어 학습"
+  },
+  "topic": {
+    "en": "Final Schwa + n, Final Schwa + r",
+    "ko": "끝소리 슈와+n, 끝소리 슈와+r"
+  },
+  "overview": {
+    "en": "Listen for weak final /ən/ and /ər/. Final /ən/ can be spelled en, on, or ion. Final /ər/ can be spelled er or or.",
+    "ko": "약한 끝소리 /ən/과 /ər/을 들어 보세요. /ən/은 en, on, ion으로, /ər/은 er 또는 or로 쓸 수 있습니다."
+  },
+  "sourcePages": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u9r2",
+    "status": "verified-2026-12-01",
+    "checkedAt": "2026-12-01",
+    "title": "Grade 5 Unit 9 — Final Schwa + n, Final Schwa + r",
+    "audioSource": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/",
+    "note": {
+      "en": "36 word and context recordings passed HTTP and full decoding checks on December 1, 2026. The online mention and remember sentences differ from textbook page 48 and are displayed separately.",
+      "ko": "2026년 12월 1일에 단어·문장 음원 36쌍의 응답과 전체 디코딩을 확인했습니다. mention과 remember의 온라인 문장은 교과서 48쪽과 달라 별도로 표시합니다."
+    }
+  },
+  "spellingGroups": [
+    {
+      "id": "en",
+      "ending": "en",
+      "label": {
+        "en": "Words ending en; usually final /ən/",
+        "ko": "en으로 끝나며 보통 끝소리가 /ən/인 단어"
+      },
+      "wordIds": [
+        "citizen",
+        "oven",
+        "dozen",
+        "lighten",
+        "thicken",
+        "specimen"
+      ]
+    },
+    {
+      "id": "on",
+      "ending": "on",
+      "label": {
+        "en": "Final /ən/ spelled on",
+        "ko": "끝소리 /ən/을 on으로 쓰는 단어"
+      },
+      "wordIds": [
+        "common",
+        "onion",
+        "carbon",
+        "cinnamon"
+      ]
+    },
+    {
+      "id": "ion",
+      "ending": "ion",
+      "label": {
+        "en": "Final /ən/ spelled ion",
+        "ko": "끝소리 /ən/을 ion으로 쓰는 단어"
+      },
+      "wordIds": [
+        "profession",
+        "companion",
+        "solution",
+        "mention",
+        "mission",
+        "section",
+        "million",
+        "emotion",
+        "permission",
+        "suspicion"
+      ]
+    },
+    {
+      "id": "er",
+      "ending": "er",
+      "label": {
+        "en": "Final /ər/ spelled er",
+        "ko": "끝소리 /ər/을 er로 쓰는 단어"
+      },
+      "wordIds": [
+        "differ",
+        "bother",
+        "copper",
+        "remember",
+        "water",
+        "diameter",
+        "latter"
+      ]
+    },
+    {
+      "id": "or",
+      "ending": "or",
+      "label": {
+        "en": "Final /ər/ spelled or",
+        "ko": "끝소리 /ər/을 or로 쓰는 단어"
+      },
+      "wordIds": [
+        "governor",
+        "senator",
+        "mayor",
+        "motor",
+        "major",
+        "tractor",
+        "mirror",
+        "escalator",
+        "elevator"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "citizen",
+      "word": "citizen",
+      "core": true,
+      "ending": "en",
+      "meaning": {
+        "en": "a legal member of a country or community",
+        "ko": "한 나라나 지역 사회의 시민"
+      },
+      "ipa": "/ˈsɪt̬.ə.zən/",
+      "stress": "CIT-i-zen",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 10,
+            "end": 12,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Jules is a citizen of Belgium.",
+          "ko": "Jules는 벨기에 시민이다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/citizen-context-g5.mp3",
+          "audioText": "Jules is a citizen of Belgium."
+        },
+        {
+          "en": "Every eligible adult citizen may vote in the election.",
+          "ko": "투표 자격이 있는 모든 성인 시민은 선거에서 투표할 수 있다.",
+          "source": "original"
+        },
+        {
+          "en": "A good citizen helps the community.",
+          "ko": "좋은 시민은 지역 사회를 돕는다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/citizen-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/citizen",
+        "usIpa": "/ˈsɪt̬.ə.zən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "Jules is a citizen of Belgium.",
+        "ko": "Jules는 벨기에 시민이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/citizen-context-g5.mp3",
+        "audioText": "Jules is a citizen of Belgium.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "profession",
+      "word": "profession",
+      "core": true,
+      "ending": "ion",
+      "meaning": {
+        "en": "a job that needs special education or skill",
+        "ko": "특별한 교육이나 기술이 필요한 직업"
+      },
+      "ipa": "/prəˈfeʃ.ən/",
+      "stress": "pro-FES-sion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 9,
+            "end": 11,
+            "kind": "schwa"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Nursing is a rewarding profession.",
+          "ko": "간호는 보람 있는 직업이다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/profession-context-g5.mp3",
+          "audioText": "Nursing is a rewarding profession."
+        },
+        {
+          "en": "Teaching is an important profession.",
+          "ko": "교직은 중요한 직업이다.",
+          "source": "original"
+        },
+        {
+          "en": "She chose medicine as her profession.",
+          "ko": "그녀는 의학을 자신의 직업으로 선택했다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/profession-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/profession",
+        "usIpa": "/prəˈfeʃ.ən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "Nursing is a rewarding profession.",
+        "ko": "간호는 보람 있는 직업이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/profession-context-g5.mp3",
+        "audioText": "Nursing is a rewarding profession.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "companion",
+      "word": "companion",
+      "core": true,
+      "ending": "ion",
+      "meaning": {
+        "en": "a person or animal that spends time with you",
+        "ko": "함께 시간을 보내는 친구나 동반자"
+      },
+      "ipa": "/kəmˈpæn.jən/",
+      "stress": "com-PAN-ion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 10,
+            "end": 12,
+            "kind": "schwa"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A good companion can make you laugh.",
+          "ko": "좋은 친구는 당신을 웃게 할 수 있다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/companion-context-g5.mp3",
+          "audioText": "A good companion can make you laugh."
+        },
+        {
+          "en": "My dog is my hiking companion.",
+          "ko": "내 개는 나의 등산 동반자다.",
+          "source": "original"
+        },
+        {
+          "en": "Emily sat beside her companion.",
+          "ko": "Emily는 친구 옆에 앉았다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/companion-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/companion",
+        "usIpa": "/kəmˈpæn.jən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "A good companion can make you laugh.",
+        "ko": "좋은 친구는 당신을 웃게 할 수 있다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/companion-context-g5.mp3",
+        "audioText": "A good companion can make you laugh.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "governor",
+      "word": "governor",
+      "core": true,
+      "ending": "or",
+      "meaning": {
+        "en": "the elected leader of a state",
+        "ko": "주의 선출된 지도자인 주지사"
+      },
+      "ipa": "/ˈɡʌv.ɚ.nɚ/",
+      "stress": "GOV-er-nor",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 9,
+            "end": 10,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The governor called a statewide meeting.",
+          "ko": "주지사가 주 전체 회의를 소집했다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/governor-context-g5.mp3",
+          "audioText": "The governor called a statewide meeting."
+        },
+        {
+          "en": "The governor signed the new law.",
+          "ko": "주지사는 새 법에 서명했다.",
+          "source": "original"
+        },
+        {
+          "en": "Our class wrote a letter to the governor.",
+          "ko": "우리 반은 주지사에게 편지를 썼다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/governor-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/governor",
+        "usIpa": "/ˈɡʌv.ɚ.nɚ/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "The governor called a statewide meeting.",
+        "ko": "주지사가 주 전체 회의를 소집했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/governor-context-g5.mp3",
+        "audioText": "The governor called a statewide meeting.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "solution",
+      "word": "solution",
+      "core": true,
+      "ending": "ion",
+      "meaning": {
+        "en": "an answer to a problem",
+        "ko": "문제에 대한 해결책"
+      },
+      "ipa": "/səˈluː.ʃən/",
+      "stress": "so-LU-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 9,
+            "end": 11,
+            "kind": "schwa"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Is there a solution to the problem?",
+          "ko": "그 문제에 해결책이 있나요?",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/solution-context-g5.mp3",
+          "audioText": "Is there a solution to the problem?"
+        },
+        {
+          "en": "We found a simple solution.",
+          "ko": "우리는 간단한 해결책을 찾았다.",
+          "source": "original"
+        },
+        {
+          "en": "Talk together to reach a solution.",
+          "ko": "함께 이야기하여 해결책을 찾으세요.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/solution-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/solution",
+        "usIpa": "/səˈluː.ʃən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "Is there a solution to the problem?",
+        "ko": "그 문제에 해결책이 있나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/solution-context-g5.mp3",
+        "audioText": "Is there a solution to the problem?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "mention",
+      "word": "mention",
+      "core": true,
+      "ending": "ion",
+      "meaning": {
+        "en": "to speak or write briefly about something",
+        "ko": "어떤 것을 짧게 말하거나 언급하다"
+      },
+      "ipa": "/ˈmen.ʃən/",
+      "stress": "MEN-tion",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Did I mention I’m having a party?",
+          "ko": "내가 파티를 연다고 말했나요?",
+          "source": "textbook",
+          "sourcePage": 48
+        },
+        {
+          "en": "Please mention the time in your note.",
+          "ko": "쪽지에 시간을 언급해 주세요.",
+          "source": "original"
+        },
+        {
+          "en": "He did not mention the surprise.",
+          "ko": "그는 그 놀라운 일을 말하지 않았다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mention-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/mention",
+        "usIpa": "/ˈmen.ʃən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "Did Claire mention my party?",
+        "ko": "Claire가 내 파티에 대해 말했나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mention-context-g5.mp3",
+        "audioText": "Did Claire mention my party?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "common",
+      "word": "common",
+      "core": true,
+      "ending": "on",
+      "meaning": {
+        "en": "shared by all or happening often",
+        "ko": "모두가 함께 쓰거나 흔히 있는"
+      },
+      "ipa": "/ˈkɑː.mən/",
+      "stress": "COM-mon",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The common room is shared by all.",
+          "ko": "공용실은 모두가 함께 사용한다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/common-context-g5.mp3",
+          "audioText": "The common room is shared by all."
+        },
+        {
+          "en": "Rain is common in spring.",
+          "ko": "봄에는 비가 흔하다.",
+          "source": "original"
+        },
+        {
+          "en": "The two stories have a common theme.",
+          "ko": "두 이야기에는 공통 주제가 있다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/common-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/common",
+        "usIpa": "/ˈkɑː.mən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "The common room is shared by all.",
+        "ko": "공용실은 모두가 함께 사용한다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/common-context-g5.mp3",
+        "audioText": "The common room is shared by all.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "senator",
+      "word": "senator",
+      "core": true,
+      "ending": "or",
+      "meaning": {
+        "en": "an elected member of a senate",
+        "ko": "상원의 선출된 의원"
+      },
+      "ipa": "/ˈsen.ə.t̬ɚ/",
+      "stress": "SEN-a-tor",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 10,
+            "end": 11,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The term of a senator is six years.",
+          "ko": "상원의원의 임기는 6년이다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/senator-context-g5.mp3",
+          "audioText": "The term of a senator is six years."
+        },
+        {
+          "en": "The senator spoke at the meeting.",
+          "ko": "상원의원이 회의에서 연설했다.",
+          "source": "original"
+        },
+        {
+          "en": "Voters elected a new senator.",
+          "ko": "유권자들은 새 상원의원을 뽑았다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/senator-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/senator",
+        "usIpa": "/ˈsen.ə.t̬ɚ/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "The term of a senator is six years.",
+        "ko": "상원의원의 임기는 6년이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/senator-context-g5.mp3",
+        "audioText": "The term of a senator is six years.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "mission",
+      "word": "mission",
+      "core": true,
+      "ending": "ion",
+      "meaning": {
+        "en": "an important task or purpose",
+        "ko": "중요한 임무나 목적"
+      },
+      "ipa": "/ˈmɪʃ.ən/",
+      "stress": "MIS-sion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Our mission is to send aid to them.",
+          "ko": "우리의 임무는 그들에게 도움을 보내는 것이다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mission-context-g5.mp3",
+          "audioText": "Our mission is to send aid to them."
+        },
+        {
+          "en": "The team completed its mission.",
+          "ko": "그 팀은 임무를 완수했다.",
+          "source": "original"
+        },
+        {
+          "en": "The school mission values kindness.",
+          "ko": "학교의 사명은 친절을 중요하게 여긴다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mission-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/mission",
+        "usIpa": "/ˈmɪʃ.ən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "Our mission is to send aid to them.",
+        "ko": "우리의 임무는 그들에게 도움을 보내는 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mission-context-g5.mp3",
+        "audioText": "Our mission is to send aid to them.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "section",
+      "word": "section",
+      "core": true,
+      "ending": "ion",
+      "meaning": {
+        "en": "one part of something larger",
+        "ko": "더 큰 것의 한 부분이나 구역"
+      },
+      "ipa": "/ˈsek.ʃən/",
+      "stress": "SEC-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The first section of the book is exciting.",
+          "ko": "그 책의 첫 부분은 흥미진진하다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/section-context-g5.mp3",
+          "audioText": "The first section of the book is exciting."
+        },
+        {
+          "en": "Read the science section first.",
+          "ko": "과학 부분을 먼저 읽으세요.",
+          "source": "original"
+        },
+        {
+          "en": "We sat in the front section.",
+          "ko": "우리는 앞 구역에 앉았다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/section-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/section",
+        "usIpa": "/ˈsek.ʃən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "The first section of the book is exciting.",
+        "ko": "그 책의 첫 부분은 흥미진진하다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/section-context-g5.mp3",
+        "audioText": "The first section of the book is exciting.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "million",
+      "word": "million",
+      "core": true,
+      "ending": "ion",
+      "meaning": {
+        "en": "the number 1,000,000",
+        "ko": "1,000,000을 뜻하는 백만"
+      },
+      "ipa": "/ˈmɪl.jən/",
+      "stress": "MIL-lion",
+      "partOfSpeech": {
+        "en": "number",
+        "ko": "수사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Several million stars filled the sky.",
+          "ko": "수백만 개의 별이 하늘을 가득 채웠다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/million-context-g5.mp3",
+          "audioText": "Several million stars filled the sky."
+        },
+        {
+          "en": "A million is one thousand thousands.",
+          "ko": "백만은 천이 천 개 모인 수다.",
+          "source": "original"
+        },
+        {
+          "en": "The video received a million views.",
+          "ko": "그 영상은 조회 수 백만 회를 기록했다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/million-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/million",
+        "usIpa": "/ˈmɪl.jən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "Several million stars filled the sky.",
+        "ko": "수백만 개의 별이 하늘을 가득 채웠다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/million-context-g5.mp3",
+        "audioText": "Several million stars filled the sky.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "oven",
+      "word": "oven",
+      "core": true,
+      "ending": "en",
+      "meaning": {
+        "en": "an enclosed appliance used for baking or heating food",
+        "ko": "음식을 굽거나 데우는 오븐"
+      },
+      "ipa": "/ˈʌv.ən/",
+      "stress": "OV-en",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Preheat the oven before baking.",
+          "ko": "굽기 전에 오븐을 예열하세요.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/oven-context-g5.mp3",
+          "audioText": "Preheat the oven before baking."
+        },
+        {
+          "en": "The bread is warm from the oven.",
+          "ko": "빵은 오븐에서 나와 따뜻하다.",
+          "source": "original"
+        },
+        {
+          "en": "Dad put the pie in the oven.",
+          "ko": "아빠는 파이를 오븐에 넣었다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/oven-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/oven",
+        "usIpa": "/ˈʌv.ən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "Preheat the oven before baking.",
+        "ko": "굽기 전에 오븐을 예열하세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/oven-context-g5.mp3",
+        "audioText": "Preheat the oven before baking.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "differ",
+      "word": "differ",
+      "core": true,
+      "ending": "er",
+      "meaning": {
+        "en": "to be unlike or have a different opinion",
+        "ko": "서로 다르거나 의견이 다르다"
+      },
+      "ipa": "/ˈdɪf.ɚ/",
+      "stress": "DIF-fer",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "My parents differ on some issues.",
+          "ko": "우리 부모님은 몇몇 문제에 의견이 다르다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/differ-context-g5.mp3",
+          "audioText": "My parents differ on some issues."
+        },
+        {
+          "en": "The twins differ in height.",
+          "ko": "그 쌍둥이는 키가 다르다.",
+          "source": "original"
+        },
+        {
+          "en": "Our answers differ slightly.",
+          "ko": "우리 답은 조금 다르다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/differ-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/differ",
+        "usIpa": "/ˈdɪf.ɚ/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "My parents differ on some issues.",
+        "ko": "우리 부모님은 몇몇 문제에 의견이 다르다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/differ-context-g5.mp3",
+        "audioText": "My parents differ on some issues.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "bother",
+      "word": "bother",
+      "core": true,
+      "ending": "er",
+      "meaning": {
+        "en": "to annoy, worry, or interrupt",
+        "ko": "귀찮게 하거나 걱정시키거나 방해하다"
+      },
+      "ipa": "/ˈbɑː.ðɚ/",
+      "stress": "BOTH-er",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 7,
+            "end": 8,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "These flies bother my dog.",
+          "ko": "이 파리들은 내 개를 귀찮게 한다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bother-context-g5.mp3",
+          "audioText": "These flies bother my dog."
+        },
+        {
+          "en": "Please do not bother the sleeping baby.",
+          "ko": "자는 아기를 방해하지 마세요.",
+          "source": "original"
+        },
+        {
+          "en": "Does the loud music bother you?",
+          "ko": "큰 음악 소리가 너를 방해하니?",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bother-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/bother",
+        "usIpa": "/ˈbɑː.ðɚ/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "These flies bother my dog.",
+        "ko": "이 파리들은 내 개를 귀찮게 한다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bother-context-g5.mp3",
+        "audioText": "These flies bother my dog.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "mayor",
+      "word": "mayor",
+      "core": true,
+      "ending": "or",
+      "meaning": {
+        "en": "the elected leader of a city or town",
+        "ko": "도시나 마을의 선출된 지도자인 시장"
+      },
+      "ipa": "/ˈmeɪ.ɚ/",
+      "stress": "MAY-or",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "schwa"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Our town elected the same mayor again.",
+          "ko": "우리 마을은 같은 시장을 다시 선출했다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mayor-context-g5.mp3",
+          "audioText": "Our town elected the same mayor again."
+        },
+        {
+          "en": "The mayor opened the new park.",
+          "ko": "시장이 새 공원을 열었다.",
+          "source": "original"
+        },
+        {
+          "en": "Emily asked the mayor a question.",
+          "ko": "Emily는 시장에게 질문했다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mayor-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/mayor",
+        "usIpa": "/ˈmeɪ.ɚ/ (also /mer/)",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "Our town elected the same mayor again.",
+        "ko": "우리 마을은 같은 시장을 다시 선출했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mayor-context-g5.mp3",
+        "audioText": "Our town elected the same mayor again.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "copper",
+      "word": "copper",
+      "core": true,
+      "ending": "er",
+      "meaning": {
+        "en": "a reddish-brown metal that carries electricity well",
+        "ko": "전기가 잘 통하는 적갈색 금속인 구리"
+      },
+      "ipa": "/ˈkɑː.pɚ/",
+      "stress": "COP-per",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 7,
+            "end": 8,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Electricity flows through copper.",
+          "ko": "전기는 구리를 통해 흐른다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/copper-context-g5.mp3",
+          "audioText": "Electricity flows through copper."
+        },
+        {
+          "en": "The wire is made of copper.",
+          "ko": "그 전선은 구리로 만들어졌다.",
+          "source": "original"
+        },
+        {
+          "en": "A copper coin shone in the sun.",
+          "ko": "구리 동전이 햇빛에 빛났다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/copper-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/copper",
+        "usIpa": "/ˈkɑː.pɚ/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "Electricity flows through copper.",
+        "ko": "전기는 구리를 통해 흐른다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/copper-context-g5.mp3",
+        "audioText": "Electricity flows through copper.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "dozen",
+      "word": "dozen",
+      "core": true,
+      "ending": "en",
+      "meaning": {
+        "en": "a group of twelve",
+        "ko": "열두 개를 한 묶음으로 이르는 말"
+      },
+      "ipa": "/ˈdʌz.ən/",
+      "stress": "DOZ-en",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A dozen eggs are needed for the cake.",
+          "ko": "그 케이크에는 달걀 열두 개가 필요하다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dozen-context-g5.mp3",
+          "audioText": "A dozen eggs are needed for the cake."
+        },
+        {
+          "en": "We bought a dozen pencils.",
+          "ko": "우리는 연필 열두 자루를 샀다.",
+          "source": "original"
+        },
+        {
+          "en": "One dozen equals twelve.",
+          "ko": "한 다스는 열둘과 같다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dozen-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/dozen",
+        "usIpa": "/ˈdʌz.ən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "A dozen eggs are needed for the cake.",
+        "ko": "그 케이크에는 달걀 열두 개가 필요하다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dozen-context-g5.mp3",
+        "audioText": "A dozen eggs are needed for the cake.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "motor",
+      "word": "motor",
+      "core": true,
+      "ending": "or",
+      "meaning": {
+        "en": "a machine that produces movement",
+        "ko": "움직임을 만들어 내는 기계인 모터"
+      },
+      "ipa": "/ˈmoʊ.t̬ɚ/",
+      "stress": "MO-tor",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 8,
+            "end": 9,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The motor in the clock is broken.",
+          "ko": "시계 안의 모터가 고장 났다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/motor-context-g5.mp3",
+          "audioText": "The motor in the clock is broken."
+        },
+        {
+          "en": "The boat has a small motor.",
+          "ko": "그 배에는 작은 모터가 있다.",
+          "source": "original"
+        },
+        {
+          "en": "The motor makes the fan turn.",
+          "ko": "모터가 선풍기를 돌린다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/motor-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/motor",
+        "usIpa": "/ˈmoʊ.t̬ɚ/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "The motor in the clock is broken.",
+        "ko": "시계 안의 모터가 고장 났다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/motor-context-g5.mp3",
+        "audioText": "The motor in the clock is broken.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "onion",
+      "word": "onion",
+      "core": true,
+      "ending": "on",
+      "meaning": {
+        "en": "a round vegetable with many layers and a strong smell",
+        "ko": "여러 겹으로 되어 있고 향이 강한 둥근 채소인 양파"
+      },
+      "ipa": "/ˈʌn.jən/",
+      "stress": "ON-ion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Raw onion brings tears to my eyes.",
+          "ko": "생양파는 내 눈에 눈물이 나게 한다.",
+          "source": "textbook",
+          "sourcePage": 48,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/onion-context-g5.mp3",
+          "audioText": "Raw onion brings tears to my eyes."
+        },
+        {
+          "en": "Slice the onion into thin rings.",
+          "ko": "양파를 얇은 고리 모양으로 써세요.",
+          "source": "original"
+        },
+        {
+          "en": "We planted an onion in the garden.",
+          "ko": "우리는 정원에 양파를 심었다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/onion-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/onion",
+        "usIpa": "/ˈʌn.jən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "Raw onion brings tears to my eyes.",
+        "ko": "생양파는 내 눈에 눈물이 나게 한다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/onion-context-g5.mp3",
+        "audioText": "Raw onion brings tears to my eyes.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "remember",
+      "word": "remember",
+      "core": true,
+      "ending": "er",
+      "meaning": {
+        "en": "to keep or bring something back to mind",
+        "ko": "어떤 것을 기억하거나 떠올리다"
+      },
+      "ipa": "/rɪˈmem.bɚ/",
+      "stress": "re-MEM-ber",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 9,
+            "end": 10,
+            "kind": "schwa"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I remember meeting you.",
+          "ko": "나는 당신을 만난 것을 기억한다.",
+          "source": "textbook",
+          "sourcePage": 48
+        },
+        {
+          "en": "Remember to bring your book.",
+          "ko": "책을 가져오는 것을 기억하세요.",
+          "source": "original"
+        },
+        {
+          "en": "I remember her kind smile.",
+          "ko": "나는 그녀의 친절한 미소를 기억한다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/remember-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/remember",
+        "usIpa": "/rɪˈmem.bɚ/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "May Ling can remember the 1950s.",
+        "ko": "May Ling은 1950년대를 기억할 수 있어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/remember-context-g5.mp3",
+        "audioText": "May Ling can remember the 1950s.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "lighten",
+      "word": "lighten",
+      "core": false,
+      "ending": "en",
+      "meaning": {
+        "en": "to make or become lighter",
+        "ko": "더 밝게, 가볍게 또는 덜 무겁게 만들다"
+      },
+      "ipa": "/ˈlaɪ.tən/",
+      "stress": "LIGHT-en",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The sky began to lighten at dawn.",
+          "ko": "새벽에 하늘이 밝아지기 시작했다.",
+          "source": "original"
+        },
+        {
+          "en": "Please lighten the heavy backpack.",
+          "ko": "무거운 배낭을 좀 가볍게 해 주세요.",
+          "source": "original"
+        },
+        {
+          "en": "A joke can lighten the mood.",
+          "ko": "농담은 분위기를 밝게 할 수 있다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/lighten-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/lighten",
+        "usIpa": "/ˈlaɪ.tən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "The photographer had to lighten the picture so we could see everyone.",
+        "ko": "사진사는 모두가 보이도록 사진을 더 밝게 해야 했어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/lighten-context-g5.mp3",
+        "audioText": "The photographer had to lighten the picture so we could see everyone.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "major",
+      "word": "major",
+      "core": false,
+      "ending": "or",
+      "meaning": {
+        "en": "very important or large; a military rank",
+        "ko": "매우 중요하거나 큰, 또는 소령 계급"
+      },
+      "ipa": "/ˈmeɪ.dʒɚ/",
+      "stress": "MA-jor",
+      "partOfSpeech": {
+        "en": "adjective or noun",
+        "ko": "형용사 또는 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 8,
+            "end": 9,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Clean water is a major need.",
+          "ko": "깨끗한 물은 매우 중요한 필요 사항이다.",
+          "source": "original"
+        },
+        {
+          "en": "The storm caused major damage.",
+          "ko": "폭풍은 큰 피해를 일으켰다.",
+          "source": "original"
+        },
+        {
+          "en": "A major spoke to the soldiers.",
+          "ko": "한 소령이 군인들에게 말했다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/major-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/major",
+        "usIpa": "/ˈmeɪ.dʒɚ/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "There is a major traffic jam on the highway.",
+        "ko": "고속도로에 심한 교통 정체가 있어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/major-context-g5.mp3",
+        "audioText": "There is a major traffic jam on the highway.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "thicken",
+      "word": "thicken",
+      "core": false,
+      "ending": "en",
+      "meaning": {
+        "en": "to make or become thicker",
+        "ko": "더 두껍거나 걸쭉하게 만들다"
+      },
+      "ipa": "/ˈθɪk.ən/",
+      "stress": "THICK-en",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The sauce will thicken as it cools.",
+          "ko": "소스는 식으면서 걸쭉해질 것이다.",
+          "source": "original"
+        },
+        {
+          "en": "Clouds began to thicken overhead.",
+          "ko": "머리 위의 구름이 짙어지기 시작했다.",
+          "source": "original"
+        },
+        {
+          "en": "Flour can thicken the soup.",
+          "ko": "밀가루는 수프를 걸쭉하게 할 수 있다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/thicken-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/thicken",
+        "usIpa": "/ˈθɪk.ən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "If you let the gravy simmer, it will thicken.",
+        "ko": "그레이비소스를 약한 불로 끓이면 걸쭉해져요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/thicken-context-g5.mp3",
+        "audioText": "If you let the gravy simmer, it will thicken.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "tractor",
+      "word": "tractor",
+      "core": false,
+      "ending": "or",
+      "meaning": {
+        "en": "a powerful farm vehicle used to pull equipment",
+        "ko": "농기구를 끄는 힘센 농업용 차량인 트랙터"
+      },
+      "ipa": "/ˈtræk.tɚ/",
+      "stress": "TRAC-tor",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 8,
+            "end": 9,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The tractor pulled a heavy plow.",
+          "ko": "트랙터가 무거운 쟁기를 끌었다.",
+          "source": "original"
+        },
+        {
+          "en": "A red tractor crossed the field.",
+          "ko": "빨간 트랙터가 들판을 가로질렀다.",
+          "source": "original"
+        },
+        {
+          "en": "The farmer repaired the tractor.",
+          "ko": "농부는 트랙터를 고쳤다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tractor-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/tractor",
+        "usIpa": "/ˈtræk.tɚ/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "The tractor is plowing the field of wheat.",
+        "ko": "트랙터가 밀밭을 갈고 있어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tractor-context-g5.mp3",
+        "audioText": "The tractor is plowing the field of wheat.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "water",
+      "word": "water",
+      "core": false,
+      "ending": "er",
+      "meaning": {
+        "en": "the clear liquid that people, animals, and plants need",
+        "ko": "사람, 동물, 식물에 필요한 맑은 액체인 물"
+      },
+      "ipa": "/ˈwɑː.t̬ɚ/",
+      "stress": "WA-ter",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 8,
+            "end": 9,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Drink water after you exercise.",
+          "ko": "운동한 뒤에 물을 마시세요.",
+          "source": "original"
+        },
+        {
+          "en": "Rain water filled the pond.",
+          "ko": "빗물이 연못을 채웠다.",
+          "source": "original"
+        },
+        {
+          "en": "Plants need light and water.",
+          "ko": "식물에는 빛과 물이 필요하다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/water-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/water",
+        "usIpa": "/ˈwɑː.t̬ɚ/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "I'm thirsty for a tall glass of water.",
+        "ko": "목이 말라 큰 잔에 담긴 물을 마시고 싶어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/water-context-g5.mp3",
+        "audioText": "I'm thirsty for a tall glass of water.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "carbon",
+      "word": "carbon",
+      "core": false,
+      "ending": "on",
+      "meaning": {
+        "en": "a chemical element found in all living things",
+        "ko": "모든 생물에서 발견되는 화학 원소인 탄소"
+      },
+      "ipa": "/ˈkɑːr.bən/",
+      "stress": "CAR-bon",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 8,
+            "end": 10,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Carbon is found in every living thing.",
+          "ko": "탄소는 모든 생물에서 발견된다.",
+          "source": "original"
+        },
+        {
+          "en": "The pencil contains carbon.",
+          "ko": "연필에는 탄소가 들어 있다.",
+          "source": "original"
+        },
+        {
+          "en": "Scientists study the carbon cycle.",
+          "ko": "과학자들은 탄소 순환을 연구한다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/carbon-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/carbon",
+        "usIpa": "/ˈkɑːr.bən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "All life on Earth depends on carbon.",
+        "ko": "지구의 모든 생명은 탄소에 의존해요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/carbon-context-g5.mp3",
+        "audioText": "All life on Earth depends on carbon.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "diameter",
+      "word": "diameter",
+      "core": false,
+      "ending": "er",
+      "meaning": {
+        "en": "a line through the center of a circle from one side to the other",
+        "ko": "원의 중심을 지나 양쪽 끝을 잇는 지름"
+      },
+      "ipa": "/daɪˈæm.ə.t̬ɚ/",
+      "stress": "di-AM-e-ter",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 12,
+            "end": 13,
+            "kind": "schwa"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Measure the diameter of the circle.",
+          "ko": "원의 지름을 재세요.",
+          "source": "original"
+        },
+        {
+          "en": "The tree has a wide diameter.",
+          "ko": "그 나무는 지름이 넓다.",
+          "source": "original"
+        },
+        {
+          "en": "A radius is half a diameter.",
+          "ko": "반지름은 지름의 절반이다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/diameter-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/diameter",
+        "usIpa": "/daɪˈæm.ə.t̬ɚ/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "Use a ruler to measure the diameter of the wheel.",
+        "ko": "자로 바퀴의 지름을 재세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/diameter-context-g5.mp3",
+        "audioText": "Use a ruler to measure the diameter of the wheel.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "emotion",
+      "word": "emotion",
+      "core": false,
+      "ending": "ion",
+      "meaning": {
+        "en": "a strong feeling such as joy, fear, or anger",
+        "ko": "기쁨, 두려움, 화와 같은 강한 감정"
+      },
+      "ipa": "/ɪˈmoʊ.ʃən/",
+      "stress": "e-MO-tion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 8,
+            "end": 10,
+            "kind": "schwa"
+          },
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Her face showed strong emotion.",
+          "ko": "그녀의 얼굴에는 강한 감정이 드러났다.",
+          "source": "original"
+        },
+        {
+          "en": "Joy is a happy emotion.",
+          "ko": "기쁨은 행복한 감정이다.",
+          "source": "original"
+        },
+        {
+          "en": "Music can express emotion.",
+          "ko": "음악은 감정을 표현할 수 있다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/emotion-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/emotion",
+        "usIpa": "/ɪˈmoʊ.ʃən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "At the game, the fans showed their emotion with cheers.",
+        "ko": "경기에서 팬들은 환호로 감정을 표현했어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/emotion-context-g5.mp3",
+        "audioText": "At the game, the fans showed their emotion with cheers.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "mirror",
+      "word": "mirror",
+      "core": false,
+      "ending": "or",
+      "meaning": {
+        "en": "a surface that reflects an image",
+        "ko": "모습을 비추는 거울"
+      },
+      "ipa": "/ˈmɪr.ɚ/",
+      "stress": "MIR-ror",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I saw my reflection in the mirror.",
+          "ko": "나는 거울에서 내 모습을 보았다.",
+          "source": "original"
+        },
+        {
+          "en": "The mirror hangs above the sink.",
+          "ko": "거울은 세면대 위에 걸려 있다.",
+          "source": "original"
+        },
+        {
+          "en": "Wipe the mirror with a soft cloth.",
+          "ko": "부드러운 천으로 거울을 닦으세요.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mirror-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/mirror",
+        "usIpa": "/ˈmɪr.ɚ/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "He saw his reflection in the mirror.",
+        "ko": "그는 거울에 비친 자기 모습을 보았어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mirror-context-g5.mp3",
+        "audioText": "He saw his reflection in the mirror.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "permission",
+      "word": "permission",
+      "core": false,
+      "ending": "ion",
+      "meaning": {
+        "en": "approval that allows someone to do something",
+        "ko": "어떤 일을 해도 된다는 허락"
+      },
+      "ipa": "/pɚˈmɪʃ.ən/",
+      "stress": "per-MIS-sion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 8,
+            "end": 10,
+            "kind": "schwa"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Ask permission before you leave.",
+          "ko": "떠나기 전에 허락을 구하세요.",
+          "source": "original"
+        },
+        {
+          "en": "We have permission to use the room.",
+          "ko": "우리는 그 방을 사용해도 된다는 허락을 받았다.",
+          "source": "original"
+        },
+        {
+          "en": "Dad gave me permission to go.",
+          "ko": "아빠는 내가 가도 된다고 허락했다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/permission-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/permission",
+        "usIpa": "/pɚˈmɪʃ.ən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "This document gives official permission.",
+        "ko": "이 문서는 공식적인 허락을 줘요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/permission-context-g5.mp3",
+        "audioText": "This document gives official permission.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "latter",
+      "word": "latter",
+      "core": false,
+      "ending": "er",
+      "meaning": {
+        "en": "the second of two things just mentioned",
+        "ko": "앞서 말한 둘 가운데 뒤의 것"
+      },
+      "ipa": "/ˈlæt̬.ɚ/",
+      "stress": "LAT-ter",
+      "partOfSpeech": {
+        "en": "adjective or noun",
+        "ko": "형용사 또는 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 7,
+            "end": 8,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Of tea and juice, I chose the latter.",
+          "ko": "차와 주스 중에서 나는 뒤의 것을 골랐다.",
+          "source": "original"
+        },
+        {
+          "en": "The latter half was more exciting.",
+          "ko": "후반부가 더 흥미진진했다.",
+          "source": "original"
+        },
+        {
+          "en": "The latter answer is correct.",
+          "ko": "뒤의 답이 맞다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/latter-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/latter",
+        "usIpa": "/ˈlæt̬.ɚ/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "Between vanilla and chocolate ice cream, I prefer the latter.",
+        "ko": "바닐라와 초콜릿 아이스크림 중에서 나는 후자를 더 좋아해요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/latter-context-g5.mp3",
+        "audioText": "Between vanilla and chocolate ice cream, I prefer the latter.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "escalator",
+      "word": "escalator",
+      "core": false,
+      "ending": "or",
+      "meaning": {
+        "en": "moving stairs that carry people between floors",
+        "ko": "사람을 층 사이로 옮기는 움직이는 계단"
+      },
+      "ipa": "/ˈes.kə.leɪ.t̬ɚ/",
+      "stress": "ES-ca-la-tor",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 14,
+            "end": 15,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The escalator carried us upstairs.",
+          "ko": "에스컬레이터가 우리를 위층으로 옮겼다.",
+          "source": "original"
+        },
+        {
+          "en": "Stand still on the escalator.",
+          "ko": "에스컬레이터에서는 가만히 서세요.",
+          "source": "original"
+        },
+        {
+          "en": "The mall has a long escalator.",
+          "ko": "그 쇼핑몰에는 긴 에스컬레이터가 있다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/escalator-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/escalator",
+        "usIpa": "/ˈes.kə.leɪ.t̬ɚ/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "The escalator at the mall is closed for repairs.",
+        "ko": "쇼핑몰의 에스컬레이터는 수리 때문에 운행하지 않아요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/escalator-context-g5.mp3",
+        "audioText": "The escalator at the mall is closed for repairs.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "specimen",
+      "word": "specimen",
+      "core": false,
+      "ending": "en",
+      "meaning": {
+        "en": "a sample used for study or an example of a type",
+        "ko": "연구에 쓰는 표본이나 한 종류의 예"
+      },
+      "ipa": "/ˈspes.ə.mɪn/",
+      "stress": "SPEC-i-men",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 10,
+            "end": 12,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The scientist examined the specimen.",
+          "ko": "과학자가 표본을 조사했다.",
+          "source": "original"
+        },
+        {
+          "en": "This leaf is a fine specimen.",
+          "ko": "이 잎은 훌륭한 표본이다.",
+          "source": "original"
+        },
+        {
+          "en": "Place the specimen under the microscope.",
+          "ko": "표본을 현미경 아래에 놓으세요.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/specimen-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/specimen",
+        "usIpa": "/ˈspes.ə.mɪn/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "The award-winning beagle is a fine specimen.",
+        "ko": "상을 받은 그 비글은 훌륭한 개체예요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/specimen-context-g5.mp3",
+        "audioText": "The award-winning beagle is a fine specimen.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "elevator",
+      "word": "elevator",
+      "core": false,
+      "ending": "or",
+      "meaning": {
+        "en": "a machine that carries people or goods between floors",
+        "ko": "사람이나 물건을 층 사이로 옮기는 승강기"
+      },
+      "ipa": "/ˈel.ə.veɪ.t̬ɚ/",
+      "stress": "EL-e-va-tor",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 13,
+            "end": 14,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Take the elevator to the fifth floor.",
+          "ko": "엘리베이터를 타고 5층으로 가세요.",
+          "source": "original"
+        },
+        {
+          "en": "The elevator doors opened slowly.",
+          "ko": "엘리베이터 문이 천천히 열렸다.",
+          "source": "original"
+        },
+        {
+          "en": "We waited beside the elevator.",
+          "ko": "우리는 엘리베이터 옆에서 기다렸다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/elevator-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/elevator",
+        "usIpa": "/ˈel.ə.veɪ.t̬ɚ/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "The elevator doors closed slowly.",
+        "ko": "엘리베이터 문이 천천히 닫혔어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/elevator-context-g5.mp3",
+        "audioText": "The elevator doors closed slowly.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "cinnamon",
+      "word": "cinnamon",
+      "core": false,
+      "ending": "on",
+      "meaning": {
+        "en": "a sweet-smelling brown spice made from tree bark",
+        "ko": "나무껍질로 만드는 향긋한 갈색 향신료인 계피"
+      },
+      "ipa": "/ˈsɪn.ə.mən/",
+      "stress": "CIN-na-mon",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 9,
+            "end": 11,
+            "kind": "schwa"
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Sprinkle cinnamon on the toast.",
+          "ko": "토스트에 계피를 뿌리세요.",
+          "source": "original"
+        },
+        {
+          "en": "The cinnamon rolls smelled sweet.",
+          "ko": "시나몬 롤에서 달콤한 향이 났다.",
+          "source": "original"
+        },
+        {
+          "en": "We added cinnamon to the apples.",
+          "ko": "우리는 사과에 계피를 넣었다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cinnamon-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/cinnamon",
+        "usIpa": "/ˈsɪn.ə.mən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "I like to sprinkle cinnamon in my hot chocolate.",
+        "ko": "나는 핫초코에 계피를 뿌리는 것을 좋아해요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cinnamon-context-g5.mp3",
+        "audioText": "I like to sprinkle cinnamon in my hot chocolate.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "suspicion",
+      "word": "suspicion",
+      "core": false,
+      "ending": "ion",
+      "meaning": {
+        "en": "a feeling that something may be true or wrong without proof",
+        "ko": "증거 없이 어떤 것이 사실이거나 잘못됐다고 여기는 의심"
+      },
+      "ipa": "/səˈspɪʃ.ən/",
+      "stress": "sus-PI-cion",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 9,
+            "end": 11,
+            "kind": "schwa"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Her suspicion proved to be correct.",
+          "ko": "그녀의 의심은 맞는 것으로 드러났다.",
+          "source": "original"
+        },
+        {
+          "en": "The noise raised my suspicion.",
+          "ko": "그 소리가 내 의심을 불러일으켰다.",
+          "source": "original"
+        },
+        {
+          "en": "Suspicion is not the same as proof.",
+          "ko": "의심은 증거와 같지 않다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/suspicion-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u9r2"
+      },
+      "pronunciationSource": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/suspicion",
+        "usIpa": "/səˈspɪʃ.ən/",
+        "checkedAt": "2026-12-01"
+      },
+      "publisherSentence": {
+        "en": "She had a suspicion that her friends were planning a surprise party for her.",
+        "ko": "그녀는 친구들이 자신을 위한 깜짝 파티를 준비하고 있다고 짐작했어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/suspicion-context-g5.mp3",
+        "audioText": "She had a suspicion that her friends were planning a surprise party for her.",
+        "source": "publisher-online"
+      }
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "title": {
+        "en": "Hear the weak final sound",
+        "ko": "약한 끝소리를 들어요"
+      },
+      "body": {
+        "en": "The last syllable is unstressed. Listen for /ən/ or /ər/, then inspect the final letters.",
+        "ko": "마지막 음절에는 강세가 없습니다. /ən/인지 /ər/인지 듣고 끝 철자를 확인하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Spell final /ən/ three ways",
+        "ko": "끝소리 /ən/의 세 철자"
+      },
+      "body": {
+        "en": "Final /ən/ can be spelled en, on, or ion. In profession, solution, mention, mission, section, emotion, permission, and suspicion, ion is heard as /ʃən/. In companion and million, it is heard as /jən/.",
+        "ko": "끝소리 /ən/은 en, on, ion으로 쓸 수 있습니다. profession, solution, mention, mission, section, emotion, permission, suspicion의 ion은 /ʃən/으로 들립니다. companion과 million에서는 /jən/으로 들립니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Spell final /ər/ two ways",
+        "ko": "끝소리 /ər/의 두 철자"
+      },
+      "body": {
+        "en": "Final /ər/ can be spelled er or or. In rhotic American English, dictionaries may write this weak sound as /ɚ/. The spelling must be learned with each word.",
+        "ko": "끝소리 /ər/은 er 또는 or로 쓸 수 있습니다. r 소리를 내는 미국 영어 사전에서는 이 약한 소리를 /ɚ/로 적기도 합니다. 각 단어의 철자를 함께 익혀야 합니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Notice mayor",
+        "ko": "mayor의 발음에 주의해요"
+      },
+      "body": {
+        "en": "Mayor ends in or. Accepted US pronunciations include one syllable /mer/ and two syllables /ˈmeɪ.ɚ/. Treat either pronunciation as correct and remember the or spelling.",
+        "ko": "mayor는 or로 끝납니다. 미국식에서 한 음절 /mer/와 두 음절 /ˈmeɪ.ɚ/ 발음이 모두 인정됩니다. 둘 다 맞는 발음으로 받아들이고 or 철자를 기억하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Build related words",
+        "ko": "관련 단어를 만들어요"
+      },
+      "body": {
+        "en": "Solve becomes solution, profess becomes profession, and company becomes companion. The spelling and stress can change when the new ending is added.",
+        "ko": "solve는 solution, profess는 profession, company는 companion이 됩니다. 새 어미가 붙으면 철자와 강세가 달라질 수 있습니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Accept dictionary pronunciation variants",
+        "ko": "사전의 발음 변이를 인정해요"
+      },
+      "body": {
+        "en": "US dictionaries may show citizen with a tapped /t/, water with /ɑ/ and /ɚ/, and specimen ending in /ɪn/ rather than /ən/. These are accepted variants, not learner errors.",
+        "ko": "미국 영어 사전에서는 citizen의 t를 탄설음으로, water를 /ɑ/와 /ɚ/로, specimen의 끝소리를 /ən/이 아닌 /ɪn/으로 적기도 합니다. 이는 인정되는 발음 변이이며 학습자의 오류가 아닙니다."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "rhyme-1",
+      "section": {
+        "en": "Complete the Rhymes",
+        "ko": "운율 완성하기"
+      },
+      "prompt": {
+        "en": "Her cake had a top hat on the last layer. She had just been elected ___.",
+        "ko": "그녀의 케이크 마지막 층에는 모자가 있었어요. 그녀는 막 ___로 선출되었어요."
+      },
+      "answers": [
+        "mayor"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "rhyme-2",
+      "section": {
+        "en": "Complete the Rhymes",
+        "ko": "운율 완성하기"
+      },
+      "prompt": {
+        "en": "If Jane had only one more cousin, she would have an even ___.",
+        "ko": "Jane에게 사촌이 한 명 더 있다면 짝수인 ___이 될 거예요."
+      },
+      "answers": [
+        "dozen"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "rhyme-3",
+      "section": {
+        "en": "Complete the Rhymes",
+        "ko": "운율 완성하기"
+      },
+      "prompt": {
+        "en": "I am lucky to have a very good father. To him, I am never, ever a ___.",
+        "ko": "나는 좋은 아버지가 있어 행운이에요. 아버지에게 나는 결코 ___가 아니에요."
+      },
+      "answers": [
+        "bother"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "rhyme-4",
+      "section": {
+        "en": "Complete the Rhymes",
+        "ko": "운율 완성하기"
+      },
+      "prompt": {
+        "en": "Do you know that a billion is many times more than a ___?",
+        "ko": "십억은 ___보다 몇 배나 큰 수인지 아나요?"
+      },
+      "answers": [
+        "million"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "synonym-5",
+      "section": {
+        "en": "Use Synonyms",
+        "ko": "동의어 사용하기"
+      },
+      "prompt": {
+        "en": "engine: ___",
+        "ko": "engine의 동의어: ___"
+      },
+      "answers": [
+        "motor"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "synonym-6",
+      "section": {
+        "en": "Use Synonyms",
+        "ko": "동의어 사용하기"
+      },
+      "prompt": {
+        "en": "occupation: ___",
+        "ko": "occupation의 동의어: ___"
+      },
+      "answers": [
+        "profession"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "synonym-7",
+      "section": {
+        "en": "Use Synonyms",
+        "ko": "동의어 사용하기"
+      },
+      "prompt": {
+        "en": "answer: ___",
+        "ko": "answer의 동의어: ___"
+      },
+      "answers": [
+        "solution"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "synonym-8",
+      "section": {
+        "en": "Use Synonyms",
+        "ko": "동의어 사용하기"
+      },
+      "prompt": {
+        "en": "friend: ___",
+        "ko": "friend의 동의어: ___"
+      },
+      "answers": [
+        "companion"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "synonym-9",
+      "section": {
+        "en": "Use Synonyms",
+        "ko": "동의어 사용하기"
+      },
+      "prompt": {
+        "en": "portion: ___",
+        "ko": "portion의 동의어: ___"
+      },
+      "answers": [
+        "section"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "synonym-10",
+      "section": {
+        "en": "Use Synonyms",
+        "ko": "동의어 사용하기"
+      },
+      "prompt": {
+        "en": "ordinary: ___",
+        "ko": "ordinary의 동의어: ___"
+      },
+      "answers": [
+        "common"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "dictionary-11",
+      "section": {
+        "en": "Dictionary Check",
+        "ko": "사전 확인"
+      },
+      "prompt": {
+        "en": "/rɪˈmɛmbər/: write the word and n or v.",
+        "ko": "/rɪˈmɛmbər/: 단어와 명사 n 또는 동사 v를 쓰세요."
+      },
+      "answers": [
+        "remember",
+        "v"
+      ],
+      "hint": {
+        "en": "Enter the spelling word in the first box. Enter n for noun or v for verb in the second box.",
+        "ko": "첫 칸에 단어를 쓰세요. 둘째 칸에 명사는 n, 동사는 v를 쓰세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "dictionary-12",
+      "section": {
+        "en": "Dictionary Check",
+        "ko": "사전 확인"
+      },
+      "prompt": {
+        "en": "/ˈsɪtɪzən/: write the word and n or v.",
+        "ko": "/ˈsɪtɪzən/: 단어와 명사 n 또는 동사 v를 쓰세요."
+      },
+      "answers": [
+        "citizen",
+        "n"
+      ],
+      "hint": {
+        "en": "Enter the spelling word in the first box. Enter n for noun or v for verb in the second box.",
+        "ko": "첫 칸에 단어를 쓰세요. 둘째 칸에 명사는 n, 동사는 v를 쓰세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "dictionary-13",
+      "section": {
+        "en": "Dictionary Check",
+        "ko": "사전 확인"
+      },
+      "prompt": {
+        "en": "/ˈʌvən/: write the word and n or v.",
+        "ko": "/ˈʌvən/: 단어와 명사 n 또는 동사 v를 쓰세요."
+      },
+      "answers": [
+        "oven",
+        "n"
+      ],
+      "hint": {
+        "en": "Enter the spelling word in the first box. Enter n for noun or v for verb in the second box.",
+        "ko": "첫 칸에 단어를 쓰세요. 둘째 칸에 명사는 n, 동사는 v를 쓰세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "dictionary-14",
+      "section": {
+        "en": "Dictionary Check",
+        "ko": "사전 확인"
+      },
+      "prompt": {
+        "en": "/ˈʌnjən/: write the word and n or v.",
+        "ko": "/ˈʌnjən/: 단어와 명사 n 또는 동사 v를 쓰세요."
+      },
+      "answers": [
+        "onion",
+        "n"
+      ],
+      "hint": {
+        "en": "Enter the spelling word in the first box. Enter n for noun or v for verb in the second box.",
+        "ko": "첫 칸에 단어를 쓰세요. 둘째 칸에 명사는 n, 동사는 v를 쓰세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "dictionary-15",
+      "section": {
+        "en": "Dictionary Check",
+        "ko": "사전 확인"
+      },
+      "prompt": {
+        "en": "/ˈmɪʃən/: write the word and n or v.",
+        "ko": "/ˈmɪʃən/: 단어와 명사 n 또는 동사 v를 쓰세요."
+      },
+      "answers": [
+        "mission",
+        "n"
+      ],
+      "hint": {
+        "en": "Enter the spelling word in the first box. Enter n for noun or v for verb in the second box.",
+        "ko": "첫 칸에 단어를 쓰세요. 둘째 칸에 명사는 n, 동사는 v를 쓰세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "dictionary-16",
+      "section": {
+        "en": "Dictionary Check",
+        "ko": "사전 확인"
+      },
+      "prompt": {
+        "en": "/ˈkɑːpər/: write the word and n or v.",
+        "ko": "/ˈkɑːpər/: 단어와 명사 n 또는 동사 v를 쓰세요."
+      },
+      "answers": [
+        "copper",
+        "n"
+      ],
+      "hint": {
+        "en": "Enter the spelling word in the first box. Enter n for noun or v for verb in the second box.",
+        "ko": "첫 칸에 단어를 쓰세요. 둘째 칸에 명사는 n, 동사는 v를 쓰세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "dictionary-17",
+      "section": {
+        "en": "Dictionary Check",
+        "ko": "사전 확인"
+      },
+      "prompt": {
+        "en": "/ˈmɛnʃən/: write the word and n or v.",
+        "ko": "/ˈmɛnʃən/: 단어와 명사 n 또는 동사 v를 쓰세요."
+      },
+      "answers": [
+        "mention",
+        "v"
+      ],
+      "hint": {
+        "en": "Enter the spelling word in the first box. Enter n for noun or v for verb in the second box.",
+        "ko": "첫 칸에 단어를 쓰세요. 둘째 칸에 명사는 n, 동사는 v를 쓰세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "dictionary-18",
+      "section": {
+        "en": "Dictionary Check",
+        "ko": "사전 확인"
+      },
+      "prompt": {
+        "en": "/ˈdɪfər/: write the word and n or v.",
+        "ko": "/ˈdɪfər/: 단어와 명사 n 또는 동사 v를 쓰세요."
+      },
+      "answers": [
+        "differ",
+        "v"
+      ],
+      "hint": {
+        "en": "Enter the spelling word in the first box. Enter n for noun or v for verb in the second box.",
+        "ko": "첫 칸에 단어를 쓰세요. 둘째 칸에 명사는 n, 동사는 v를 쓰세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "dictionary-19",
+      "section": {
+        "en": "Dictionary Check",
+        "ko": "사전 확인"
+      },
+      "prompt": {
+        "en": "/ˈsɛnətər/: write the word and n or v.",
+        "ko": "/ˈsɛnətər/: 단어와 명사 n 또는 동사 v를 쓰세요."
+      },
+      "answers": [
+        "senator",
+        "n"
+      ],
+      "hint": {
+        "en": "Enter the spelling word in the first box. Enter n for noun or v for verb in the second box.",
+        "ko": "첫 칸에 단어를 쓰세요. 둘째 칸에 명사는 n, 동사는 v를 쓰세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "dictionary-20",
+      "section": {
+        "en": "Dictionary Check",
+        "ko": "사전 확인"
+      },
+      "prompt": {
+        "en": "/ˈɡʌvərnər/: write the word and n or v.",
+        "ko": "/ˈɡʌvərnər/: 단어와 명사 n 또는 동사 v를 쓰세요."
+      },
+      "answers": [
+        "governor",
+        "n"
+      ],
+      "hint": {
+        "en": "Enter the spelling word in the first box. Enter n for noun or v for verb in the second box.",
+        "ko": "첫 칸에 단어를 쓰세요. 둘째 칸에 명사는 n, 동사는 v를 쓰세요."
+      },
+      "sourcePage": 49,
+      "kind": "fill"
+    },
+    {
+      "id": "analogy-1",
+      "section": {
+        "en": "Complete the Analogies",
+        "ko": "유추 관계 완성하기"
+      },
+      "prompt": {
+        "en": "Fruit is to apple as vegetable is to ___.",
+        "ko": "과일과 사과의 관계처럼 채소와 ___의 관계를 완성하세요."
+      },
+      "answers": [
+        "onion"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "analogy-2",
+      "section": {
+        "en": "Complete the Analogies",
+        "ko": "유추 관계 완성하기"
+      },
+      "prompt": {
+        "en": "Refrigerator is to freezer as stove is to ___.",
+        "ko": "냉장고와 냉동실의 관계처럼 스토브와 ___의 관계를 완성하세요."
+      },
+      "answers": [
+        "oven"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "analogy-3",
+      "section": {
+        "en": "Complete the Analogies",
+        "ko": "유추 관계 완성하기"
+      },
+      "prompt": {
+        "en": "Hardship is to hard as companionship is to ___.",
+        "ko": "hardship와 hard의 관계처럼 companionship과 ___의 관계를 완성하세요."
+      },
+      "answers": [
+        "companion"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "analogy-4",
+      "section": {
+        "en": "Complete the Analogies",
+        "ko": "유추 관계 완성하기"
+      },
+      "prompt": {
+        "en": "Food is to people as electricity is to ___.",
+        "ko": "음식과 사람의 관계처럼 전기와 ___의 관계를 완성하세요."
+      },
+      "answers": [
+        "motor"
+      ],
+      "hint": {
+        "en": "Food gives people energy. Electricity powers a machine that produces movement.",
+        "ko": "음식은 사람에게 에너지를 줘요. 전기는 움직임을 만드는 모터에 동력을 줘요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "analogy-5",
+      "section": {
+        "en": "Complete the Analogies",
+        "ko": "유추 관계 완성하기"
+      },
+      "prompt": {
+        "en": "Shoes is to pair as eggs is to ___.",
+        "ko": "신발과 한 켤레의 관계처럼 달걀과 ___의 관계를 완성하세요."
+      },
+      "answers": [
+        "dozen"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "inference-6",
+      "section": {
+        "en": "Make Inferences",
+        "ko": "추론하기"
+      },
+      "prompt": {
+        "en": "We sat in the first ___ of the audience.",
+        "ko": "우리는 관객석의 첫 ___에 앉았다."
+      },
+      "answers": [
+        "section"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "inference-7",
+      "section": {
+        "en": "Make Inferences",
+        "ko": "추론하기"
+      },
+      "prompt": {
+        "en": "Do not ___ the puppy while it is eating.",
+        "ko": "강아지가 먹을 때 ___하지 마세요."
+      },
+      "answers": [
+        "bother"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "inference-8",
+      "section": {
+        "en": "Make Inferences",
+        "ko": "추론하기"
+      },
+      "prompt": {
+        "en": "I just thought of a ___ to the problem.",
+        "ko": "방금 그 문제의 ___이 떠올랐다."
+      },
+      "answers": [
+        "solution"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "inference-9",
+      "section": {
+        "en": "Make Inferences",
+        "ko": "추론하기"
+      },
+      "prompt": {
+        "en": "Often used for wiring, ___ is an excellent heat conductor.",
+        "ko": "전선에 자주 쓰이는 ___는 열전도성이 뛰어나다."
+      },
+      "answers": [
+        "copper"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "inference-10",
+      "section": {
+        "en": "Make Inferences",
+        "ko": "추론하기"
+      },
+      "prompt": {
+        "en": "Did I hear someone ___ my name?",
+        "ko": "누군가 내 이름을 ___하는 소리를 들었나요?"
+      },
+      "answers": [
+        "mention"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "inference-11",
+      "section": {
+        "en": "Make Inferences",
+        "ko": "추론하기"
+      },
+      "prompt": {
+        "en": "Your smile is worth a ___ dollars.",
+        "ko": "당신의 미소는 ___ 달러의 가치가 있다."
+      },
+      "answers": [
+        "million"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "context-12",
+      "section": {
+        "en": "Use Context Clues",
+        "ko": "문맥 단서 사용하기"
+      },
+      "prompt": {
+        "en": "Every ___ should remember that the government has national, state, and local levels.",
+        "ko": "모든 ___은 정부에 연방, 주, 지방 수준이 있음을 기억해야 한다."
+      },
+      "answers": [
+        "citizen"
+      ],
+      "hint": {
+        "en": "The textbook says “branches”; civics more precisely calls national, state, and local divisions levels of government.",
+        "ko": "교과서에는 branches라고 되어 있지만, 공민 교육에서는 연방·주·지방을 정부 수준이라고 더 정확히 부릅니다."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "context-13",
+      "section": {
+        "en": "Use Context Clues",
+        "ko": "문맥 단서 사용하기"
+      },
+      "prompt": {
+        "en": "Every citizen should ___ that the government has national, state, and local levels.",
+        "ko": "모든 시민은 정부에 연방, 주, 지방 수준이 있음을 ___해야 한다."
+      },
+      "answers": [
+        "remember"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "context-14",
+      "section": {
+        "en": "Use Context Clues",
+        "ko": "문맥 단서 사용하기"
+      },
+      "prompt": {
+        "en": "The levels ___ in the powers and duties of their elected offices.",
+        "ko": "각 수준은 선출직의 권한과 임무가 서로 ___."
+      },
+      "answers": [
+        "differ"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "context-15",
+      "section": {
+        "en": "Use Context Clues",
+        "ko": "문맥 단서 사용하기"
+      },
+      "prompt": {
+        "en": "The local government of a city or town is run by the ___.",
+        "ko": "도시나 마을의 지방 정부는 ___이 이끈다."
+      },
+      "answers": [
+        "mayor"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "context-16",
+      "section": {
+        "en": "Use Context Clues",
+        "ko": "문맥 단서 사용하기"
+      },
+      "prompt": {
+        "en": "The top officer of a state is the ___.",
+        "ko": "주의 최고 책임자는 ___이다."
+      },
+      "answers": [
+        "governor"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "context-17",
+      "section": {
+        "en": "Use Context Clues",
+        "ko": "문맥 단서 사용하기"
+      },
+      "prompt": {
+        "en": "At the federal level is the ___, two for each state.",
+        "ko": "연방 수준에는 주마다 두 명의 ___이 있다."
+      },
+      "answers": [
+        "senator"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "context-18",
+      "section": {
+        "en": "Use Context Clues",
+        "ko": "문맥 단서 사용하기"
+      },
+      "prompt": {
+        "en": "It is ___ for politicians to gain experience in another job first.",
+        "ko": "정치인이 먼저 다른 직무에서 경험을 쌓는 것은 ___."
+      },
+      "answers": [
+        "common"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "context-19",
+      "section": {
+        "en": "Use Context Clues",
+        "ko": "문맥 단서 사용하기"
+      },
+      "prompt": {
+        "en": "Politicians may gain experience in the ___ by being elected to a minor office first.",
+        "ko": "정치인은 먼저 작은 공직에 선출되어 ___에서 경험을 쌓을 수 있다."
+      },
+      "answers": [
+        "profession"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "context-20",
+      "section": {
+        "en": "Use Context Clues",
+        "ko": "문맥 단서 사용하기"
+      },
+      "prompt": {
+        "en": "With a ___ to serve in a greater role, a politician may go on to higher office.",
+        "ko": "더 큰 역할로 봉사하려는 ___이 있으면 더 높은 공직으로 나아갈 수 있다."
+      },
+      "answers": [
+        "mission"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 50,
+      "kind": "fill"
+    },
+    {
+      "id": "pattern-1",
+      "section": {
+        "en": "Pattern Power",
+        "ko": "규칙의 힘"
+      },
+      "prompt": {
+        "en": "Write a word with final /ər/ spelled er: ___",
+        "ko": "끝소리 /ər/을 er로 쓰는 단어를 쓰세요: ___"
+      },
+      "answers": [
+        "water"
+      ],
+      "hint": {
+        "en": "Choose the word meaning the clear liquid people drink.",
+        "ko": "사람이 마시는 맑은 액체라는 뜻의 단어를 고르세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "pattern-2",
+      "section": {
+        "en": "Pattern Power",
+        "ko": "규칙의 힘"
+      },
+      "prompt": {
+        "en": "Write a word with final /ər/ spelled er: ___",
+        "ko": "끝소리 /ər/을 er로 쓰는 단어를 쓰세요: ___"
+      },
+      "answers": [
+        "diameter"
+      ],
+      "hint": {
+        "en": "Choose the word meaning a line across a circle through its center.",
+        "ko": "원의 중심을 지나는 지름라는 뜻의 단어를 고르세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "pattern-3",
+      "section": {
+        "en": "Pattern Power",
+        "ko": "규칙의 힘"
+      },
+      "prompt": {
+        "en": "Write a word with final /ər/ spelled er: ___",
+        "ko": "끝소리 /ər/을 er로 쓰는 단어를 쓰세요: ___"
+      },
+      "answers": [
+        "remember"
+      ],
+      "hint": {
+        "en": "Choose the word meaning to keep or bring something back to mind.",
+        "ko": "기억하거나 떠올리다라는 뜻의 단어를 고르세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "pattern-4",
+      "section": {
+        "en": "Pattern Power",
+        "ko": "규칙의 힘"
+      },
+      "prompt": {
+        "en": "Write a word with final /ər/ spelled er: ___",
+        "ko": "끝소리 /ər/을 er로 쓰는 단어를 쓰세요: ___"
+      },
+      "answers": [
+        "differ"
+      ],
+      "hint": {
+        "en": "Choose the word meaning to be unlike.",
+        "ko": "서로 다르다라는 뜻의 단어를 고르세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "pattern-5",
+      "section": {
+        "en": "Pattern Power",
+        "ko": "규칙의 힘"
+      },
+      "prompt": {
+        "en": "Write a word with final /ər/ spelled er: ___",
+        "ko": "끝소리 /ər/을 er로 쓰는 단어를 쓰세요: ___"
+      },
+      "answers": [
+        "bother"
+      ],
+      "hint": {
+        "en": "Choose the word meaning to annoy or interrupt.",
+        "ko": "귀찮게 하거나 방해하다라는 뜻의 단어를 고르세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "pattern-6",
+      "section": {
+        "en": "Pattern Power",
+        "ko": "규칙의 힘"
+      },
+      "prompt": {
+        "en": "Write a word with final /ər/ spelled er: ___",
+        "ko": "끝소리 /ər/을 er로 쓰는 단어를 쓰세요: ___"
+      },
+      "answers": [
+        "copper"
+      ],
+      "hint": {
+        "en": "Choose the word meaning a reddish-brown metal.",
+        "ko": "적갈색 금속인 구리라는 뜻의 단어를 고르세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "pattern-7",
+      "section": {
+        "en": "Pattern Power",
+        "ko": "규칙의 힘"
+      },
+      "prompt": {
+        "en": "Write a word with final /ər/ spelled er: ___",
+        "ko": "끝소리 /ər/을 er로 쓰는 단어를 쓰세요: ___"
+      },
+      "answers": [
+        "latter"
+      ],
+      "hint": {
+        "en": "Choose the word meaning the second of two things.",
+        "ko": "둘 가운데 뒤의 것라는 뜻의 단어를 고르세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "word-study-8",
+      "section": {
+        "en": "Word Study",
+        "ko": "단어 학습"
+      },
+      "prompt": {
+        "en": "solve → ___",
+        "ko": "solve에서 만들어진 철자 단어: ___"
+      },
+      "answers": [
+        "solution"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "word-study-9",
+      "section": {
+        "en": "Word Study",
+        "ko": "단어 학습"
+      },
+      "prompt": {
+        "en": "sect → ___",
+        "ko": "sect에서 만들어진 철자 단어: ___"
+      },
+      "answers": [
+        "section"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "word-study-10",
+      "section": {
+        "en": "Word Study",
+        "ko": "단어 학습"
+      },
+      "prompt": {
+        "en": "profess → ___",
+        "ko": "profess에서 만들어진 철자 단어: ___"
+      },
+      "answers": [
+        "profession"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "word-study-11",
+      "section": {
+        "en": "Word Study",
+        "ko": "단어 학습"
+      },
+      "prompt": {
+        "en": "company → ___",
+        "ko": "company와 관련된 철자 단어: ___"
+      },
+      "answers": [
+        "companion"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "word-study-12",
+      "section": {
+        "en": "Word Study",
+        "ko": "단어 학습"
+      },
+      "prompt": {
+        "en": "mentioned → ___",
+        "ko": "mentioned와 관련된 철자 단어: ___"
+      },
+      "answers": [
+        "mention"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "word-study-13",
+      "section": {
+        "en": "Word Study",
+        "ko": "단어 학습"
+      },
+      "prompt": {
+        "en": "emotional → ___",
+        "ko": "emotional과 관련된 철자 단어: ___"
+      },
+      "answers": [
+        "emotion"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "word-study-14",
+      "section": {
+        "en": "Word Study",
+        "ko": "단어 학습"
+      },
+      "prompt": {
+        "en": "suspect → ___",
+        "ko": "suspect와 관련된 철자 단어: ___"
+      },
+      "answers": [
+        "suspicion"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "meaning-15",
+      "section": {
+        "en": "Meaning Mastery",
+        "ko": "뜻 익히기"
+      },
+      "prompt": {
+        "en": "Write the word that names a vegetable.",
+        "ko": "채소 이름인 단어를 쓰세요."
+      },
+      "answers": [
+        "onion"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "meaning-16",
+      "section": {
+        "en": "Meaning Mastery",
+        "ko": "뜻 익히기"
+      },
+      "prompt": {
+        "en": "Write the word that can mean “a task” or “a church building.”",
+        "ko": "“임무” 또는 “선교 시설”을 뜻할 수 있는 단어를 쓰세요."
+      },
+      "answers": [
+        "mission"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "meaning-17",
+      "section": {
+        "en": "Meaning Mastery",
+        "ko": "뜻 익히기"
+      },
+      "prompt": {
+        "en": "Write the word that means “Okay, you may do it.”",
+        "ko": "“좋아요, 해도 됩니다.”라는 뜻의 단어를 쓰세요."
+      },
+      "answers": [
+        "permission"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "meaning-18",
+      "section": {
+        "en": "Meaning Mastery",
+        "ko": "뜻 익히기"
+      },
+      "prompt": {
+        "en": "Write the word that ends in en and represents 12 of something.",
+        "ko": "en으로 끝나며 12개를 나타내는 단어를 쓰세요."
+      },
+      "answers": [
+        "dozen"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "meaning-19",
+      "section": {
+        "en": "Meaning Mastery",
+        "ko": "뜻 익히기"
+      },
+      "prompt": {
+        "en": "Write the word that ends in on and is a large number.",
+        "ko": "on으로 끝나며 큰 수를 나타내는 단어를 쓰세요."
+      },
+      "answers": [
+        "million"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "meaning-20",
+      "section": {
+        "en": "Meaning Mastery",
+        "ko": "뜻 익히기"
+      },
+      "prompt": {
+        "en": "Write the word that names a spice.",
+        "ko": "향신료 이름인 단어를 쓰세요."
+      },
+      "answers": [
+        "cinnamon"
+      ],
+      "hint": {
+        "en": "Use a Unit 9 spelling word.",
+        "ko": "9단원 철자 단어를 사용하세요."
+      },
+      "sourcePage": 52,
+      "kind": "fill"
+    },
+    {
+      "id": "writing-proofread",
+      "section": {
+        "en": "Argumentative Text: Proofread a Campaign Speech",
+        "ko": "논증 글: 선거 연설문 교정하기"
+      },
+      "prompt": {
+        "en": "Correct the ten misspelled words and apply the proofreading marks.",
+        "ko": "철자가 틀린 단어 10개와 교정 부호를 바로잡으세요."
+      },
+      "answers": [
+        "Every citizen here will remember this decade. My mission is to have more freedom and peace in the next. There are too many concerns to mention today, but I will be your companion as we face them. We may differ in our methods, but we have in common our hope for the future. Elect me as your mayor, and together we can find a solution for the problems that bother us."
+      ],
+      "hint": {
+        "en": "Compare each final schwa spelling and every printed proofreading mark.",
+        "ko": "끝소리 슈와 철자와 모든 교정 부호를 확인하세요."
+      },
+      "sourcePage": 51,
+      "kind": "proofread"
+    },
+    {
+      "id": "reading-1",
+      "section": {
+        "en": "Literary Text: Social Studies",
+        "ko": "문학 글: 사회"
+      },
+      "prompt": {
+        "en": "Who smells the cinnamon rolls at the beginning of the story? Circle the letters that spell /ər/ in any words in your answer.",
+        "ko": "이야기 시작에서 누가 시나몬 롤 냄새를 맡나요? 답에서 /ər/을 나타내는 글자에 동그라미 치세요."
+      },
+      "answers": [
+        "The governor, a senator, and a bus driver smell the cinnamon rolls."
+      ],
+      "hint": {
+        "en": "Find the people named before everyone goes to the bakery.",
+        "ko": "모두가 빵집으로 가기 전에 언급된 사람들을 찾으세요."
+      },
+      "sourcePage": 53,
+      "kind": "open-response",
+      "modelAnswer": {
+        "en": "The governor, a senator, and a bus driver smell the cinnamon rolls.",
+        "ko": "주지사, 상원의원, 버스 운전기사가 시나몬 롤 냄새를 맡습니다."
+      }
+    },
+    {
+      "id": "reading-2",
+      "section": {
+        "en": "Literary Text: Social Studies",
+        "ko": "문학 글: 사회"
+      },
+      "prompt": {
+        "en": "Why is it valuable for the governor and senator to visit the bakery? Circle any words with an /ən/ spelling pattern in your answer.",
+        "ko": "주지사와 상원의원이 빵집을 방문하는 것이 왜 가치 있나요? 답에서 /ən/ 철자 규칙이 있는 단어에 동그라미 치세요."
+      },
+      "answers": [
+        "They meet citizens, learn about their problems, and help bring the community together."
+      ],
+      "hint": {
+        "en": "Use details from the final paragraph.",
+        "ko": "마지막 문단의 내용을 사용하세요."
+      },
+      "sourcePage": 53,
+      "kind": "open-response",
+      "modelAnswer": {
+        "en": "They meet citizens, learn about their problems, and help bring the community together.",
+        "ko": "그들은 시민들을 만나 문제를 듣고 공동체가 하나로 모이도록 돕습니다."
+      }
+    },
+    {
+      "id": "reading-3",
+      "section": {
+        "en": "Literary Text: Social Studies",
+        "ko": "문학 글: 사회"
+      },
+      "prompt": {
+        "en": "What idea do you think the author wants us to remember and learn from the story?",
+        "ko": "작가는 이 이야기에서 우리가 어떤 생각을 기억하고 배우기를 바란다고 생각하나요?"
+      },
+      "answers": [
+        "A local business can bring people together and strengthen a community."
+      ],
+      "hint": {
+        "en": "State the central message in your own words.",
+        "ko": "중심 생각을 자신의 말로 쓰세요."
+      },
+      "sourcePage": 53,
+      "kind": "open-response",
+      "modelAnswer": {
+        "en": "A local business can bring people together and strengthen a community.",
+        "ko": "지역 사업체는 사람들을 하나로 모아 공동체를 더 튼튼하게 할 수 있습니다."
+      }
+    }
+  ],
+  "writing": {
+    "sourcePage": 51,
+    "title": {
+      "en": "Argumentative Text: Proofread a Campaign Speech",
+      "ko": "논증 글: 선거 연설문 교정하기"
+    },
+    "original": {
+      "en": "Every citizin here will remembir this decade My missien is to have more Freedom and Peace in the next. There are too many concerns to mentian today, but I be your compagnian as we face them. We may diffur in our methods, but we have in commen our hope for the future. elect me as your mayer, and together we can find a solutian for the problems that bothur us",
+      "ko": "이곳의 모든 시민은 이 10년을 기억할 것입니다. 나의 사명은 다음 10년에는 더 많은 자유와 평화를 누리는 것입니다. 오늘 말할 걱정거리가 너무 많지만, 함께 맞설 때 내가 여러분의 동반자가 되겠습니다. 방법은 다를 수 있지만 미래에 대한 희망은 같습니다. 나를 시장으로 뽑아 주시면 우리를 괴롭히는 문제의 해결책을 함께 찾겠습니다."
+    },
+    "corrected": {
+      "en": "Every citizen here will remember this decade. My mission is to have more freedom and peace in the next. There are too many concerns to mention today, but I will be your companion as we face them. We may differ in our methods, but we have in common our hope for the future. Elect me as your mayor, and together we can find a solution for the problems that bother us.",
+      "ko": "이곳의 모든 시민은 이 10년을 기억할 것입니다. 나의 사명은 다음 10년에는 더 많은 자유와 평화를 누리는 것입니다. 오늘 말할 걱정거리가 너무 많지만, 함께 맞설 때 내가 여러분의 동반자가 되겠습니다. 방법은 다를 수 있지만 미래에 대한 희망은 같습니다. 나를 시장으로 뽑아 주시면 우리를 괴롭히는 문제의 해결책을 함께 찾겠습니다."
+    },
+    "notes": [
+      {
+        "en": "Correct ten misspellings: citizin, remembir, missien, mentian, compagnian, diffur, commen, mayer, solutian, and bothur.",
+        "ko": "철자 오류 10개를 고치세요: citizin, remembir, missien, mentian, compagnian, diffur, commen, mayer, solutian, bothur."
+      },
+      {
+        "en": "Apply the printed marks: indent, add a period after decade, lowercase Freedom and Peace, add will after I, capitalize Elect, and add the final period.",
+        "ko": "교정 부호에 따라 들여쓰고 decade 뒤에 마침표를 넣으세요. Freedom과 Peace를 소문자로 바꾸고 I 뒤에 will을 넣으세요. Elect를 대문자로 시작하고 마지막 마침표를 넣으세요."
+      }
+    ]
+  },
+  "reading": {
+    "sourcePage": 53,
+    "title": {
+      "en": "Literary Text: Social Studies — Aunt Jilly’s Bakery",
+      "ko": "문학 글: 사회 — Jilly 이모의 빵집"
+    },
+    "text": {
+      "en": "My aunt Jilly owns a bakery near our state office buildings. Every morning the aroma of cinnamon rolls drifts from the oven into the street. Then it drifts into the office where the governor is trying to work. It drifts over to the office of a senator. It drifts to the driver of a bus full of tourists. Suddenly all work stops. The governor runs down the escalator. The senator takes the express elevator. The driver stops the bus’s motor. Everyone heads over to the bakery. Is it bad that everyone stops working? Remember, a local business can bring a community together. At Aunt Jilly’s bakery, the governor and senator visit with people while they wait in line. It is common for them to learn about citizens’ problems. Neighbors catch up on the latest news. Tourists get a chance to see what a friendly city we have. And Aunt Jilly makes money to hire workers and buy supplies. It’s a great system.",
+      "ko": "Jilly 이모는 주 정부 청사 근처에서 빵집을 운영합니다. 매일 아침 시나몬 롤 향기가 오븐에서 거리로 퍼집니다. 향기는 일하는 주지사의 사무실과 상원의원의 사무실, 관광객이 가득한 버스의 운전기사에게까지 퍼집니다. 갑자기 모두가 일을 멈춥니다. 주지사는 에스컬레이터로 내려가고 상원의원은 급행 엘리베이터를 탑니다. 운전기사는 버스의 모터를 끕니다. 모두 빵집으로 향합니다. 모두가 일을 멈춘 것이 나쁜 일일까요? 지역 사업체는 공동체를 하나로 모을 수 있습니다. Jilly 이모의 빵집에서 주지사와 상원의원은 줄을 기다리며 시민들과 이야기합니다. 시민들의 문제를 알게 되고, 이웃은 최신 소식을 나누며, 관광객은 친절한 도시를 경험합니다. Jilly 이모도 일꾼을 고용하고 물품을 살 돈을 법니다. 훌륭한 체계입니다."
+    }
+  },
+  "presentation": {
+    "hero": {
+      "title": {
+        "en": "Two weak ending sounds. Five spellings.",
+        "ko": "두 가지 약한 끝소리, 다섯 가지 철자"
+      },
+      "intro": {
+        "en": "Listen for /ən/ or /ər/, then check en, on, ion, er, or or.",
+        "ko": "/ən/인지 /ər/인지 듣고 en, on, ion, er, or 중 어떤 철자인지 확인하세요."
+      }
+    },
+    "weeklyPlan": [
+      {
+        "en": "Hear and sort the 20 core words",
+        "ko": "기본 단어 20개를 듣고 분류하기"
+      },
+      {
+        "en": "Compare five final spellings",
+        "ko": "다섯 가지 끝 철자 비교하기"
+      },
+      {
+        "en": "Learn 16 extension words",
+        "ko": "확장 단어 16개 배우기"
+      },
+      {
+        "en": "Spell and repeat three expressions",
+        "ko": "철자를 쓰고 표현 3개 따라 말하기"
+      },
+      {
+        "en": "Review textbook activities",
+        "ko": "교과서 활동 복습하기"
+      }
+    ]
+  },
+  "contrasts": [
+    {
+      "id": "mission-permission",
+      "left": "mission",
+      "right": "permission",
+      "title": {
+        "en": "Mission or permission?",
+        "ko": "mission일까요, permission일까요?"
+      },
+      "explanation": {
+        "en": "Both end in /ʃən/. Mission is a task or purpose. Permission means approval to act.",
+        "ko": "둘 다 /ʃən/으로 끝납니다. mission은 임무나 목적이고 permission은 어떤 일을 해도 된다는 허락입니다."
+      }
+    },
+    {
+      "id": "mayor-major",
+      "left": "mayor",
+      "right": "major",
+      "title": {
+        "en": "Mayor or major?",
+        "ko": "mayor일까요, major일까요?"
+      },
+      "explanation": {
+        "en": "Mayor is /ˈmeɪər/ and means a city leader. Major is /ˈmeɪdʒər/ and includes /dʒ/.",
+        "ko": "mayor /ˈmeɪər/는 시장입니다. major /ˈmeɪdʒər/에는 /dʒ/ 소리가 납니다."
+      }
+    },
+    {
+      "id": "common-carbon",
+      "left": "common",
+      "right": "carbon",
+      "title": {
+        "en": "Common or carbon?",
+        "ko": "common일까요, carbon일까요?"
+      },
+      "explanation": {
+        "en": "Both end in on pronounced /ən/. Listen to the middle consonants and use the meaning.",
+        "ko": "둘 다 on이 /ən/으로 발음됩니다. 가운데 자음과 뜻을 함께 확인하세요."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Emily Spelling Studio",
+    "version": "1.0.0",
+    "description": "Read-only bilingual spelling lessons. Does not start voice calls or synchronize learner progress."
+  },
+  "servers": [
+    {
+      "url": "https://drugnsafety.github.io/emily-spelling-studio"
+    }
+  ],
+  "paths": {
+    "/units/index.json": {
+      "get": {
+        "operationId": "listLessons",
+        "summary": "List available bilingual lessons",
+        "responses": {
+          "200": {
+            "description": "Lesson catalog",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/units/{unitId}.json": {
+      "get": {
+        "operationId": "readLesson",
+        "summary": "Read one lesson and its exact three examples per word",
+        "parameters": [
+          {
+            "name": "unitId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^unit-[0-9]{2}$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Bilingual lesson, pronunciation and exercises",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

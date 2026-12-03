@@ -1,0 +1,2653 @@
+{
+  "id": "unit-15",
+  "number": 15,
+  "title": {
+    "en": "Unit 15 Word Study",
+    "ko": "15단원 단어 학습"
+  },
+  "topic": {
+    "en": "Prefixes pre-, re-, post-, and co-",
+    "ko": "접두사 pre-, re-, post-, co-"
+  },
+  "overview": {
+    "en": "Use pre- for before, re- for again or back, post- for after, and co- for together.",
+    "ko": "pre-는 이전, re-는 다시·뒤로, post-는 이후, co-는 함께라는 뜻을 더합니다."
+  },
+  "sourcePages": [
+    82,
+    83,
+    84,
+    85,
+    86,
+    87
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u15r2",
+    "status": "catalog-crosschecked-not-audio-audited",
+    "checkedAt": "2026-12-02",
+    "title": "Grade 5 Unit 15",
+    "note": {
+      "en": "Publisher filenames and context text were cross-checked. Audio listening quality was not audited.",
+      "ko": "출판사 파일명과 문장 텍스트를 교차 확인했습니다. 음질 청취 검수는 하지 않았습니다."
+    }
+  },
+  "words": [
+    {
+      "id": "prerecorded",
+      "word": "prerecorded",
+      "core": true,
+      "meaning": {
+        "en": "recorded earlier so that it can be played or broadcast at a later time",
+        "ko": "나중에 틀거나 방송하기 위해 미리 녹음되거나 녹화된"
+      },
+      "ipa": "/ˌprirɪˈkɔrdɪd/",
+      "stress": "pree-rih-KOR-did",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 9,
+            "end": 10,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 9,
+            "end": 10,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The radio show was prerecorded.",
+          "ko": "라디오 쇼는 사전 녹화되었습니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "The principal's morning message was prerecorded, so she could greet students at the door.",
+          "ko": "교장 선생님의 아침 인사말은 미리 녹음된 것이어서, 선생님은 교문에서 학생들을 맞이할 수 있었다.",
+          "source": "original"
+        },
+        {
+          "en": "We watched a prerecorded concert because the live show was sold out.",
+          "ko": "라이브 공연이 매진되어서 우리는 사전 녹화된 콘서트를 보았다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The radio show was prerecorded.",
+        "ko": "라디오 쇼는 사전 녹화되었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/prerecorded-context-g5.mp3",
+        "audioText": "The radio show was prerecorded.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/prerecorded-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "reappear",
+      "word": "reappear",
+      "core": true,
+      "meaning": {
+        "en": "to come into sight again after being gone or hidden",
+        "ko": "사라지거나 숨었다가 다시 나타나다"
+      },
+      "ipa": "/ˌriəˈpɪr/",
+      "stress": "ree-uh-PEER",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Butterflies reappear in the spring.",
+          "ko": "나비는 봄에 다시 나타납니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "The sun will reappear after the storm clouds pass.",
+          "ko": "먹구름이 지나가면 해가 다시 나타날 것이다.",
+          "source": "original"
+        },
+        {
+          "en": "We waited quietly for the rabbit to reappear from its hole.",
+          "ko": "우리는 토끼가 굴에서 다시 나타나기를 조용히 기다렸다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Butterflies reappear in the spring.",
+        "ko": "나비는 봄에 다시 나타납니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reappear-context-g5.mp3",
+        "audioText": "Butterflies reappear in the spring.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reappear-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "postscript",
+      "word": "postscript",
+      "core": true,
+      "meaning": {
+        "en": "a short message added at the end of a letter or note, after the signature",
+        "ko": "편지나 쪽지의 서명 뒤에 덧붙이는 짧은 글, 추신"
+      },
+      "ipa": "/ˈpoʊstˌskrɪpt/",
+      "stress": "POHST-skript",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Her note has a postscript for you.",
+          "ko": "그녀의 메모에는 당신을 위한 추신이 있습니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "Grandma added a postscript reminding me to feed the fish.",
+          "ko": "할머니는 물고기에게 먹이를 주라고 일러 주는 추신을 덧붙이셨다.",
+          "source": "original"
+        },
+        {
+          "en": "In the postscript, my pen pal asked about my new puppy.",
+          "ko": "추신에서 내 펜팔 친구는 새로 온 강아지에 대해 물었다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Her note has a postscript for you.",
+        "ko": "그녀의 메모에는 당신을 위한 추신이 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/postscript-context-g5.mp3",
+        "audioText": "Her note has a postscript for you.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/postscript-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "cooperate",
+      "word": "cooperate",
+      "core": true,
+      "meaning": {
+        "en": "to work together with others to reach the same goal",
+        "ko": "같은 목표를 이루기 위해 다른 사람들과 함께 일하다, 협력하다"
+      },
+      "ipa": "/koʊˈɑpəˌreɪt/",
+      "stress": "koh-OP-uh-rayt",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Players cooperate on the field.",
+          "ko": "선수들은 현장에서 협력한다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "If we cooperate, we can clean the whole classroom in ten minutes.",
+          "ko": "우리가 협력하면 10분 만에 교실 전체를 청소할 수 있다.",
+          "source": "original"
+        },
+        {
+          "en": "The two towns cooperate to keep the river clean.",
+          "ko": "두 마을은 강을 깨끗하게 지키기 위해 협력한다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Players cooperate on the field.",
+        "ko": "선수들은 현장에서 협력한다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cooperate-context-g5.mp3",
+        "audioText": "Players cooperate on the field.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cooperate-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "prehistoric",
+      "word": "prehistoric",
+      "core": true,
+      "meaning": {
+        "en": "from the very ancient time before people wrote down history",
+        "ko": "사람들이 역사를 기록하기 전인 아주 먼 옛날의, 선사 시대의"
+      },
+      "ipa": "/ˌprihɪˈstɔrɪk/",
+      "stress": "pree-hih-STOR-ik",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 9,
+            "end": 10,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 9,
+            "end": 10,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The prehistoric egg was huge.",
+          "ko": "선사시대 알은 거대했습니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "Scientists found prehistoric paintings deep inside the cave.",
+          "ko": "과학자들은 동굴 깊은 곳에서 선사 시대의 그림을 발견했다.",
+          "source": "original"
+        },
+        {
+          "en": "Some prehistoric sharks were longer than a school bus.",
+          "ko": "어떤 선사 시대 상어는 스쿨버스보다 더 길었다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The prehistoric egg was huge.",
+        "ko": "선사시대 알은 거대했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/prehistoric-context-g5.mp3",
+        "audioText": "The prehistoric egg was huge.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/prehistoric-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "posttest",
+      "word": "posttest",
+      "core": true,
+      "meaning": {
+        "en": "a test given after a lesson or unit to show how much students have learned",
+        "ko": "수업이나 단원을 마친 뒤 얼마나 배웠는지 알아보기 위해 보는 시험, 사후 평가"
+      },
+      "ipa": "/ˈpoʊstˌtɛst/",
+      "stress": "POHST-test",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The posttest has an essay question.",
+          "ko": "사후 테스트에는 에세이 문제가 있습니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "After three weeks of fractions, our teacher gave us a posttest.",
+          "ko": "3주 동안 분수를 배운 뒤, 선생님은 우리에게 사후 평가를 내 주셨다.",
+          "source": "original"
+        },
+        {
+          "en": "My score on the posttest was much higher than my score before the science unit.",
+          "ko": "사후 평가 점수는 과학 단원을 배우기 전 점수보다 훨씬 높았다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The posttest has an essay question.",
+        "ko": "사후 테스트에는 에세이 문제가 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/posttest-context-g5.mp3",
+        "audioText": "The posttest has an essay question.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/posttest-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "coauthors",
+      "word": "coauthors",
+      "core": true,
+      "meaning": {
+        "en": "two or more people who write a book, article, or report together",
+        "ko": "책이나 기사, 보고서를 함께 쓴 두 명 이상의 사람들, 공동 저자들"
+      },
+      "ipa": "/koʊˈɔθɚz/",
+      "stress": "koh-AW-thurz",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We are coauthors of the article.",
+          "ko": "우리는 기사의 공동 저자입니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "The two coauthors signed copies of their new mystery novel at the bookstore.",
+          "ko": "두 공동 저자는 서점에서 새로 나온 추리 소설에 사인을 해 주었다.",
+          "source": "original"
+        },
+        {
+          "en": "My sister and her best friend are coauthors of a comic about a flying cat.",
+          "ko": "우리 언니와 언니의 가장 친한 친구는 하늘을 나는 고양이 만화의 공동 저자들이다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "We are coauthors of the article.",
+        "ko": "우리는 기사의 공동 저자입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/coauthors-context-g5.mp3",
+        "audioText": "We are coauthors of the article.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/coauthors-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "recharge",
+      "word": "recharge",
+      "core": true,
+      "meaning": {
+        "en": "to fill a battery or device with electrical power again",
+        "ko": "배터리나 기기에 전기를 다시 채우다, 재충전하다"
+      },
+      "ipa": "/ˌriˈtʃɑrdʒ/",
+      "stress": "ree-CHARJ",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Buy batteries that we can recharge.",
+          "ko": "재충전할 수 있는 배터리를 구입하세요.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "I need to recharge my tablet before our long car trip.",
+          "ko": "긴 자동차 여행을 떠나기 전에 태블릿을 재충전해야 한다.",
+          "source": "original"
+        },
+        {
+          "en": "The robot vacuum returns to its base to recharge its battery.",
+          "ko": "로봇 청소기는 배터리를 재충전하기 위해 충전대로 돌아간다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Buy batteries that we can recharge.",
+        "ko": "재충전할 수 있는 배터리를 구입하세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/recharge-context-g5.mp3",
+        "audioText": "Buy batteries that we can recharge.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/recharge-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "precaution",
+      "word": "precaution",
+      "core": true,
+      "meaning": {
+        "en": "something done ahead of time to prevent a problem or danger",
+        "ko": "문제나 위험을 막기 위해 미리 하는 일, 예방 조치"
+      },
+      "ipa": "/prɪˈkɔʃən/",
+      "stress": "prih-KAW-shun",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I took an umbrella as a precaution.",
+          "ko": "혹시나 하는 마음에 우산을 챙겨갔습니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "As a precaution, we wore helmets on the bike trail.",
+          "ko": "예방 조치로 우리는 자전거 길에서 헬멧을 썼다.",
+          "source": "original"
+        },
+        {
+          "en": "Dad packed extra water as a precaution against the heat.",
+          "ko": "아빠는 더위에 대비한 예방 조치로 물을 넉넉히 챙기셨다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "I took an umbrella as a precaution.",
+        "ko": "혹시나 하는 마음에 우산을 챙겨갔습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/precaution-context-g5.mp3",
+        "audioText": "I took an umbrella as a precaution.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/precaution-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "postwar",
+      "word": "postwar",
+      "core": true,
+      "meaning": {
+        "en": "happening or existing in the time after a war has ended",
+        "ko": "전쟁이 끝난 뒤의 시기에 일어나거나 있는, 전후의"
+      },
+      "ipa": "/ˌpoʊstˈwɔr/",
+      "stress": "pohst-WOR",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Films showed a postwar rejoicing.",
+          "ko": "영화는 전후의 기쁨을 보여주었습니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "My great-grandfather built this house in the postwar years.",
+          "ko": "우리 증조할아버지는 전후 시기에 이 집을 지으셨다.",
+          "source": "original"
+        },
+        {
+          "en": "The museum displays postwar photographs of families coming home.",
+          "ko": "그 박물관은 집으로 돌아오는 가족들의 전후 사진을 전시하고 있다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Films showed a postwar rejoicing.",
+        "ko": "영화는 전후의 기쁨을 보여주었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/postwar-context-g5.mp3",
+        "audioText": "Films showed a postwar rejoicing.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/postwar-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "rejoin",
+      "word": "rejoin",
+      "core": true,
+      "meaning": {
+        "en": "to come back to a group or activity after being away from it",
+        "ko": "떠나 있다가 모임이나 활동에 다시 돌아오다, 다시 합류하다"
+      },
+      "ipa": "/ˌriˈdʒɔɪn/",
+      "stress": "ree-JOIN",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The group will rejoin class tomorrow.",
+          "ko": "이 그룹은 내일 수업에 다시 참여할 예정입니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "After her ankle healed, Sora was able to rejoin the soccer team.",
+          "ko": "발목이 나은 뒤 소라는 축구팀에 다시 합류할 수 있었다.",
+          "source": "original"
+        },
+        {
+          "en": "I stopped to tie my shoe and then ran to rejoin my friends.",
+          "ko": "나는 신발 끈을 묶으려고 멈췄다가 친구들과 다시 합류하려고 뛰어갔다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Eartha can rejoin you after school.",
+        "ko": "Eartha는 방과 후에 다시 합류할 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/rejoin-context-g5.mp3",
+        "audioText": "Eartha can rejoin you after school.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/rejoin-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "coexist",
+      "word": "coexist",
+      "core": true,
+      "meaning": {
+        "en": "to live or exist together in the same place or at the same time",
+        "ko": "같은 곳에서 또는 같은 때에 함께 살거나 존재하다, 공존하다"
+      },
+      "ipa": "/ˌkoʊɪɡˈzɪst/",
+      "stress": "koh-ig-ZIST",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 8,
+            "end": 9,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 8,
+            "end": 9,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "These two fish cannot coexist.",
+          "ko": "이 두 물고기는 공존할 수 없습니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "Lions and zebras coexist on the same grassland.",
+          "ko": "사자와 얼룩말은 같은 초원에서 공존한다.",
+          "source": "original"
+        },
+        {
+          "en": "In our garden, bees and butterflies coexist peacefully.",
+          "ko": "우리 정원에서는 벌과 나비가 평화롭게 공존한다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "My fish cannot coexist with yours.",
+        "ko": "내 물고기는 당신의 물고기와 공존할 수 없습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/coexist-context-g5.mp3",
+        "audioText": "My fish cannot coexist with yours.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/coexist-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "prefix",
+      "word": "prefix",
+      "core": true,
+      "meaning": {
+        "en": "a letter or group of letters added to the beginning of a word to change its meaning",
+        "ko": "낱말의 앞에 붙어 뜻을 바꾸는 글자나 글자 묶음, 접두사"
+      },
+      "ipa": "/ˈprifɪks/",
+      "stress": "PREE-fiks",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A prefix is connected to a base word.",
+          "ko": "접두사는 기본 단어에 연결됩니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "Adding the prefix 'un-' to 'lock' makes the word 'unlock'.",
+          "ko": "'lock' 앞에 접두사 'un-'을 붙이면 'unlock'이라는 단어가 된다.",
+          "source": "original"
+        },
+        {
+          "en": "Mina noticed that 'bicycle' and 'bilingual' share the prefix 'bi-'.",
+          "ko": "미나는 'bicycle'과 'bilingual'에 똑같이 접두사 'bi-'가 들어 있다는 것을 알아챘다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "A prefix is connected to a base word.",
+        "ko": "접두사는 기본 단어에 연결됩니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/prefix-context-g5.mp3",
+        "audioText": "A prefix is connected to a base word.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/prefix-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "coworker",
+      "word": "coworker",
+      "core": true,
+      "meaning": {
+        "en": "a person who works at the same place as someone else",
+        "ko": "같은 곳에서 함께 일하는 사람, 직장 동료"
+      },
+      "ipa": "/ˈkoʊˌwɝkɚ/",
+      "stress": "KOH-wur-kur",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We had a party for our coworker.",
+          "ko": "우리는 동료를 위한 파티를 열었습니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "Mom's coworker drove her home when our car broke down.",
+          "ko": "우리 차가 고장 났을 때 엄마의 직장 동료가 엄마를 집까지 태워 주었다.",
+          "source": "original"
+        },
+        {
+          "en": "My uncle eats lunch with a coworker every Friday.",
+          "ko": "우리 삼촌은 금요일마다 직장 동료와 점심을 먹는다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "His coworker came to Dad’s party.",
+        "ko": "그의 동료가 아빠 파티에 왔습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/coworker-context-g5.mp3",
+        "audioText": "His coworker came to Dad’s party.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/coworker-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "reform",
+      "word": "reform",
+      "core": true,
+      "meaning": {
+        "en": "to change something in order to make it better",
+        "ko": "더 좋게 만들기 위해 어떤 것을 고치다, 개선하다"
+      },
+      "ipa": "/rɪˈfɔrm/",
+      "stress": "rih-FORM",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We can reform the first plan.",
+          "ko": "우리는 첫 번째 계획을 개혁할 수 있습니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "The new mayor promised to reform the city's bus system.",
+          "ko": "새 시장은 도시의 버스 제도를 개선하겠다고 약속했다.",
+          "source": "original"
+        },
+        {
+          "en": "The coach wants to reform the practice schedule so players get more rest.",
+          "ko": "코치는 선수들이 더 쉴 수 있도록 연습 일정을 개선하고 싶어 한다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "We can reform the first plan.",
+        "ko": "우리는 첫 번째 계획을 개혁할 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reform-context-g5.mp3",
+        "audioText": "We can reform the first plan.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reform-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "prepaid",
+      "word": "prepaid",
+      "core": true,
+      "meaning": {
+        "en": "paid for before it is used or received",
+        "ko": "사용하거나 받기 전에 미리 돈을 낸, 선불의"
+      },
+      "ipa": "/ˌpriˈpeɪd/",
+      "stress": "pree-PAYD",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "These prepaid tickets must be used.",
+          "ko": "반드시 선불 ​​티켓을 사용해야 합니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "Aunt Jin gave me a prepaid card to buy books.",
+          "ko": "진 이모는 책을 사라고 나에게 선불 카드를 주셨다.",
+          "source": "original"
+        },
+        {
+          "en": "We mailed the package in a prepaid envelope.",
+          "ko": "우리는 요금이 미리 지불된 봉투에 소포를 넣어 부쳤다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "These prepaid tickets must be used.",
+        "ko": "반드시 선불 ​​티켓을 사용해야 합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/prepaid-context-g5.mp3",
+        "audioText": "These prepaid tickets must be used.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/prepaid-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "refresh",
+      "word": "refresh",
+      "core": true,
+      "meaning": {
+        "en": "to make someone feel cool, rested, and full of energy again",
+        "ko": "다시 시원하고 기운이 나게 하다, 상쾌하게 하다"
+      },
+      "ipa": "/rɪˈfrɛʃ/",
+      "stress": "rih-FRESH",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Let’s refresh ourselves at the lake.",
+          "ko": "호수에서 기분전환을 해보자.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "A glass of cold lemonade will refresh you after the hike.",
+          "ko": "등산을 마친 뒤 시원한 레모네이드 한 잔이 너를 상쾌하게 해 줄 것이다.",
+          "source": "original"
+        },
+        {
+          "en": "The runners stopped to refresh themselves with water and fruit.",
+          "ko": "달리기 선수들은 물과 과일로 기운을 되찾으려고 잠시 멈췄다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Let’s refresh ourselves at the lake.",
+        "ko": "호수에서 기분전환을 해보자.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/refresh-context-g5.mp3",
+        "audioText": "Let’s refresh ourselves at the lake.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/refresh-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "postdate",
+      "word": "postdate",
+      "core": true,
+      "meaning": {
+        "en": "to write a date on something that is later than the real date",
+        "ko": "실제 날짜보다 더 늦은 날짜를 적다"
+      },
+      "ipa": "/ˌpoʊstˈdeɪt/",
+      "stress": "pohst-DAYT",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 7,
+            "end": 8,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 7,
+            "end": 8,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "You may postdate your letter.",
+          "ko": "편지의 날짜를 연기할 수도 있습니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "Mr. Lee decided to postdate the check to the first day of next month.",
+          "ko": "이 선생님은 수표에 다음 달 1일 날짜를 적기로 했다.",
+          "source": "original"
+        },
+        {
+          "en": "If you postdate the form, the office will wait until that day to accept it.",
+          "ko": "신청서에 실제보다 늦은 날짜를 적으면, 사무실은 그날이 될 때까지 기다렸다가 받아 줄 것이다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "You may postdate your letter.",
+        "ko": "편지의 날짜를 연기할 수도 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/postdate-context-g5.mp3",
+        "audioText": "You may postdate your letter.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/postdate-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "reenter",
+      "word": "reenter",
+      "core": true,
+      "meaning": {
+        "en": "to go or come into a place again",
+        "ko": "어떤 곳에 다시 들어가다"
+      },
+      "ipa": "/ˌriˈɛntɚ/",
+      "stress": "ree-EN-tur",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "After a rest, let’s reenter the pool.",
+          "ko": "휴식을 취한 후 다시 수영장으로 들어가 볼게요.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "You need a stamp on your hand to reenter the fair.",
+          "ko": "축제장에 다시 들어가려면 손에 도장이 찍혀 있어야 한다.",
+          "source": "original"
+        },
+        {
+          "en": "The astronauts prepared to reenter Earth's atmosphere.",
+          "ko": "우주 비행사들은 지구 대기권에 다시 들어갈 준비를 했다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "After a rest, reenter the pool.",
+        "ko": "휴식을 취한 후 다시 수영장에 입장하세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reenter-context-g5.mp3",
+        "audioText": "After a rest, reenter the pool.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reenter-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "reclaim",
+      "word": "reclaim",
+      "core": true,
+      "meaning": {
+        "en": "to bring damaged or lost land back to a healthy, usable condition",
+        "ko": "훼손되거나 잃어버린 땅을 다시 건강하고 쓸모 있는 상태로 되살리다, 복원하다"
+      },
+      "ipa": "/rɪˈkleɪm/",
+      "stress": "rih-KLAYM",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We must try to reclaim this forest.",
+          "ko": "우리는 이 숲을 되찾기 위해 노력해야 합니다.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "en": "Volunteers planted native grasses to reclaim the damaged wetland.",
+          "ko": "자원봉사자들은 훼손된 습지를 되살리기 위해 토종 풀을 심었다.",
+          "source": "original"
+        },
+        {
+          "en": "The town worked for years to reclaim the old mining land as a park.",
+          "ko": "그 마을은 옛 광산 땅을 공원으로 되살리기 위해 여러 해 동안 노력했다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "We must try to reclaim this forest.",
+        "ko": "우리는 이 숲을 되찾기 위해 노력해야 합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reclaim-context-g5.mp3",
+        "audioText": "We must try to reclaim this forest.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reclaim-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "pretest",
+      "word": "pretest",
+      "core": false,
+      "meaning": {
+        "en": "a test given before a lesson or unit to find out what students already know",
+        "ko": "수업이나 단원을 시작하기 전에 학생들이 이미 아는 것을 알아보기 위해 보는 시험, 사전 평가"
+      },
+      "ipa": "/ˈpriˌtɛst/",
+      "stress": "PREE-test",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The spelling pretest will be on words with prefixes.",
+          "ko": "철자 사전 테스트는 접두사가 있는 단어에 대해 실시됩니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "The pretest showed our teacher that we already knew a lot about planets.",
+          "ko": "사전 평가를 통해 선생님은 우리가 행성에 대해 이미 많이 알고 있다는 것을 아셨다.",
+          "source": "original"
+        },
+        {
+          "en": "Don't worry about the pretest because it does not count toward your grade.",
+          "ko": "사전 평가는 성적에 들어가지 않으니 걱정하지 마라.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The spelling pretest will be on words with prefixes.",
+        "ko": "철자 사전 테스트는 접두사가 있는 단어에 대해 실시됩니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pretest-context-g5.mp3",
+        "audioText": "The spelling pretest will be on words with prefixes.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pretest-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "preview",
+      "word": "preview",
+      "core": false,
+      "meaning": {
+        "en": "to see or watch something before it is shown to the public",
+        "ko": "사람들에게 공개되기 전에 어떤 것을 미리 보다"
+      },
+      "ipa": "/ˈpriˌvju/",
+      "stress": "PREE-vyoo",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The critic will preview the movie and then write the review.",
+          "ko": "평론가는 영화를 미리 본 후 리뷰를 작성합니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Reporters were invited to preview the new dinosaur exhibit before it opened.",
+          "ko": "기자들은 새 공룡 전시가 문을 열기 전에 미리 보도록 초대받았다.",
+          "source": "original"
+        },
+        {
+          "en": "The teachers will preview the film to make sure it is right for fifth graders.",
+          "ko": "선생님들은 그 영화가 5학년에게 알맞은지 확인하려고 미리 볼 것이다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The critic will preview the movie and then write the review.",
+        "ko": "평론가는 영화를 미리 본 후 리뷰를 작성합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/preview-context-g5.mp3",
+        "audioText": "The critic will preview the movie and then write the review.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/preview-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "recover",
+      "word": "recover",
+      "core": false,
+      "meaning": {
+        "en": "to become healthy and strong again after being sick or hurt",
+        "ko": "아프거나 다친 뒤에 다시 건강해지다, 회복하다"
+      },
+      "ipa": "/rɪˈkʌvɚ/",
+      "stress": "rih-KUV-ur",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "It will take at least six weeks to recover after the injury.",
+          "ko": "부상 후 회복하는 데는 최소 6주가 소요됩니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Rest and warm soup helped me recover from my cold.",
+          "ko": "푹 쉬고 따뜻한 수프를 먹은 덕분에 나는 감기에서 회복했다.",
+          "source": "original"
+        },
+        {
+          "en": "The injured owl needed a month to recover before it could fly again.",
+          "ko": "다친 부엉이는 다시 날 수 있을 때까지 회복하는 데 한 달이 필요했다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "It will take at least six weeks to recover after the injury.",
+        "ko": "부상 후 회복하는 데는 최소 6주가 소요됩니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/recover-context-g5.mp3",
+        "audioText": "It will take at least six weeks to recover after the injury.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/recover-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "reheat",
+      "word": "reheat",
+      "core": false,
+      "meaning": {
+        "en": "to make cooked food or drink hot again",
+        "ko": "이미 조리한 음식이나 음료를 다시 데우다"
+      },
+      "ipa": "/ˌriˈhit/",
+      "stress": "ree-HEET",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Use the microwave to reheat dinner.",
+          "ko": "저녁 식사를 다시 데우려면 전자레인지를 사용하세요.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Dad will reheat the leftover soup on the stove.",
+          "ko": "아빠는 남은 국을 가스레인지에 다시 데우실 것이다.",
+          "source": "original"
+        },
+        {
+          "en": "You can reheat the pizza in the oven for five minutes.",
+          "ko": "피자는 오븐에 5분 동안 다시 데우면 된다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Use the microwave to reheat dinner.",
+        "ko": "저녁 식사를 다시 데우려면 전자레인지를 사용하세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reheat-context-g5.mp3",
+        "audioText": "Use the microwave to reheat dinner.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reheat-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "rewrite",
+      "word": "rewrite",
+      "core": false,
+      "meaning": {
+        "en": "to write something again in a different or better way",
+        "ko": "어떤 글을 다르게 또는 더 좋게 다시 쓰다"
+      },
+      "ipa": "/ˌriˈraɪt/",
+      "stress": "ree-RYT",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I will rewrite the story to have a surprise ending.",
+          "ko": "나는 놀라운 결말을 맞이하기 위해 이야기를 다시 쓸 것이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Jun had to rewrite the party invitation because the date was wrong.",
+          "ko": "준은 날짜가 틀려서 파티 초대장을 다시 써야 했다.",
+          "source": "original"
+        },
+        {
+          "en": "The director asked the students to rewrite the last scene of the play.",
+          "ko": "연출 선생님은 학생들에게 연극의 마지막 장면을 다시 쓰라고 하셨다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "I will rewrite the story to have a surprise ending.",
+        "ko": "나는 놀라운 결말을 맞이하기 위해 이야기를 다시 쓸 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/rewrite-context-g5.mp3",
+        "audioText": "I will rewrite the story to have a surprise ending.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/rewrite-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "present",
+      "word": "present",
+      "core": false,
+      "meaning": {
+        "en": "to show or hand something to someone so that they can check or accept it",
+        "ko": "확인하거나 받을 수 있도록 어떤 것을 내보이거나 건네다, 제시하다"
+      },
+      "ipa": "/prɪˈzɛnt/",
+      "stress": "prih-ZENT",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Present the coupon to receive a discount.",
+          "ko": "쿠폰을 제시하시면 할인을 받으실 수 있습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Please present your ticket at the museum entrance.",
+          "ko": "박물관 입구에서 입장권을 제시해 주세요.",
+          "source": "original"
+        },
+        {
+          "en": "Travelers must present their passports before boarding the plane.",
+          "ko": "여행객들은 비행기에 타기 전에 여권을 제시해야 한다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Present the coupon to receive a discount.",
+        "ko": "쿠폰을 제시하시면 할인을 받으실 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/present-context-g5.mp3",
+        "audioText": "Present the coupon to receive a discount.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/present-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "receive",
+      "word": "receive",
+      "core": false,
+      "meaning": {
+        "en": "to get something that someone gives or sends to you",
+        "ko": "누군가가 주거나 보낸 것을 받다"
+      },
+      "ipa": "/rɪˈsiv/",
+      "stress": "rih-SEEV",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Did you receive my e-mail?",
+          "ko": "내 이메일을 받았나요?",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Each winner will receive a medal and a certificate.",
+          "ko": "우승자는 각각 메달과 상장을 받을 것이다.",
+          "source": "original"
+        },
+        {
+          "en": "I was excited to receive a postcard from my cousin in Jeju.",
+          "ko": "나는 제주에 사는 사촌에게서 엽서를 받아서 신이 났다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Did you receive my e-mail?",
+        "ko": "내 이메일을 받았나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/receive-context-g5.mp3",
+        "audioText": "Did you receive my e-mail?",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/receive-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "reflect",
+      "word": "reflect",
+      "core": false,
+      "meaning": {
+        "en": "to think carefully and deeply about something, especially something from the past",
+        "ko": "어떤 일, 특히 지난 일을 곰곰이 깊게 생각하다, 되돌아보다"
+      },
+      "ipa": "/rɪˈflɛkt/",
+      "stress": "rih-FLEKT",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Grandpa likes to reflect on his childhood.",
+          "ko": "할아버지는 자신의 어린 시절을 회상하는 것을 좋아합니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "On the last day of school, we reflect on everything we did this year.",
+          "ko": "학교 마지막 날에 우리는 올해 한 모든 일을 되돌아본다.",
+          "source": "original"
+        },
+        {
+          "en": "Mina sat by the window to reflect on what her friend had said.",
+          "ko": "미나는 친구가 한 말을 곰곰이 생각해 보려고 창가에 앉았다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Grandpa likes to reflect on his childhood.",
+        "ko": "할아버지는 자신의 어린 시절을 회상하는 것을 좋아합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reflect-context-g5.mp3",
+        "audioText": "Grandpa likes to reflect on his childhood.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reflect-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "refract",
+      "word": "refract",
+      "core": false,
+      "meaning": {
+        "en": "to make light bend when it passes from one material into another, such as from air into water or glass",
+        "ko": "빛이 공기에서 물이나 유리처럼 다른 물질로 들어갈 때 꺾이게 하다, 굴절시키다"
+      },
+      "ipa": "/rɪˈfrækt/",
+      "stress": "rih-FRAKT",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "When I hold it at this angle, the lens will refract the light.",
+          "ko": "이 각도로 들고 있으면 렌즈가 빛을 굴절시킵니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Raindrops refract sunlight and help create a rainbow.",
+          "ko": "빗방울은 햇빛을 굴절시켜 무지개가 생기게 돕는다.",
+          "source": "original"
+        },
+        {
+          "en": "A glass of water can refract light and make a straw look bent.",
+          "ko": "물이 담긴 컵은 빛을 굴절시켜 빨대가 꺾인 것처럼 보이게 할 수 있다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "When I hold it at this angle, the lens will refract the light.",
+        "ko": "이 각도로 들고 있으면 렌즈가 빛을 굴절시킵니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/refract-context-g5.mp3",
+        "audioText": "When I hold it at this angle, the lens will refract the light.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/refract-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "reverberate",
+      "word": "reverberate",
+      "core": false,
+      "meaning": {
+        "en": "to echo again and again so that a sound fills a place",
+        "ko": "소리가 여러 번 메아리치며 어떤 곳을 가득 채우다, 울려 퍼지다"
+      },
+      "ipa": "/rɪˈvɝbəˌreɪt/",
+      "stress": "rih-VUR-buh-rayt",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The music will reverberate throughout the concert hall.",
+          "ko": "음악은 콘서트 홀 전체에 울려 퍼지게 됩니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "The drumbeats reverberate off the gym walls during the pep rally.",
+          "ko": "응원 대회가 열리는 동안 북소리가 체육관 벽에 부딪혀 울려 퍼진다.",
+          "source": "original"
+        },
+        {
+          "en": "Thunder seemed to reverberate through the whole valley.",
+          "ko": "천둥소리가 골짜기 전체에 울려 퍼지는 것 같았다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The music will reverberate throughout the concert hall.",
+        "ko": "음악은 콘서트 홀 전체에 울려 퍼지게 됩니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reverberate-context-g5.mp3",
+        "audioText": "The music will reverberate throughout the concert hall.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reverberate-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "preface",
+      "word": "preface",
+      "core": false,
+      "meaning": {
+        "en": "a short introduction at the beginning of a book, before the main part",
+        "ko": "책의 본문 앞에 나오는 짧은 소개 글, 서문"
+      },
+      "ipa": "/ˈprɛfəs/",
+      "stress": "PREF-is",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The book's preface was written by a famous astronaut.",
+          "ko": "이 책의 서문은 유명한 우주비행사가 썼습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "In the preface, the author explains why she wrote about sea turtles.",
+          "ko": "서문에서 작가는 왜 바다거북에 대해 썼는지 설명한다.",
+          "source": "original"
+        },
+        {
+          "en": "I skipped the preface and started with chapter one.",
+          "ko": "나는 서문을 건너뛰고 1장부터 읽기 시작했다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The book's preface was written by a famous astronaut.",
+        "ko": "이 책의 서문은 유명한 우주비행사가 썼습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/preface-context-g5.mp3",
+        "audioText": "The book's preface was written by a famous astronaut.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/preface-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "redirect",
+      "word": "redirect",
+      "core": false,
+      "meaning": {
+        "en": "to make something go or point in a different direction",
+        "ko": "어떤 것이 다른 방향으로 가거나 향하게 하다, 방향을 돌리다"
+      },
+      "ipa": "/ˌridəˈrɛkt/",
+      "stress": "ree-duh-REKT",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 8,
+            "end": 9,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 8,
+            "end": 9,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A skilled magician will redirect your attention without you knowing.",
+          "ko": "숙련된 마술사가 당신도 모르게 당신의 관심을 돌려줄 것입니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Police officers had to redirect traffic around the fallen tree.",
+          "ko": "경찰관들은 쓰러진 나무를 피해 가도록 차들의 방향을 돌려야 했다.",
+          "source": "original"
+        },
+        {
+          "en": "The workers dug a channel to redirect the stream away from the houses.",
+          "ko": "일꾼들은 시냇물이 집들을 비켜 가도록 방향을 돌리려고 물길을 팠다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "A skilled magician will redirect your attention without you knowing.",
+        "ko": "숙련된 마술사가 당신도 모르게 당신의 관심을 돌려줄 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/redirect-context-g5.mp3",
+        "audioText": "A skilled magician will redirect your attention without you knowing.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/redirect-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "co-anchor",
+      "word": "co-anchor",
+      "core": false,
+      "meaning": {
+        "en": "one of two or more people who host a news program together",
+        "ko": "뉴스 프로그램을 함께 진행하는 두 명 이상의 진행자 중 한 사람, 공동 앵커"
+      },
+      "ipa": "/ˌkoʊˈæŋkɚ/",
+      "stress": "koh-ANG-kur",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The co-anchor reported on the news of the day.",
+          "ko": "공동앵커가 이날의 소식을 전했다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "The co-anchor introduced the weather report with a smile.",
+          "ko": "공동 앵커는 미소를 지으며 일기 예보를 소개했다.",
+          "source": "original"
+        },
+        {
+          "en": "My aunt works as a co-anchor on the evening news.",
+          "ko": "우리 이모는 저녁 뉴스의 공동 앵커로 일하신다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The co-anchor reported on the news of the day.",
+        "ko": "공동앵커가 이날의 소식을 전했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/co-anchor-context-g5.mp3",
+        "audioText": "The co-anchor reported on the news of the day.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/co-anchor-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "preamble",
+      "word": "preamble",
+      "core": false,
+      "meaning": {
+        "en": "a short opening statement that comes before the main part of a formal document or speech",
+        "ko": "공식 문서나 연설의 본문 앞에 나오는 짧은 머리글, 전문"
+      },
+      "ipa": "/ˈpriˌæmbəl/",
+      "stress": "PREE-am-bul",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "After a short preamble, the document outlined the details.",
+          "ko": "짧은 서문 후에 문서는 세부 사항을 설명했습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Our class read the preamble to the United States Constitution aloud.",
+          "ko": "우리 반은 미국 헌법의 전문을 소리 내어 읽었다.",
+          "source": "original"
+        },
+        {
+          "en": "The club rules begin with a preamble explaining why the club was started.",
+          "ko": "동아리 규칙은 동아리를 만든 이유를 설명하는 전문으로 시작한다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "After a short preamble, the document outlined the details.",
+        "ko": "짧은 서문 후에 문서는 세부 사항을 설명했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/preamble-context-g5.mp3",
+        "audioText": "After a short preamble, the document outlined the details.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/preamble-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "recuperate",
+      "word": "recuperate",
+      "core": false,
+      "meaning": {
+        "en": "to get back your strength, health, or energy after being sick, hurt, or very tired",
+        "ko": "아프거나 다치거나 몹시 지친 뒤에 힘과 건강, 기운을 되찾다, 회복하다"
+      },
+      "ipa": "/rɪˈkupəˌreɪt/",
+      "stress": "rih-KOO-puh-rayt",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "After a long day, I like to recuperate by lounging on my bed, listening to music.",
+          "ko": "긴 하루를 보낸 후에는 침대에 누워 음악을 들으며 회복하는 것을 좋아합니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Grandpa stayed home for two weeks to recuperate after his surgery.",
+          "ko": "할아버지는 수술 후 기운을 되찾으려고 2주 동안 집에서 쉬셨다.",
+          "source": "original"
+        },
+        {
+          "en": "After the marathon, the runners needed a few days to recuperate.",
+          "ko": "마라톤이 끝난 뒤 선수들은 회복하는 데 며칠이 필요했다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "After a long day, I like to recuperate by lounging on my bed, listening to music.",
+        "ko": "긴 하루를 보낸 후에는 침대에 누워 음악을 들으며 회복하는 것을 좋아합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/recuperate-context-g5.mp3",
+        "audioText": "After a long day, I like to recuperate by lounging on my bed, listening to music.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/recuperate-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    },
+    {
+      "id": "post-meridiem",
+      "word": "post meridiem",
+      "core": false,
+      "meaning": {
+        "en": "after noon; used for times between noon and midnight",
+        "ko": "정오가 지난 뒤에, 오후에(정오부터 자정까지의 시간을 나타낼 때 씀)"
+      },
+      "ipa": "/ˌpoʊst məˈrɪdiəm/",
+      "stress": "pohst muh-RID-ee-um",
+      "partOfSpeech": {
+        "en": "adverb",
+        "ko": "부사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 10,
+            "end": 11,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 10,
+            "end": 11,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Post meridiem is abbreviated &ldquo;P.M.&rdquo;",
+          "ko": "포스트 메리디엠(Post meridiem)은 \"P.M.\"으로 축약됩니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "The invitation said the party would begin at six o'clock post meridiem.",
+          "ko": "초대장에는 파티가 오후 여섯 시에 시작한다고 적혀 있었다.",
+          "source": "original"
+        },
+        {
+          "en": "The old train schedule listed the last departure as 9:30 post meridiem.",
+          "ko": "옛날 기차 시간표에는 마지막 출발 시각이 오후 9시 30분으로 적혀 있었다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Post meridiem is abbreviated &ldquo;P.M.&rdquo;",
+        "ko": "포스트 메리디엠(Post meridiem)은 \"P.M.\"으로 축약됩니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/post_meridiem-context-g5.mp3",
+        "audioText": "Post meridiem is abbreviated &ldquo;P.M.&rdquo;",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/post_meridiem-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u15r2"
+      }
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "id": "pattern",
+      "title": {
+        "en": "Prefixes pre-, re-, post-, and co-",
+        "ko": "접두사 pre-, re-, post-, co-"
+      },
+      "body": {
+        "en": "Use pre- for before, re- for again or back, post- for after, and co- for together.",
+        "ko": "pre-는 이전, re-는 다시·뒤로, post-는 이후, co-는 함께라는 뜻을 더합니다."
+      }
+    },
+    {
+      "id": "listen-spell",
+      "title": {
+        "en": "Listen, notice, spell",
+        "ko": "듣고, 찾고, 철자 쓰기"
+      },
+      "body": {
+        "en": "Listen to the whole word, notice the highlighted spelling, and then say every letter.",
+        "ko": "단어 전체를 듣고 강조된 철자를 찾은 뒤, 모든 철자를 말합니다."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "extend-practice-1",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write the word that means two or more people who write together.",
+        "ko": "두 명 이상이 함께 글을 쓰는 사람을 뜻하는 단어를 쓰세요."
+      },
+      "hint": {
+        "en": "Use co- plus authors.",
+        "ko": "co-와 authors를 합치세요."
+      },
+      "answers": [
+        "coauthors"
+      ],
+      "sourcePage": 86
+    },
+    {
+      "id": "extend-practice-2",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write the word from the Latin scribere, ‘to write.’",
+        "ko": "‘쓰다’라는 뜻의 라틴어 scribere에서 온 단어를 쓰세요."
+      },
+      "hint": {
+        "en": "It follows the main message.",
+        "ko": "본문 뒤에 옵니다."
+      },
+      "answers": [
+        "postscript"
+      ],
+      "sourcePage": 86
+    },
+    {
+      "id": "extend-practice-3",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write the only open compound in the list.",
+        "ko": "목록에서 띄어 쓰는 유일한 합성어를 쓰세요."
+      },
+      "hint": {
+        "en": "It is a Latin time expression.",
+        "ko": "라틴어 시간 표현입니다."
+      },
+      "answers": [
+        "post meridiem"
+      ],
+      "sourcePage": 86
+    },
+    {
+      "id": "extend-practice-4",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write the word from the Latin forma, ‘form or shape.’",
+        "ko": "‘형태’를 뜻하는 라틴어 forma에서 온 단어를 쓰세요."
+      },
+      "hint": {
+        "en": "It begins with re-.",
+        "ko": "re-로 시작합니다."
+      },
+      "answers": [
+        "reform"
+      ],
+      "sourcePage": 86
+    },
+    {
+      "id": "extend-practice-5",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write a word with post- that means a test after instruction.",
+        "ko": "수업 뒤에 보는 시험을 뜻하는 post- 단어를 쓰세요."
+      },
+      "hint": {
+        "en": "Combine post and test.",
+        "ko": "post와 test를 합치세요."
+      },
+      "answers": [
+        "posttest"
+      ],
+      "sourcePage": 86
+    },
+    {
+      "id": "extend-practice-6",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write a word with pre- that means recorded beforehand.",
+        "ko": "미리 녹음된 것을 뜻하는 pre- 단어를 쓰세요."
+      },
+      "hint": {
+        "en": "Combine pre and recorded.",
+        "ko": "pre와 recorded를 합치세요."
+      },
+      "answers": [
+        "prerecorded"
+      ],
+      "sourcePage": 86
+    },
+    {
+      "id": "extend-practice-7",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write the word for a person who works with you.",
+        "ko": "함께 일하는 사람을 뜻하는 단어를 쓰세요."
+      },
+      "hint": {
+        "en": "Use co- plus worker.",
+        "ko": "co-와 worker를 합치세요."
+      },
+      "answers": [
+        "coworker"
+      ],
+      "sourcePage": 86
+    },
+    {
+      "id": "extend-practice-8",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write the word that means enter again.",
+        "ko": "다시 들어가다는 뜻의 단어를 쓰세요."
+      },
+      "hint": {
+        "en": "Use re- plus enter.",
+        "ko": "re-와 enter를 합치세요."
+      },
+      "answers": [
+        "reenter"
+      ],
+      "sourcePage": 86
+    }
+  ],
+  "presentation": {
+    "hero": {
+      "title": {
+        "en": "Prefixes pre-, re-, post-, and co-",
+        "ko": "접두사 pre-, re-, post-, co-"
+      },
+      "intro": {
+        "en": "Use pre- for before, re- for again or back, post- for after, and co- for together.",
+        "ko": "pre-는 이전, re-는 다시·뒤로, post-는 이후, co-는 함께라는 뜻을 더합니다."
+      }
+    }
+  }
+}

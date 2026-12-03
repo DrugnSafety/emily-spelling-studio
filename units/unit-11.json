@@ -1,0 +1,2503 @@
+{
+  "id": "unit-11",
+  "number": 11,
+  "title": {
+    "en": "Unit 11 Word Study",
+    "ko": "11단원 단어 학습"
+  },
+  "topic": {
+    "en": "r-Controlled Vowels /air/ and /ar/",
+    "ko": "r의 영향을 받는 모음 /air/와 /ar/"
+  },
+  "overview": {
+    "en": "Compare /air/ written ar, are, or air with /ar/ usually written ar.",
+    "ko": "/air/의 ar, are, air 표기와 /ar/의 ar 표기를 비교합니다."
+  },
+  "sourcePages": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u11r2",
+    "status": "catalog-crosschecked-not-audio-audited",
+    "checkedAt": "2026-12-02",
+    "title": "Grade 5 Unit 11",
+    "note": {
+      "en": "Publisher filenames and context text were cross-checked. Audio listening quality was not audited.",
+      "ko": "출판사 파일명과 문장 텍스트를 교차 확인했습니다. 음질 청취 검수는 하지 않았습니다."
+    }
+  },
+  "words": [
+    {
+      "id": "repair",
+      "word": "repair",
+      "core": true,
+      "meaning": {
+        "en": "to fix something that is damaged or broken",
+        "ko": "손상되거나 고장 난 것을 고치다"
+      },
+      "ipa": "/rɪˈper/",
+      "stress": "re-PAIR",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I can repair your bicycle wheel.",
+          "ko": "나는 네 자전거 바퀴를 고칠 수 있습니다.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "Dad will repair the broken chair.",
+          "ko": "아빠가 부서진 의자를 고칠 것입니다.",
+          "source": "original"
+        },
+        {
+          "en": "The mechanic repaired our car's brakes.",
+          "ko": "정비사가 우리 자동차의 브레이크를 수리했습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Chad can repair your bicycle wheel.",
+        "ko": "Chad는 자전거 바퀴를 수리할 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/repair-context-g5.mp3",
+        "audioText": "Chad can repair your bicycle wheel.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/repair-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "aware",
+      "word": "aware",
+      "core": true,
+      "meaning": {
+        "en": "knowing that something exists or is happening",
+        "ko": "무언가가 존재하거나 일어남을 알고 있는"
+      },
+      "ipa": "/əˈwer/",
+      "stress": "a-WARE",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The fox is aware of people nearby.",
+          "ko": "여우는 근처에 있는 사람들을 알고 있습니다.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "Be aware of bicycles on this path.",
+          "ko": "이 길에서는 자전거를 주의하세요.",
+          "source": "original"
+        },
+        {
+          "en": "She was aware that the time had changed.",
+          "ko": "그녀는 시간이 바뀐 것을 알고 있었습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The fox is aware of people nearby.",
+        "ko": "여우는 근처에 있는 사람들을 알고 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/aware-context-g5.mp3",
+        "audioText": "The fox is aware of people nearby.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/aware-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "starve",
+      "word": "starve",
+      "core": true,
+      "meaning": {
+        "en": "to suffer or die from having too little food",
+        "ko": "먹을 것이 너무 적어 굶주리다"
+      },
+      "ipa": "/stɑːrv/",
+      "stress": "STARVE",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "You won’t starve if dinner is late.",
+          "ko": "저녁 식사가 늦어져도 굶어 죽지는 않을 거예요.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "Wild animals may starve when food is scarce.",
+          "ko": "먹이가 부족하면 야생 동물이 굶주릴 수 있습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Plants can starve without enough light.",
+          "ko": "식물은 빛이 충분하지 않으면 영양을 얻지 못할 수 있습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "You will not starve if dinner is late.",
+        "ko": "저녁 식사가 늦어도 배고프지 않습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/starve-context-g5.mp3",
+        "audioText": "You will not starve if dinner is late.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/starve-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "pardon",
+      "word": "pardon",
+      "core": true,
+      "meaning": {
+        "en": "to forgive someone for a mistake or offense",
+        "ko": "누군가의 실수나 잘못을 용서하다"
+      },
+      "ipa": "/ˈpɑːrdən/",
+      "stress": "PAR-don",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please pardon me for being late.",
+          "ko": "늦어서 죄송합니다.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "Please pardon me for arriving late.",
+          "ko": "늦게 도착한 것을 용서해 주세요.",
+          "source": "original"
+        },
+        {
+          "en": "She pardoned her friend after the apology.",
+          "ko": "그녀는 사과를 받은 뒤 친구를 용서했습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Please pardon me for being late.",
+        "ko": "늦어서 죄송합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pardon-context-g5.mp3",
+        "audioText": "Please pardon me for being late.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pardon-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "guard",
+      "word": "guard",
+      "core": true,
+      "meaning": {
+        "en": "to protect someone or something from danger",
+        "ko": "누군가나 무언가를 위험으로부터 지키다"
+      },
+      "ipa": "/ɡɑːrd/",
+      "stress": "GUARD",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "My dog will guard the camp.",
+          "ko": "내 개가 캠프를 지킬 거예요.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "Two dogs guard the farm at night.",
+          "ko": "개 두 마리가 밤에 농장을 지킵니다.",
+          "source": "original"
+        },
+        {
+          "en": "A helmet guards your head from injury.",
+          "ko": "헬멧은 머리를 부상으로부터 보호합니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "My dog will guard the camp.",
+        "ko": "내 개가 캠프를 지킬 거예요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/guard-context-g5.mp3",
+        "audioText": "My dog will guard the camp.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/guard-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "barge",
+      "word": "barge",
+      "core": true,
+      "meaning": {
+        "en": "a long, flat boat used to carry heavy goods",
+        "ko": "무거운 화물을 나르는 길고 평평한 배, 바지선"
+      },
+      "ipa": "/bɑːrdʒ/",
+      "stress": "BARGE",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please don’t barge into the room.",
+          "ko": "객실에 무단으로 들어오지 마세요.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "The barge carried coal down the river.",
+          "ko": "바지선이 석탄을 싣고 강을 내려갔습니다.",
+          "source": "original"
+        },
+        {
+          "en": "A tugboat pulled the heavy barge.",
+          "ko": "예인선이 무거운 바지선을 끌었습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The barge carried goods into the harbor.",
+        "ko": "바지선은 물건을 항구로 운반했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/barge-context-g5.mp3",
+        "audioText": "The barge carried goods into the harbor.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/barge-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "scarce",
+      "word": "scarce",
+      "core": true,
+      "meaning": {
+        "en": "not easy to find or not available in large amounts",
+        "ko": "찾기 어렵거나 양이 충분하지 않은, 부족한"
+      },
+      "ipa": "/skers/",
+      "stress": "SCARCE",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Water is scarce in some places.",
+          "ko": "어떤 곳에서는 물이 부족합니다.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "Clean water was scarce during the drought.",
+          "ko": "가뭄 동안 깨끗한 물이 부족했습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Tickets became scarce before the final game.",
+          "ko": "결승전 전에 표를 구하기 어려워졌습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Water is scarce in some places.",
+        "ko": "어떤 곳에서는 물이 부족합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/scarce-context-g5.mp3",
+        "audioText": "Water is scarce in some places.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/scarce-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "declare",
+      "word": "declare",
+      "core": true,
+      "meaning": {
+        "en": "to announce something clearly or officially",
+        "ko": "무언가를 분명하게 또는 공식적으로 발표하다"
+      },
+      "ipa": "/dɪˈkler/",
+      "stress": "de-CLARE",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Ms. Fay will declare the bridge open.",
+          "ko": "Fay 선생님이 다리 개통을 선언할 것입니다.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "The judge will declare the winner.",
+          "ko": "심판이 우승자를 발표할 것입니다.",
+          "source": "original"
+        },
+        {
+          "en": "The city declared a snow emergency.",
+          "ko": "시는 폭설 비상사태를 선포했습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Ms. Fay will declare the bridge open.",
+        "ko": "Ms. Fay가 다리 개통을 선언할 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/declare-context-g5.mp3",
+        "audioText": "Ms. Fay will declare the bridge open.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/declare-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "argue",
+      "word": "argue",
+      "core": true,
+      "meaning": {
+        "en": "to disagree and give reasons for one's opinion",
+        "ko": "의견이 달라 이유를 대며 논쟁하다"
+      },
+      "ipa": "/ˈɑːrɡjuː/",
+      "stress": "AR-gue",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "They always argue about movies.",
+          "ko": "그들은 항상 영화에 대해 논쟁을 벌입니다.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "The students argued about the best solution.",
+          "ko": "학생들은 가장 좋은 해결책을 두고 논쟁했습니다.",
+          "source": "original"
+        },
+        {
+          "en": "She can argue her point calmly.",
+          "ko": "그녀는 자기 주장을 차분하게 논할 수 있습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Matt and Tanya argue about movies.",
+        "ko": "Matt와 Tanya는 영화에 관해 논쟁을 벌입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/argue-context-g5.mp3",
+        "audioText": "Matt and Tanya argue about movies.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/argue-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "department",
+      "word": "department",
+      "core": true,
+      "meaning": {
+        "en": "one section of a large organization or store",
+        "ko": "큰 조직이나 상점의 한 부서"
+      },
+      "ipa": "/dɪˈpɑːrtmənt/",
+      "stress": "de-PART-ment",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The department store has raincoats.",
+          "ko": "백화점에는 비옷이 있습니다.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "The science department bought new microscopes.",
+          "ko": "과학부가 새 현미경을 구입했습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Shoes are sold in that department.",
+          "ko": "신발은 저 매장에서 판매합니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The department store has raincoats.",
+        "ko": "백화점에는 비옷이 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/department-context-g5.mp3",
+        "audioText": "The department store has raincoats.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/department-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "vary",
+      "word": "vary",
+      "core": true,
+      "meaning": {
+        "en": "to be different or to change",
+        "ko": "서로 다르거나 변하다"
+      },
+      "ipa": "/ˈveri/",
+      "stress": "VAR-y",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Some holidays have dates that vary.",
+          "ko": "일부 공휴일에는 날짜가 다릅니다.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "Temperatures vary from day to day.",
+          "ko": "기온은 날마다 달라집니다.",
+          "source": "original"
+        },
+        {
+          "en": "The sizes of the shells vary greatly.",
+          "ko": "조개껍데기의 크기는 매우 다양합니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Some holidays have dates that vary.",
+        "ko": "일부 공휴일에는 날짜가 다릅니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vary-context-g5.mp3",
+        "audioText": "Some holidays have dates that vary.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vary-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "prepare",
+      "word": "prepare",
+      "core": true,
+      "meaning": {
+        "en": "to make something ready for use or an event",
+        "ko": "사용하거나 어떤 일을 위해 준비하다"
+      },
+      "ipa": "/prɪˈper/",
+      "stress": "pre-PARE",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We must prepare for our trip.",
+          "ko": "우리는 여행을 준비해야 합니다.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "We prepared sandwiches for the picnic.",
+          "ko": "우리는 소풍을 위해 샌드위치를 준비했습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Study tonight to prepare for the test.",
+          "ko": "시험을 준비하려면 오늘 밤 공부하세요.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Karen will prepare the fish.",
+        "ko": "Karen이 생선을 준비할 거예요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/prepare-context-g5.mp3",
+        "audioText": "Karen will prepare the fish.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/prepare-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "flair",
+      "word": "flair",
+      "core": true,
+      "meaning": {
+        "en": "a natural talent or special ability",
+        "ko": "타고난 재능이나 특별한 능력"
+      },
+      "ipa": "/fler/",
+      "stress": "FLAIR",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do you have a flair for acting?",
+          "ko": "연기에 소질이 있으신가요?",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "Mina has a flair for drawing animals.",
+          "ko": "미나는 동물을 그리는 재능이 있습니다.",
+          "source": "original"
+        },
+        {
+          "en": "His flair for languages helped him learn quickly.",
+          "ko": "그의 언어 재능은 빠른 학습에 도움이 되었습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Robin has a flair for acting.",
+        "ko": "로빈은 연기에 재능이 있어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/flair-context-g5.mp3",
+        "audioText": "Robin has a flair for acting.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/flair-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "article",
+      "word": "article",
+      "core": true,
+      "meaning": {
+        "en": "a piece of writing in a newspaper, magazine, or website",
+        "ko": "신문, 잡지, 웹사이트에 실린 글, 기사"
+      },
+      "ipa": "/ˈɑːrtɪkəl/",
+      "stress": "AR-ti-cle",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "One news article surprised him.",
+          "ko": "한 뉴스 기사가 그를 놀라게 했습니다.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "I read an article about sea turtles.",
+          "ko": "나는 바다거북에 관한 기사를 읽었습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Her article appeared in the school newspaper.",
+          "ko": "그녀의 글이 학교 신문에 실렸습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "One news article surprised him.",
+        "ko": "한 뉴스 기사가 그를 놀라게 했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/article-context-g5.mp3",
+        "audioText": "One news article surprised him.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/article-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "armor",
+      "word": "armor",
+      "core": true,
+      "meaning": {
+        "en": "protective covering worn in battle",
+        "ko": "전투에서 몸을 보호하기 위해 입는 갑옷"
+      },
+      "ipa": "/ˈɑːrmɚ/",
+      "stress": "AR-mor",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The knight put on the armor.",
+          "ko": "기사는 갑옷을 입었습니다.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "The knight wore heavy metal armor.",
+          "ko": "그 기사는 무거운 금속 갑옷을 입었습니다.",
+          "source": "original"
+        },
+        {
+          "en": "A turtle's shell acts like armor.",
+          "ko": "거북이의 등딱지는 갑옷처럼 몸을 보호합니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The knight's armor gleamed in the sun.",
+        "ko": "기사의 갑옷이 햇빛을 받아 반짝였습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/armor-context-g5.mp3",
+        "audioText": "The knight's armor gleamed in the sun.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/armor-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "regard",
+      "word": "regard",
+      "core": true,
+      "meaning": {
+        "en": "respect or attention given to someone or something",
+        "ko": "누군가나 무언가에게 보이는 존중이나 관심"
+      },
+      "ipa": "/rɪˈɡɑːrd/",
+      "stress": "re-GARD",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I have the highest regard for her.",
+          "ko": "나는 그녀를 매우 존경합니다.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "The students have great regard for their coach.",
+          "ko": "학생들은 코치를 매우 존경합니다.",
+          "source": "original"
+        },
+        {
+          "en": "Safety rules deserve careful regard.",
+          "ko": "안전 규칙에는 세심한 주의가 필요합니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "I have the highest regard for Grace.",
+        "ko": "나는 그레이스를 가장 존경합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/regard-context-g5.mp3",
+        "audioText": "I have the highest regard for Grace.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/regard-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "area",
+      "word": "area",
+      "core": true,
+      "meaning": {
+        "en": "a particular part of a place or surface",
+        "ko": "장소나 표면의 특정한 부분, 구역"
+      },
+      "ipa": "/ˈeriə/",
+      "stress": "AIR-e-a",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "One area of the garden is for herbs.",
+          "ko": "정원의 한 공간은 허브를 위한 공간입니다.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "This area is reserved for bicycles.",
+          "ko": "이 구역은 자전거를 위해 마련되었습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Find the area of the rectangle.",
+          "ko": "직사각형의 넓이를 구하세요.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "One area of the garden is for herbs.",
+        "ko": "정원의 한 공간은 허브를 위한 공간입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/area-context-g5.mp3",
+        "audioText": "One area of the garden is for herbs.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/area-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "carve",
+      "word": "carve",
+      "core": true,
+      "meaning": {
+        "en": "to cut a shape or design into a hard material",
+        "ko": "단단한 재료를 깎아 모양이나 무늬를 만들다"
+      },
+      "ipa": "/kɑːrv/",
+      "stress": "CARVE",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I got to carve the turkey this year.",
+          "ko": "올해는 제가 칠면조를 썰어야 해요.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "She carved a bird from a block of wood.",
+          "ko": "그녀는 나무토막을 깎아 새를 만들었습니다.",
+          "source": "original"
+        },
+        {
+          "en": "We carved faces into the pumpkins.",
+          "ko": "우리는 호박에 얼굴 모양을 새겼습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Who will carve the turkey at supper?",
+        "ko": "저녁 식사 때 누가 칠면조를 조각할 것인가?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/carve-context-g5.mp3",
+        "audioText": "Who will carve the turkey at supper?",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/carve-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "despair",
+      "word": "despair",
+      "core": true,
+      "meaning": {
+        "en": "the complete loss of hope",
+        "ko": "희망을 완전히 잃은 상태, 절망"
+      },
+      "ipa": "/dɪˈsper/",
+      "stress": "de-SPAIR",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do not despair about the lost cat.",
+          "ko": "잃어버린 고양이 때문에 절망하지 마세요.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "Do not give in to despair after one mistake.",
+          "ko": "한 번 실수했다고 절망에 빠지지 마세요.",
+          "source": "original"
+        },
+        {
+          "en": "The lost hikers felt despair before help arrived.",
+          "ko": "길을 잃은 등산객들은 구조대가 오기 전에 절망감을 느꼈습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Do not despair about the lost cat.",
+        "ko": "잃어버린 고양이 때문에 절망하지 마세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/despair-context-g5.mp3",
+        "audioText": "Do not despair about the lost cat.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/despair-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "flare",
+      "word": "flare",
+      "core": true,
+      "meaning": {
+        "en": "a sudden bright flame or burst of light",
+        "ko": "갑자기 밝게 타오르는 불꽃이나 빛"
+      },
+      "ipa": "/fler/",
+      "stress": "FLARE",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The hiker carried a flare.",
+          "ko": "등산객은 조명탄을 들고 다녔습니다.",
+          "source": "textbook",
+          "sourcePage": 60
+        },
+        {
+          "en": "The sailor fired a flare for help.",
+          "ko": "선원은 도움을 요청하려고 신호탄을 쏘았습니다.",
+          "source": "original"
+        },
+        {
+          "en": "A solar flare released a burst of energy.",
+          "ko": "태양 플레어가 에너지를 폭발적으로 방출했습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The hiker carried a flare.",
+        "ko": "등산객은 조명탄을 들고 다녔습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/flare-context-g5.mp3",
+        "audioText": "The hiker carried a flare.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/flare-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "cart",
+      "word": "cart",
+      "core": false,
+      "meaning": {
+        "en": "a small vehicle used to carry goods",
+        "ko": "물건을 나르는 작은 수레"
+      },
+      "ipa": "/kɑːrt/",
+      "stress": "CART",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The donkey pulled a cart.",
+          "ko": "당나귀는 수레를 끌었습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "We pushed the grocery cart down the aisle.",
+          "ko": "우리는 식료품 수레를 통로로 밀었습니다.",
+          "source": "original"
+        },
+        {
+          "en": "The farmer loaded apples onto the cart.",
+          "ko": "농부는 수레에 사과를 실었습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The donkey pulled a cart.",
+        "ko": "당나귀는 수레를 끌었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cart-context-g5.mp3",
+        "audioText": "The donkey pulled a cart.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cart-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "compare",
+      "word": "compare",
+      "core": false,
+      "meaning": {
+        "en": "to examine how two or more things are alike or different",
+        "ko": "둘 이상의 공통점과 차이점을 살펴보다, 비교하다"
+      },
+      "ipa": "/kəmˈper/",
+      "stress": "com-PARE",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do not compare yourself to that expert.",
+          "ko": "그 전문가와 자신을 비교하지 마세요.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Compare the two maps and find three differences.",
+          "ko": "두 지도를 비교하여 차이점 세 가지를 찾으세요.",
+          "source": "original"
+        },
+        {
+          "en": "We compared prices before buying the bike.",
+          "ko": "우리는 자전거를 사기 전에 가격을 비교했습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Do not compare yourself to that expert.",
+        "ko": "그 전문가와 자신을 비교하지 마세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/compare-context-g5.mp3",
+        "audioText": "Do not compare yourself to that expert.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/compare-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "march",
+      "word": "march",
+      "core": false,
+      "meaning": {
+        "en": "to walk with regular, firm steps",
+        "ko": "규칙적이고 힘찬 걸음으로 행진하다"
+      },
+      "ipa": "/mɑːrtʃ/",
+      "stress": "MARCH",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "People in the parade march on the street.",
+          "ko": "퍼레이드에 참가한 사람들이 거리를 행진하고 있습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "The band marched down the main street.",
+          "ko": "악대는 큰길을 따라 행진했습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Ants marched in a line toward the crumbs.",
+          "ko": "개미들이 부스러기를 향해 줄지어 갔습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "People in the parade march on the street.",
+        "ko": "퍼레이드에 참가한 사람들이 거리를 행진하고 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/march-context-g5.mp3",
+        "audioText": "People in the parade march on the street.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/march-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "stare",
+      "word": "stare",
+      "core": false,
+      "meaning": {
+        "en": "to look at someone or something for a long time",
+        "ko": "누군가나 무언가를 오랫동안 빤히 보다"
+      },
+      "ipa": "/ster/",
+      "stress": "STARE",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I had to stare at the unusual car.",
+          "ko": "나는 그 특이한 차를 쳐다보아야만 했다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Do not stare directly at the sun.",
+          "ko": "태양을 직접 빤히 보지 마세요.",
+          "source": "original"
+        },
+        {
+          "en": "We stared at the enormous whale.",
+          "ko": "우리는 거대한 고래를 바라보았습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "I had to stare at the unusual car.",
+        "ko": "나는 그 특이한 차를 쳐다보아야만 했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/stare-context-g5.mp3",
+        "audioText": "I had to stare at the unusual car.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/stare-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "unfair",
+      "word": "unfair",
+      "core": false,
+      "meaning": {
+        "en": "not just or not treating people equally",
+        "ko": "공정하지 않거나 사람을 동등하게 대하지 않는"
+      },
+      "ipa": "/ˌʌnˈfer/",
+      "stress": "un-FAIR",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Cheating is an unfair way to play.",
+          "ko": "부정행위는 불공평한 플레이 방식입니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "It is unfair to change the rules halfway through.",
+          "ko": "도중에 규칙을 바꾸는 것은 불공평합니다.",
+          "source": "original"
+        },
+        {
+          "en": "The unfair decision upset both teams.",
+          "ko": "불공정한 결정에 두 팀 모두 속상했습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Cheating is an unfair way to play.",
+        "ko": "부정행위는 불공평한 플레이 방식입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/unfair-context-g5.mp3",
+        "audioText": "Cheating is an unfair way to play.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/unfair-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "garbage",
+      "word": "garbage",
+      "core": false,
+      "meaning": {
+        "en": "waste material that is thrown away",
+        "ko": "버리는 폐기물, 쓰레기"
+      },
+      "ipa": "/ˈɡɑːrbɪdʒ/",
+      "stress": "GAR-bage",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The garbage truck took away our trash.",
+          "ko": "쓰레기 트럭이 우리 쓰레기를 가져갔습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Put the empty wrapper in the garbage.",
+          "ko": "빈 포장지를 쓰레기통에 넣으세요.",
+          "source": "original"
+        },
+        {
+          "en": "The truck collects our garbage every Friday.",
+          "ko": "그 트럭은 매주 금요일에 우리 집 쓰레기를 수거합니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The garbage truck took away our trash.",
+        "ko": "쓰레기 트럭이 우리 쓰레기를 가져갔습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/garbage-context-g5.mp3",
+        "audioText": "The garbage truck took away our trash.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/garbage-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "paragraph",
+      "word": "paragraph",
+      "core": false,
+      "meaning": {
+        "en": "a group of sentences about one main idea",
+        "ko": "하나의 중심 생각을 다루는 문장 묶음, 문단"
+      },
+      "ipa": "/ˈperəˌɡræf/",
+      "stress": "PAR-a-graph",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Indent a paragraph when you begin it.",
+          "ko": "단락을 시작할 때 들여쓰기합니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Begin each paragraph with a clear topic sentence.",
+          "ko": "각 문단을 분명한 주제문으로 시작하세요.",
+          "source": "original"
+        },
+        {
+          "en": "This paragraph describes the animal's habitat.",
+          "ko": "이 문단은 그 동물의 서식지를 설명합니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Indent a paragraph when you begin it.",
+        "ko": "단락을 시작할 때 들여쓰기합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/paragraph-context-g5.mp3",
+        "audioText": "Indent a paragraph when you begin it.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/paragraph-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "scarcely",
+      "word": "scarcely",
+      "core": false,
+      "meaning": {
+        "en": "only just or almost not",
+        "ko": "겨우, 거의 ~않다"
+      },
+      "ipa": "/ˈskersli/",
+      "stress": "SCARCE-ly",
+      "partOfSpeech": {
+        "en": "adverb",
+        "ko": "부사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "There was scarcely any time to talk before class.",
+          "ko": "수업 전에는 이야기할 시간이 거의 없었습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "I could scarcely hear her quiet voice.",
+          "ko": "나는 그녀의 작은 목소리를 거의 들을 수 없었습니다.",
+          "source": "original"
+        },
+        {
+          "en": "There was scarcely enough food for everyone.",
+          "ko": "모두가 먹기에 음식이 겨우 충분했습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "There was scarcely any time to talk before class.",
+        "ko": "수업 전에는 이야기할 시간이 거의 없었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/scarcely-context-g5.mp3",
+        "audioText": "There was scarcely any time to talk before class.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/scarcely-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "temporary",
+      "word": "temporary",
+      "core": false,
+      "meaning": {
+        "en": "lasting for only a limited time",
+        "ko": "제한된 시간 동안만 지속되는, 임시의"
+      },
+      "ipa": "/ˈtempəˌreri/",
+      "stress": "TEM-po-rar-y",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The permanent sign replaced the temporary one.",
+          "ko": "영구 표지판이 임시 표지판을 대체했습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "The library moved to a temporary building.",
+          "ko": "도서관은 임시 건물로 옮겼습니다.",
+          "source": "original"
+        },
+        {
+          "en": "This road closure is temporary.",
+          "ko": "이 도로 폐쇄는 임시 조치입니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The permanent sign replaced the temporary one.",
+        "ko": "영구 표지판이 임시 표지판을 대체했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/temporary-context-g5.mp3",
+        "audioText": "The permanent sign replaced the temporary one.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/temporary-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "wary",
+      "word": "wary",
+      "core": false,
+      "meaning": {
+        "en": "careful because something may be dangerous or cause trouble",
+        "ko": "위험이나 문제가 생길 수 있어 조심하는"
+      },
+      "ipa": "/ˈweri/",
+      "stress": "WAR-y",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Be wary of taking that dangerous path.",
+          "ko": "위험한 길을 택하지 않도록 조심하세요.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "The wary rabbit stayed close to its burrow.",
+          "ko": "경계하는 토끼는 굴 가까이에 머물렀습니다.",
+          "source": "original"
+        },
+        {
+          "en": "Be wary of ice on the steps.",
+          "ko": "계단의 얼음을 조심하세요.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Be wary of taking that dangerous path.",
+        "ko": "위험한 길을 택하지 않도록 조심하세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/wary-context-g5.mp3",
+        "audioText": "Be wary of taking that dangerous path.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/wary-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "aquarium",
+      "word": "aquarium",
+      "core": false,
+      "meaning": {
+        "en": "a tank or building where aquatic animals and plants are kept",
+        "ko": "수중 동식물을 기르는 수조 또는 수족관"
+      },
+      "ipa": "/əˈkweriəm/",
+      "stress": "a-QUAR-i-um",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "There were many fish in the aquarium.",
+          "ko": "수족관에는 많은 물고기가 있었습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Colorful fish swam around the aquarium.",
+          "ko": "화려한 물고기들이 수조 안을 헤엄쳤습니다.",
+          "source": "original"
+        },
+        {
+          "en": "We watched the seals at the city aquarium.",
+          "ko": "우리는 시립 수족관에서 물개를 보았습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "There were many fish in the aquarium.",
+        "ko": "수족관에는 많은 물고기가 있었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/aquarium-context-g5.mp3",
+        "audioText": "There were many fish in the aquarium.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/aquarium-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "harmonica",
+      "word": "harmonica",
+      "core": false,
+      "meaning": {
+        "en": "a small musical instrument played by blowing through holes",
+        "ko": "구멍으로 바람을 불어 연주하는 작은 악기, 하모니카"
+      },
+      "ipa": "/hɑːrˈmɑːnɪkə/",
+      "stress": "har-MON-i-ca",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The girl blew on her harmonica.",
+          "ko": "그 소녀는 하모니카를 불었다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Leo played a tune on his harmonica.",
+          "ko": "레오는 하모니카로 곡을 연주했습니다.",
+          "source": "original"
+        },
+        {
+          "en": "The harmonica fits easily in a pocket.",
+          "ko": "하모니카는 주머니에 쉽게 들어갑니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The girl blew on her harmonica.",
+        "ko": "그 소녀는 하모니카를 불었다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/harmonica-context-g5.mp3",
+        "audioText": "The girl blew on her harmonica.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/harmonica-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "solitaire",
+      "word": "solitaire",
+      "core": false,
+      "meaning": {
+        "en": "a card game played by one person",
+        "ko": "혼자 하는 카드놀이, 솔리테어"
+      },
+      "ipa": "/ˌsɑːləˈter/",
+      "stress": "sol-i-TAIRE",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Solitaire is a fun card game.",
+          "ko": "솔리테어는 재미있는 카드 게임입니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "Grandpa played solitaire at the kitchen table.",
+          "ko": "할아버지는 식탁에서 혼자 카드놀이를 했습니다.",
+          "source": "original"
+        },
+        {
+          "en": "A game of solitaire can be played alone.",
+          "ko": "솔리테어는 혼자 할 수 있는 게임입니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "Solitaire is a fun card game.",
+        "ko": "솔리테어는 재미있는 카드 게임입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/solitaire-context-g5.mp3",
+        "audioText": "Solitaire is a fun card game.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/solitaire-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "pharmacy",
+      "word": "pharmacy",
+      "core": false,
+      "meaning": {
+        "en": "a store where medicines are prepared and sold",
+        "ko": "약을 조제하고 판매하는 곳, 약국"
+      },
+      "ipa": "/ˈfɑːrməsi/",
+      "stress": "PHAR-ma-cy",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The mother picked up medicine at the pharmacy.",
+          "ko": "어머니는 약국에서 약을 사오셨습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "We picked up the medicine at the pharmacy.",
+          "ko": "우리는 약국에서 약을 찾아왔습니다.",
+          "source": "original"
+        },
+        {
+          "en": "The pharmacy closes at nine o'clock.",
+          "ko": "그 약국은 9시에 문을 닫습니다.",
+          "source": "original"
+        }
+      ],
+      "publisherSentence": {
+        "en": "The mother picked up medicine at the pharmacy.",
+        "ko": "어머니는 약국에서 약을 사오셨습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pharmacy-context-g5.mp3",
+        "audioText": "The mother picked up medicine at the pharmacy.",
+        "source": "publisher-online"
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pharmacy-g5.mp3",
+        "source": "Publisher URL audit; listening quality not audited",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u11r2"
+      }
+    },
+    {
+      "id": "carton",
+      "word": "carton",
+      "core": false,
+      "meaning": {
+        "en": "a light box or container made of cardboard",
+        "ko": "판지로 만든 가벼운 상자나 용기, 종이 상자"
+      },
+      "ipa": "/ˈkɑːrtən/",
+      "stress": "CAR-ton",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A carton of milk sat on the counter.",
+          "ko": "우유 한 팩이 조리대 위에 놓여 있었습니다.",
+          "source": "original"
+        },
+        {
+          "en": "We opened a carton of milk at breakfast.",
+          "ko": "우리는 아침 식사 때 우유 한 팩을 열었습니다.",
+          "source": "original"
+        },
+        {
+          "en": "The books arrived in a sturdy carton.",
+          "ko": "책들이 튼튼한 판지 상자에 담겨 왔습니다.",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "id": "carnival",
+      "word": "carnival",
+      "core": false,
+      "meaning": {
+        "en": "a public celebration with rides, games, and entertainment",
+        "ko": "놀이기구, 게임, 공연이 있는 대중 축제, 카니발"
+      },
+      "ipa": "/ˈkɑːrnəvəl/",
+      "stress": "CAR-ni-val",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The town carnival opens on Friday.",
+          "ko": "마을 축제가 금요일에 시작합니다.",
+          "source": "original"
+        },
+        {
+          "en": "The school carnival had games and music.",
+          "ko": "학교 축제에는 게임과 음악이 있었습니다.",
+          "source": "original"
+        },
+        {
+          "en": "We rode the Ferris wheel at the carnival.",
+          "ko": "우리는 카니발에서 대관람차를 탔습니다.",
+          "source": "original"
+        }
+      ]
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "id": "pattern",
+      "title": {
+        "en": "r-Controlled Vowels /air/ and /ar/",
+        "ko": "r의 영향을 받는 모음 /air/와 /ar/"
+      },
+      "body": {
+        "en": "Compare /air/ written ar, are, or air with /ar/ usually written ar.",
+        "ko": "/air/의 ar, are, air 표기와 /ar/의 ar 표기를 비교합니다."
+      }
+    },
+    {
+      "id": "listen-spell",
+      "title": {
+        "en": "Listen, notice, spell",
+        "ko": "듣고, 찾고, 철자 쓰기"
+      },
+      "body": {
+        "en": "Listen to the whole word, notice the highlighted spelling, and then say every letter.",
+        "ko": "단어 전체를 듣고 강조된 철자를 찾은 뒤, 모든 철자를 말합니다."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "extend-practice-1",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write the word with ar that means ‘get ready.’",
+        "ko": "‘준비하다’라는 뜻의 ar 단어를 쓰세요."
+      },
+      "hint": {
+        "en": "It begins with pre-.",
+        "ko": "pre-로 시작합니다."
+      },
+      "answers": [
+        "prepare"
+      ],
+      "sourcePage": 64
+    },
+    {
+      "id": "extend-practice-2",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write the word with ar that means ‘forgive.’",
+        "ko": "‘용서하다’라는 뜻의 ar 단어를 쓰세요."
+      },
+      "hint": {
+        "en": "It begins with p.",
+        "ko": "p로 시작합니다."
+      },
+      "answers": [
+        "pardon"
+      ],
+      "sourcePage": 64
+    },
+    {
+      "id": "extend-practice-3",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write the word with are that means ‘blaze.’",
+        "ko": "‘불꽃’이라는 뜻의 are 단어를 쓰세요."
+      },
+      "hint": {
+        "en": "It has five letters.",
+        "ko": "다섯 글자입니다."
+      },
+      "answers": [
+        "flare"
+      ],
+      "sourcePage": 64
+    },
+    {
+      "id": "extend-practice-4",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write the word with ar that means ‘move forcefully.’",
+        "ko": "‘거칠게 밀고 들어가다’라는 뜻의 ar 단어를 쓰세요."
+      },
+      "hint": {
+        "en": "It begins with b.",
+        "ko": "b로 시작합니다."
+      },
+      "answers": [
+        "barge"
+      ],
+      "sourcePage": 64
+    },
+    {
+      "id": "extend-practice-5",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write the word with ar that means ‘cut.’",
+        "ko": "‘자르다’라는 뜻의 ar 단어를 쓰세요."
+      },
+      "hint": {
+        "en": "It ends with silent e.",
+        "ko": "묵음 e로 끝납니다."
+      },
+      "answers": [
+        "carve"
+      ],
+      "sourcePage": 64
+    },
+    {
+      "id": "extend-practice-6",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write the word that means ‘tough metal covering.’",
+        "ko": "‘단단한 금속 보호구’라는 뜻의 단어를 쓰세요."
+      },
+      "hint": {
+        "en": "A knight wears it.",
+        "ko": "기사가 착용합니다."
+      },
+      "answers": [
+        "armor"
+      ],
+      "sourcePage": 64
+    },
+    {
+      "id": "extend-practice-7",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write the word with air that means ‘talent.’",
+        "ko": "‘재능’이라는 뜻의 air 단어를 쓰세요."
+      },
+      "hint": {
+        "en": "It begins with fl-.",
+        "ko": "fl-로 시작합니다."
+      },
+      "answers": [
+        "flair"
+      ],
+      "sourcePage": 64
+    },
+    {
+      "id": "extend-practice-8",
+      "kind": "short-answer",
+      "section": {
+        "en": "Source-based word practice",
+        "ko": "교과서 기반 단어 연습"
+      },
+      "prompt": {
+        "en": "Write the word with are that means ‘match up to.’",
+        "ko": "‘~에 필적하다’라는 뜻의 are 단어를 쓰세요."
+      },
+      "hint": {
+        "en": "It begins with com-.",
+        "ko": "com-으로 시작합니다."
+      },
+      "answers": [
+        "compare"
+      ],
+      "sourcePage": 64
+    }
+  ],
+  "presentation": {
+    "hero": {
+      "title": {
+        "en": "r-Controlled Vowels /air/ and /ar/",
+        "ko": "r의 영향을 받는 모음 /air/와 /ar/"
+      },
+      "intro": {
+        "en": "Compare /air/ written ar, are, or air with /ar/ usually written ar.",
+        "ko": "/air/의 ar, are, air 표기와 /ar/의 ar 표기를 비교합니다."
+      }
+    }
+  }
+}

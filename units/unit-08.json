@@ -1,0 +1,3515 @@
+{
+  "id": "unit-08",
+  "number": 8,
+  "title": {
+    "en": "Unit 8 Word Study",
+    "ko": "8단원 단어 학습"
+  },
+  "topic": {
+    "en": "Final Schwa with L",
+    "ko": "끝소리 슈와와 l"
+  },
+  "overview": {
+    "en": "Listen for the weak final /əl/ sound. It can be spelled al, el, il, or le. In many words, l carries the final syllable.",
+    "ko": "약한 끝소리 /əl/을 들어 보세요. 이 소리는 al, el, il, le로 쓸 수 있습니다. 많은 단어에서는 l이 마지막 음절의 중심이 됩니다."
+  },
+  "sourcePages": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u8r2",
+    "status": "verified-2026-11-17",
+    "checkedAt": "2026-11-17",
+    "title": "Grade 5 Unit 8 — Final Schwa with L",
+    "audioSource": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/",
+    "note": {
+      "en": "The current PDF lists tunnel. Publisher recordings use their own visible transcript when it differs from a textbook sentence. HTTP availability does not establish listening quality.",
+      "ko": "현재 PDF에는 tunnel이 나옵니다. 출판사 음원이 교과서 문장과 다르면 음원의 원문을 따로 표시합니다. HTTP 응답 확인은 청취 품질 검수가 아닙니다."
+    }
+  },
+  "spellingGroups": [
+    {
+      "id": "al",
+      "ending": "al",
+      "label": {
+        "en": "Final /əl/ spelled al",
+        "ko": "끝소리 /əl/을 al로 쓰는 단어"
+      },
+      "wordIds": [
+        "final",
+        "normal",
+        "festival",
+        "rural",
+        "loyal",
+        "general",
+        "royal",
+        "rational",
+        "arrival",
+        "additional"
+      ]
+    },
+    {
+      "id": "el",
+      "ending": "el",
+      "label": {
+        "en": "Final /əl/ spelled el",
+        "ko": "끝소리 /əl/을 el로 쓰는 단어"
+      },
+      "wordIds": [
+        "angel",
+        "panel",
+        "marvel",
+        "parcel",
+        "counsel",
+        "vowel",
+        "cancel",
+        "label",
+        "tunnel",
+        "mussel"
+      ]
+    },
+    {
+      "id": "il",
+      "ending": "il",
+      "label": {
+        "en": "Final /əl/ spelled il",
+        "ko": "끝소리 /əl/을 il로 쓰는 단어"
+      },
+      "wordIds": [
+        "council",
+        "pupil",
+        "evil",
+        "fossil",
+        "civil",
+        "stencil"
+      ]
+    },
+    {
+      "id": "le",
+      "ending": "le",
+      "label": {
+        "en": "Final /əl/ spelled le",
+        "ko": "끝소리 /əl/을 le로 쓰는 단어"
+      },
+      "wordIds": [
+        "humble",
+        "angle",
+        "syllable",
+        "scramble",
+        "battle",
+        "eagle",
+        "jungle",
+        "favorable",
+        "possible",
+        "freckle"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "humble",
+      "word": "humble",
+      "core": true,
+      "ending": "le",
+      "meaning": {
+        "en": "not proud or boastful",
+        "ko": "자랑하지 않고 겸손한"
+      },
+      "ipa": "/ˈhʌmbəl/",
+      "stress": "HUM-ble",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "familyId": "ending-le",
+      "examples": [
+        {
+          "en": "A humble person does not brag.",
+          "ko": "겸손한 사람은 자랑하지 않는다.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/humble-context-g5.mp3",
+          "audioText": "A humble person does not brag."
+        },
+        {
+          "en": "She stayed humble after winning.",
+          "ko": "그녀는 우승한 뒤에도 겸손했다.",
+          "source": "original"
+        },
+        {
+          "en": "His humble answer showed respect.",
+          "ko": "그의 겸손한 대답은 존중을 보여 주었다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/humble-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "A humble person does not brag.",
+        "ko": "겸손한 사람은 자랑하지 않는다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/humble-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "A humble person does not brag."
+      }
+    },
+    {
+      "id": "angel",
+      "word": "angel",
+      "core": true,
+      "ending": "el",
+      "meaning": {
+        "en": "a spiritual being or a very kind person",
+        "ko": "천사 또는 매우 친절한 사람"
+      },
+      "ipa": "/ˈeɪndʒəl/",
+      "stress": "AN-gel",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-el",
+      "examples": [
+        {
+          "en": "That baby is such an angel.",
+          "ko": "그 아기는 정말 천사 같다.",
+          "source": "textbook",
+          "sourcePage": 42
+        },
+        {
+          "en": "The painting shows an angel with wings.",
+          "ko": "그 그림에는 날개 달린 천사가 나온다.",
+          "source": "original"
+        },
+        {
+          "en": "Grandma called the helpful child an angel.",
+          "ko": "할머니는 도움을 준 아이를 천사라고 불렀다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/angel-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "Marcie played an angel in the show.",
+        "ko": "Marcie는 공연에서 천사 역할을 맡았습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/angel-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "Marcie played an angel in the show."
+      }
+    },
+    {
+      "id": "council",
+      "word": "council",
+      "core": true,
+      "ending": "il",
+      "meaning": {
+        "en": "a group that meets to make decisions",
+        "ko": "결정을 내리기 위해 모이는 협의회"
+      },
+      "ipa": "/ˈkaʊnsəl/",
+      "stress": "COUN-cil",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-il",
+      "examples": [
+        {
+          "en": "The council planned a town park.",
+          "ko": "협의회는 마을 공원을 계획했다.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/council-context-g5.mp3",
+          "audioText": "The council planned a town park."
+        },
+        {
+          "en": "The student council met after school.",
+          "ko": "학생회는 방과 후에 모였다.",
+          "source": "original"
+        },
+        {
+          "en": "The city council approved the library.",
+          "ko": "시의회는 도서관을 승인했다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/council-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "The council planned a town park.",
+        "ko": "협의회는 마을 공원을 계획했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/council-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "The council planned a town park."
+      }
+    },
+    {
+      "id": "pupil",
+      "word": "pupil",
+      "core": true,
+      "ending": "il",
+      "meaning": {
+        "en": "a student, or the dark center of the eye",
+        "ko": "학생 또는 눈의 검은 중심인 동공"
+      },
+      "ipa": "/ˈpjuːpəl/",
+      "stress": "PU-pil",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-il",
+      "examples": [
+        {
+          "en": "A new pupil joined our class.",
+          "ko": "새 학생이 우리 반에 들어왔다.",
+          "source": "textbook",
+          "sourcePage": 42
+        },
+        {
+          "en": "Each pupil opened a science book.",
+          "ko": "학생마다 과학책을 펼쳤다.",
+          "source": "original"
+        },
+        {
+          "en": "The pupil grows larger in dim light.",
+          "ko": "어두운 곳에서는 동공이 더 커진다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pupil-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "The new pupil likes art class.",
+        "ko": "새 학생은 미술 수업을 좋아합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pupil-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "The new pupil likes art class."
+      }
+    },
+    {
+      "id": "final",
+      "word": "final",
+      "core": true,
+      "ending": "al",
+      "meaning": {
+        "en": "last; coming at the end",
+        "ko": "마지막의, 최종의"
+      },
+      "ipa": "/ˈfaɪnəl/",
+      "stress": "FI-nal",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "familyId": "ending-al",
+      "examples": [
+        {
+          "en": "The final batter hit a home run.",
+          "ko": "마지막 타자가 홈런을 쳤다.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/final-context-g5.mp3",
+          "audioText": "The final batter hit a home run."
+        },
+        {
+          "en": "This is the final question.",
+          "ko": "이것은 마지막 문제다.",
+          "source": "original"
+        },
+        {
+          "en": "We made a final check before leaving.",
+          "ko": "우리는 떠나기 전에 마지막으로 확인했다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/final-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "The final batter hit a home run.",
+        "ko": "마지막 타자가 홈런을 쳤다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/final-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "The final batter hit a home run."
+      }
+    },
+    {
+      "id": "normal",
+      "word": "normal",
+      "core": true,
+      "ending": "al",
+      "meaning": {
+        "en": "usual or expected",
+        "ko": "보통의, 정상적인"
+      },
+      "ipa": "/ˈnɔːrməl/",
+      "stress": "NOR-mal",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "familyId": "ending-al",
+      "examples": [
+        {
+          "en": "A normal school day lasts six hours.",
+          "ko": "보통의 학교 수업일은 여섯 시간이다.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/normal-context-g5.mp3",
+          "audioText": "A normal school day lasts six hours."
+        },
+        {
+          "en": "Her temperature returned to normal.",
+          "ko": "그녀의 체온은 정상으로 돌아왔다.",
+          "source": "original"
+        },
+        {
+          "en": "It is normal to make mistakes while learning.",
+          "ko": "배울 때 실수하는 것은 정상이다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/normal-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "A normal school day lasts six hours.",
+        "ko": "보통의 학교 수업일은 여섯 시간이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/normal-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "A normal school day lasts six hours."
+      }
+    },
+    {
+      "id": "angle",
+      "word": "angle",
+      "core": true,
+      "ending": "le",
+      "meaning": {
+        "en": "the space between two lines that meet",
+        "ko": "두 선이 만나 이루는 각"
+      },
+      "ipa": "/ˈæŋɡəl/",
+      "stress": "AN-gle",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-le",
+      "examples": [
+        {
+          "en": "An angle of thirty degrees is acute.",
+          "ko": "30도 각은 예각이다.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/angle-context-g5.mp3",
+          "audioText": "An angle of thirty degrees is acute."
+        },
+        {
+          "en": "Two walls meet at a right angle.",
+          "ko": "두 벽은 직각으로 만난다.",
+          "source": "original"
+        },
+        {
+          "en": "Draw an angle with a ruler.",
+          "ko": "자로 각을 그리세요.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/angle-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "An angle of thirty degrees is acute.",
+        "ko": "30도 각은 예각이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/angle-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "An angle of thirty degrees is acute."
+      }
+    },
+    {
+      "id": "syllable",
+      "word": "syllable",
+      "core": true,
+      "ending": "le",
+      "meaning": {
+        "en": "a spoken part of a word with one vowel sound",
+        "ko": "한 모음 소리를 중심으로 한 음절"
+      },
+      "ipa": "/ˈsɪləbəl/",
+      "stress": "SYL-la-ble",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-le",
+      "examples": [
+        {
+          "en": "Pronounce each syllable clearly.",
+          "ko": "각 음절을 또렷하게 발음하세요.",
+          "source": "textbook",
+          "sourcePage": 42
+        },
+        {
+          "en": "Humble has two syllables.",
+          "ko": "humble은 두 음절 단어다.",
+          "source": "original"
+        },
+        {
+          "en": "Clap once for each syllable.",
+          "ko": "음절마다 손뼉을 한 번 치세요.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/syllable-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "Mark pronounced each syllable.",
+        "ko": "Mark는 각 음절을 발음했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/syllable-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "Mark pronounced each syllable."
+      }
+    },
+    {
+      "id": "festival",
+      "word": "festival",
+      "core": true,
+      "ending": "al",
+      "meaning": {
+        "en": "a special celebration or public event",
+        "ko": "특별한 축하 행사나 축제"
+      },
+      "ipa": "/ˈfɛstəvəl/",
+      "stress": "FES-ti-val",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-al",
+      "examples": [
+        {
+          "en": "Mardi Gras is a huge festival.",
+          "ko": "마디 그라는 큰 축제다.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/festival-context-g5.mp3",
+          "audioText": "Mardi Gras is a huge festival."
+        },
+        {
+          "en": "Our town holds a music festival.",
+          "ko": "우리 마을은 음악 축제를 연다.",
+          "source": "original"
+        },
+        {
+          "en": "We saw colorful lights at the festival.",
+          "ko": "우리는 축제에서 화려한 불빛을 보았다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/festival-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "Mardi Gras is a huge festival.",
+        "ko": "마디 그라는 큰 축제다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/festival-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "Mardi Gras is a huge festival."
+      }
+    },
+    {
+      "id": "panel",
+      "word": "panel",
+      "core": true,
+      "ending": "el",
+      "meaning": {
+        "en": "a flat piece of material, or a group of experts",
+        "ko": "평평한 판 또는 전문가 집단"
+      },
+      "ipa": "/ˈpænəl/",
+      "stress": "PAN-el",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-el",
+      "examples": [
+        {
+          "en": "The panel is made of oak.",
+          "ko": "그 판은 참나무로 만들어졌다.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/panel-context-g5.mp3",
+          "audioText": "The panel is made of oak."
+        },
+        {
+          "en": "A panel of judges chose the winner.",
+          "ko": "심사위원단이 우승자를 골랐다.",
+          "source": "original"
+        },
+        {
+          "en": "Dad replaced the wall panel.",
+          "ko": "아빠는 벽 판을 교체했다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/panel-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "The panel is made of oak.",
+        "ko": "그 판은 참나무로 만들어졌다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/panel-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "The panel is made of oak."
+      }
+    },
+    {
+      "id": "evil",
+      "word": "evil",
+      "core": true,
+      "ending": "il",
+      "meaning": {
+        "en": "very bad or harmful",
+        "ko": "매우 나쁘거나 해로운"
+      },
+      "ipa": "/ˈiːvəl/",
+      "stress": "E-vil",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "familyId": "ending-il",
+      "examples": [
+        {
+          "en": "An evil king took all their land.",
+          "ko": "사악한 왕이 그들의 땅을 모두 빼앗았다.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/evil-context-g5.mp3",
+          "audioText": "An evil king took all their land."
+        },
+        {
+          "en": "The hero stopped the evil plan.",
+          "ko": "영웅은 사악한 계획을 막았다.",
+          "source": "original"
+        },
+        {
+          "en": "The tale warns us about evil choices.",
+          "ko": "그 이야기는 나쁜 선택을 경고한다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/evil-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "An evil king took all their land.",
+        "ko": "사악한 왕이 그들의 땅을 모두 빼앗았다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/evil-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "An evil king took all their land."
+      }
+    },
+    {
+      "id": "rural",
+      "word": "rural",
+      "core": true,
+      "ending": "al",
+      "meaning": {
+        "en": "related to the countryside",
+        "ko": "시골의, 농촌의"
+      },
+      "ipa": "/ˈrʊrəl/",
+      "stress": "RUR-al",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "familyId": "ending-al",
+      "examples": [
+        {
+          "en": "On the rural road, we saw sheep.",
+          "ko": "시골길에서 우리는 양을 보았다.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/rural-context-g5.mp3",
+          "audioText": "On the rural road, we saw sheep."
+        },
+        {
+          "en": "The bus serves several rural towns.",
+          "ko": "그 버스는 여러 시골 마을을 다닌다.",
+          "source": "original"
+        },
+        {
+          "en": "My uncle lives in a rural area.",
+          "ko": "삼촌은 농촌 지역에 산다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/rural-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "On the rural road, we saw sheep.",
+        "ko": "시골길에서 우리는 양을 보았다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/rural-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "On the rural road, we saw sheep."
+      }
+    },
+    {
+      "id": "fossil",
+      "word": "fossil",
+      "core": true,
+      "ending": "il",
+      "meaning": {
+        "en": "preserved remains or traces of ancient life",
+        "ko": "아주 오래된 생물의 흔적이나 유해, 화석"
+      },
+      "ipa": "/ˈfɑːsəl/",
+      "stress": "FOS-sil",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-il",
+      "examples": [
+        {
+          "en": "The fossil had the shape of a bone.",
+          "ko": "그 화석은 뼈 모양이었다.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/fossil-context-g5.mp3",
+          "audioText": "The fossil had the shape of a bone."
+        },
+        {
+          "en": "We found a leaf fossil in the rock.",
+          "ko": "우리는 바위에서 잎 화석을 발견했다.",
+          "source": "original"
+        },
+        {
+          "en": "A fossil teaches us about ancient life.",
+          "ko": "화석은 고대 생물을 알려 준다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/fossil-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "The fossil had the shape of a bone.",
+        "ko": "그 화석은 뼈 모양이었다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/fossil-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "The fossil had the shape of a bone."
+      }
+    },
+    {
+      "id": "scramble",
+      "word": "scramble",
+      "core": true,
+      "ending": "le",
+      "meaning": {
+        "en": "to mix quickly, or to climb with hands and feet",
+        "ko": "빠르게 뒤섞다 또는 손발로 기어오르다"
+      },
+      "ipa": "/ˈskræmbəl/",
+      "stress": "SCRAM-ble",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "familyId": "ending-le",
+      "examples": [
+        {
+          "en": "Please scramble my eggs for me.",
+          "ko": "제 달걀을 스크램블로 만들어 주세요.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/scramble-context-g5.mp3",
+          "audioText": "Please scramble my eggs for me."
+        },
+        {
+          "en": "The hikers scramble over the rocks.",
+          "ko": "등산객들은 바위를 기어오른다.",
+          "source": "original"
+        },
+        {
+          "en": "Scramble the letters to make a word.",
+          "ko": "글자를 섞어 단어를 만드세요.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/scramble-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "Please scramble my eggs for me.",
+        "ko": "제 달걀을 스크램블로 만들어 주세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/scramble-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "Please scramble my eggs for me."
+      }
+    },
+    {
+      "id": "marvel",
+      "word": "marvel",
+      "core": true,
+      "ending": "el",
+      "meaning": {
+        "en": "something that causes wonder",
+        "ko": "놀라움을 주는 것, 경이"
+      },
+      "ipa": "/ˈmɑːrvəl/",
+      "stress": "MAR-vel",
+      "partOfSpeech": {
+        "en": "noun or verb",
+        "ko": "명사 또는 동사"
+      },
+      "familyId": "ending-el",
+      "examples": [
+        {
+          "en": "A thousand-year-old tree is a marvel.",
+          "ko": "천 년 된 나무는 경이로운 존재다.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/marvel-context-g5.mp3",
+          "audioText": "A thousand-year-old tree is a marvel."
+        },
+        {
+          "en": "The bridge is a marvel of engineering.",
+          "ko": "그 다리는 공학의 경이다.",
+          "source": "original"
+        },
+        {
+          "en": "We marvel at the bright stars.",
+          "ko": "우리는 밝은 별을 보며 감탄한다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/marvel-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "A thousand-year-old tree is a marvel.",
+        "ko": "천 년 된 나무는 경이로운 존재다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/marvel-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "A thousand-year-old tree is a marvel."
+      }
+    },
+    {
+      "id": "loyal",
+      "word": "loyal",
+      "core": true,
+      "ending": "al",
+      "meaning": {
+        "en": "faithful to a person, group, or idea",
+        "ko": "사람이나 집단, 생각에 충실한"
+      },
+      "ipa": "/ˈlɔɪəl/",
+      "stress": "LOY-al",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "familyId": "ending-al",
+      "examples": [
+        {
+          "en": "A German shepherd is a loyal pet.",
+          "ko": "저먼 셰퍼드는 충성스러운 반려동물이다.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/loyal-context-g5.mp3",
+          "audioText": "A German shepherd is a loyal pet."
+        },
+        {
+          "en": "The loyal friend kept her promise.",
+          "ko": "충실한 친구는 약속을 지켰다.",
+          "source": "original"
+        },
+        {
+          "en": "The fans remained loyal to their team.",
+          "ko": "팬들은 자기 팀을 계속 응원했다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/loyal-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "A German shepherd is a loyal pet.",
+        "ko": "저먼 셰퍼드는 충성스러운 반려동물이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/loyal-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "A German shepherd is a loyal pet."
+      }
+    },
+    {
+      "id": "general",
+      "word": "general",
+      "core": true,
+      "ending": "al",
+      "meaning": {
+        "en": "an army officer; broad rather than specific",
+        "ko": "군대의 장군 또는 구체적이지 않고 전반적인"
+      },
+      "ipa": "/ˈdʒɛnərəl/",
+      "stress": "GEN-er-al",
+      "partOfSpeech": {
+        "en": "noun or adjective",
+        "ko": "명사 또는 형용사"
+      },
+      "familyId": "ending-al",
+      "examples": [
+        {
+          "en": "The general idea seemed reasonable.",
+          "ko": "전반적인 생각은 타당해 보였다.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/general-context-g5.mp3",
+          "audioText": "The general idea seemed reasonable."
+        },
+        {
+          "en": "The general led the army.",
+          "ko": "장군이 군대를 이끌었다.",
+          "source": "original"
+        },
+        {
+          "en": "Give me a general description first.",
+          "ko": "먼저 전반적인 설명을 해 주세요.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/general-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "The general idea seemed reasonable.",
+        "ko": "전반적인 생각은 타당해 보였다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/general-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "The general idea seemed reasonable."
+      }
+    },
+    {
+      "id": "parcel",
+      "word": "parcel",
+      "core": true,
+      "ending": "el",
+      "meaning": {
+        "en": "a package wrapped for delivery",
+        "ko": "배달하려고 포장한 소포"
+      },
+      "ipa": "/ˈpɑːrsəl/",
+      "stress": "PAR-cel",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-el",
+      "examples": [
+        {
+          "en": "A lumpy parcel sat on the table.",
+          "ko": "울퉁불퉁한 소포가 탁자 위에 놓여 있었다.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/parcel-context-g5.mp3",
+          "audioText": "A lumpy parcel sat on the table."
+        },
+        {
+          "en": "The mail carrier delivered a parcel.",
+          "ko": "우편 배달원이 소포를 배달했다.",
+          "source": "original"
+        },
+        {
+          "en": "Write the address on the parcel.",
+          "ko": "소포에 주소를 쓰세요.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/parcel-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "A lumpy parcel sat on the table.",
+        "ko": "울퉁불퉁한 소포가 탁자 위에 놓여 있었다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/parcel-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "A lumpy parcel sat on the table."
+      }
+    },
+    {
+      "id": "civil",
+      "word": "civil",
+      "core": true,
+      "ending": "il",
+      "meaning": {
+        "en": "polite; related to citizens and their rights",
+        "ko": "예의 바른 또는 시민의 권리에 관한"
+      },
+      "ipa": "/ˈsɪvəl/",
+      "stress": "CIV-il",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "familyId": "ending-il",
+      "examples": [
+        {
+          "en": "In a civil debate, no one yells.",
+          "ko": "예의 바른 토론에서는 아무도 소리치지 않는다.",
+          "source": "textbook",
+          "sourcePage": 42,
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/civil-context-g5.mp3",
+          "audioText": "In a civil debate, no one yells."
+        },
+        {
+          "en": "Please remain civil during the discussion.",
+          "ko": "토론하는 동안 예의를 지켜 주세요.",
+          "source": "original"
+        },
+        {
+          "en": "The law protects our civil rights.",
+          "ko": "그 법은 우리의 시민권을 보호한다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/civil-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "In a civil debate, no one yells.",
+        "ko": "예의 바른 토론에서는 아무도 소리치지 않는다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/civil-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "In a civil debate, no one yells."
+      }
+    },
+    {
+      "id": "counsel",
+      "word": "counsel",
+      "core": true,
+      "ending": "el",
+      "meaning": {
+        "en": "advice, or to give advice",
+        "ko": "조언 또는 조언하다"
+      },
+      "ipa": "/ˈkaʊnsəl/",
+      "stress": "COUN-sel",
+      "partOfSpeech": {
+        "en": "noun or verb",
+        "ko": "명사 또는 동사"
+      },
+      "familyId": "ending-el",
+      "examples": [
+        {
+          "en": "A vet can counsel you about pet care.",
+          "ko": "수의사는 반려동물 돌봄을 조언할 수 있다.",
+          "source": "textbook",
+          "sourcePage": 42
+        },
+        {
+          "en": "I asked my teacher for counsel.",
+          "ko": "나는 선생님께 조언을 구했다.",
+          "source": "original"
+        },
+        {
+          "en": "The coach will counsel the new players.",
+          "ko": "코치는 새 선수들에게 조언할 것이다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/counsel-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "Ann can counsel you about baby-sitting.",
+        "ko": "Ann은 아이 돌보기에 관해 조언해 줄 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/counsel-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "Ann can counsel you about baby-sitting."
+      }
+    },
+    {
+      "id": "battle",
+      "word": "battle",
+      "core": false,
+      "ending": "le",
+      "meaning": {
+        "en": "a fight between groups or armies",
+        "ko": "집단이나 군대 사이의 전투"
+      },
+      "ipa": "/ˈbætəl/",
+      "stress": "BAT-tle",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-le",
+      "examples": [
+        {
+          "en": "The battle ended before sunset.",
+          "ko": "전투는 해 지기 전에 끝났다.",
+          "source": "original"
+        },
+        {
+          "en": "They read about an ancient battle.",
+          "ko": "그들은 고대 전투에 관해 읽었다.",
+          "source": "original"
+        },
+        {
+          "en": "The teams battle for first place.",
+          "ko": "두 팀은 1위를 두고 겨룬다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/battle-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "The actors reenacted the battle of Gettysburg.",
+        "ko": "배우들은 게티즈버그 전투를 재현했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/battle-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "The actors reenacted the battle of Gettysburg."
+      }
+    },
+    {
+      "id": "eagle",
+      "word": "eagle",
+      "core": false,
+      "ending": "le",
+      "meaning": {
+        "en": "a large bird with strong wings and sharp eyesight",
+        "ko": "힘센 날개와 날카로운 시력의 독수리"
+      },
+      "ipa": "/ˈiːɡəl/",
+      "stress": "EA-gle",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-le",
+      "examples": [
+        {
+          "en": "An eagle circled above the lake.",
+          "ko": "독수리가 호수 위를 빙빙 돌았다.",
+          "source": "original"
+        },
+        {
+          "en": "The eagle built a nest on the cliff.",
+          "ko": "독수리는 절벽에 둥지를 지었다.",
+          "source": "original"
+        },
+        {
+          "en": "We watched the eagle spread its wings.",
+          "ko": "우리는 독수리가 날개를 펴는 모습을 보았다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/eagle-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "The eagle soared over the treetops.",
+        "ko": "독수리가 나무 꼭대기 위로 날아올랐습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/eagle-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "The eagle soared over the treetops."
+      }
+    },
+    {
+      "id": "jungle",
+      "word": "jungle",
+      "core": false,
+      "ending": "le",
+      "meaning": {
+        "en": "thick tropical forest",
+        "ko": "나무와 식물이 빽빽한 열대 숲"
+      },
+      "ipa": "/ˈdʒʌŋɡəl/",
+      "stress": "JUN-gle",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-le",
+      "examples": [
+        {
+          "en": "Monkeys called from the jungle trees.",
+          "ko": "원숭이들이 정글 나무에서 울었다.",
+          "source": "original"
+        },
+        {
+          "en": "The path led into the jungle.",
+          "ko": "그 길은 정글 안으로 이어졌다.",
+          "source": "original"
+        },
+        {
+          "en": "Many insects live in the jungle.",
+          "ko": "많은 곤충이 정글에 산다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/jungle-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "The vegetation is dense in the jungle.",
+        "ko": "정글에는 식물이 빽빽합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/jungle-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "The vegetation is dense in the jungle."
+      }
+    },
+    {
+      "id": "royal",
+      "word": "royal",
+      "core": false,
+      "ending": "al",
+      "meaning": {
+        "en": "related to a king, queen, or their family",
+        "ko": "왕이나 여왕 또는 왕실의"
+      },
+      "ipa": "/ˈrɔɪəl/",
+      "stress": "ROY-al",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "familyId": "ending-al",
+      "examples": [
+        {
+          "en": "The royal family waved from the balcony.",
+          "ko": "왕실 가족이 발코니에서 손을 흔들었다.",
+          "source": "original"
+        },
+        {
+          "en": "The museum displayed a royal crown.",
+          "ko": "박물관은 왕실 왕관을 전시했다.",
+          "source": "original"
+        },
+        {
+          "en": "A royal guard stood by the gate.",
+          "ko": "왕실 경비병이 문 옆에 서 있었다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/royal-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "The queen lives in the royal palace.",
+        "ko": "여왕은 왕궁에 삽니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/royal-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "The queen lives in the royal palace."
+      }
+    },
+    {
+      "id": "vowel",
+      "word": "vowel",
+      "core": false,
+      "ending": "el",
+      "meaning": {
+        "en": "a speech sound or letter such as a, e, i, o, or u",
+        "ko": "a, e, i, o, u와 같은 모음 소리나 글자"
+      },
+      "ipa": "/ˈvaʊəl/",
+      "stress": "VOW-el",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-el",
+      "examples": [
+        {
+          "en": "Circle the vowel in each word.",
+          "ko": "각 단어의 모음에 동그라미를 치세요.",
+          "source": "original"
+        },
+        {
+          "en": "Cat has one vowel sound.",
+          "ko": "cat에는 모음 소리가 하나 있다.",
+          "source": "original"
+        },
+        {
+          "en": "A vowel can center a syllable.",
+          "ko": "모음은 음절의 중심이 될 수 있다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vowel-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "There is only one vowel in my first name.",
+        "ko": "내 이름에는 모음이 하나뿐입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vowel-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "There is only one vowel in my first name."
+      }
+    },
+    {
+      "id": "cancel",
+      "word": "cancel",
+      "core": false,
+      "ending": "el",
+      "meaning": {
+        "en": "to decide that an event will not happen",
+        "ko": "행사나 계획을 취소하다"
+      },
+      "ipa": "/ˈkænsəl/",
+      "stress": "CAN-cel",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "familyId": "ending-el",
+      "examples": [
+        {
+          "en": "Heavy rain may cancel the game.",
+          "ko": "폭우 때문에 경기가 취소될 수 있다.",
+          "source": "original"
+        },
+        {
+          "en": "Please cancel my appointment.",
+          "ko": "제 예약을 취소해 주세요.",
+          "source": "original"
+        },
+        {
+          "en": "The school did not cancel the trip.",
+          "ko": "학교는 여행을 취소하지 않았다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cancel-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "Michael had to cancel his plans for Friday night so he could study.",
+        "ko": "Michael은 공부하려고 금요일 밤 계획을 취소해야 했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cancel-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "Michael had to cancel his plans for Friday night so he could study."
+      }
+    },
+    {
+      "id": "favorable",
+      "word": "favorable",
+      "core": false,
+      "ending": "le",
+      "meaning": {
+        "en": "helpful, positive, or likely to bring success",
+        "ko": "도움이 되거나 성공에 유리한"
+      },
+      "ipa": "/ˈfeɪvərəbəl/",
+      "stress": "FA-vor-a-ble",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "familyId": "ending-le",
+      "examples": [
+        {
+          "en": "The team received a favorable review.",
+          "ko": "그 팀은 좋은 평가를 받았다.",
+          "source": "original"
+        },
+        {
+          "en": "The weather is favorable for a picnic.",
+          "ko": "날씨가 소풍에 좋다.",
+          "source": "original"
+        },
+        {
+          "en": "A favorable wind pushed the boat.",
+          "ko": "순풍이 배를 밀었다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/favorable-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "Reading novels is a favorable way to spend the afternoon.",
+        "ko": "소설 읽기는 오후를 보내기에 좋은 방법입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/favorable-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "Reading novels is a favorable way to spend the afternoon."
+      }
+    },
+    {
+      "id": "label",
+      "word": "label",
+      "core": false,
+      "ending": "el",
+      "meaning": {
+        "en": "a tag that gives information; to attach such a tag",
+        "ko": "정보를 적은 표 또는 표를 붙이다"
+      },
+      "ipa": "/ˈleɪbəl/",
+      "stress": "LA-bel",
+      "partOfSpeech": {
+        "en": "noun or verb",
+        "ko": "명사 또는 동사"
+      },
+      "familyId": "ending-el",
+      "examples": [
+        {
+          "en": "Read the label before opening the box.",
+          "ko": "상자를 열기 전에 표를 읽으세요.",
+          "source": "original"
+        },
+        {
+          "en": "Label each part of the diagram.",
+          "ko": "그림의 각 부분에 이름을 붙이세요.",
+          "source": "original"
+        },
+        {
+          "en": "The bottle has a blue label.",
+          "ko": "그 병에는 파란 표가 붙어 있다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/label-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "The label inside the jacket let me know the size.",
+        "ko": "재킷 안의 라벨을 보고 크기를 알았습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/label-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "The label inside the jacket let me know the size."
+      }
+    },
+    {
+      "id": "rational",
+      "word": "rational",
+      "core": false,
+      "ending": "al",
+      "meaning": {
+        "en": "based on reason and clear thinking",
+        "ko": "이성과 논리에 따른, 합리적인"
+      },
+      "ipa": "/ˈræʃənəl/",
+      "stress": "RA-tion-al",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "familyId": "ending-al",
+      "examples": [
+        {
+          "en": "She gave a rational explanation.",
+          "ko": "그녀는 합리적인 설명을 했다.",
+          "source": "original"
+        },
+        {
+          "en": "Make a rational choice.",
+          "ko": "합리적인 선택을 하세요.",
+          "source": "original"
+        },
+        {
+          "en": "The plan is simple and rational.",
+          "ko": "그 계획은 단순하고 합리적이다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/rational-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "There has to be a rational explanation for his behavior.",
+        "ko": "그의 행동에는 분명 합리적인 설명이 있을 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/rational-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "There has to be a rational explanation for his behavior."
+      }
+    },
+    {
+      "id": "tunnel",
+      "word": "tunnel",
+      "core": false,
+      "ending": "el",
+      "meaning": {
+        "en": "a passage built under the ground or through a hill",
+        "ko": "땅 밑이나 산을 뚫어 만든 통로, 터널"
+      },
+      "ipa": "/ˈtʌnəl/",
+      "stress": "TUN-nel",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-el",
+      "examples": [
+        {
+          "en": "The workers dug a tunnel under the building.",
+          "ko": "일꾼들은 건물 아래에 터널을 팠습니다.",
+          "source": "publisher-online",
+          "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tunnel-context-g5.mp3",
+          "audioText": "The workers dug a tunnel under the building."
+        },
+        {
+          "en": "The train entered a tunnel.",
+          "ko": "기차가 터널로 들어갔습니다.",
+          "source": "original"
+        },
+        {
+          "en": "We walked through the tunnel.",
+          "ko": "우리는 터널을 걸어서 통과했습니다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tunnel-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u8r2"
+      },
+      "publisherSentence": {
+        "en": "The workers dug a tunnel under the building.",
+        "ko": "일꾼들은 건물 아래에 터널을 팠습니다.",
+        "source": "publisher-online",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tunnel-context-g5.mp3",
+        "audioText": "The workers dug a tunnel under the building."
+      }
+    },
+    {
+      "id": "mussel",
+      "word": "mussel",
+      "core": false,
+      "ending": "el",
+      "meaning": {
+        "en": "a shellfish with a dark two-part shell",
+        "ko": "검고 두 쪽인 껍데기를 가진 홍합"
+      },
+      "ipa": "/ˈmʌsəl/",
+      "stress": "MUS-sel",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-el",
+      "examples": [
+        {
+          "en": "A mussel clung to the rock.",
+          "ko": "홍합이 바위에 붙어 있었다.",
+          "source": "original"
+        },
+        {
+          "en": "The mussel closed its shell.",
+          "ko": "홍합이 껍데기를 닫았다.",
+          "source": "original"
+        },
+        {
+          "en": "We saw a mussel in the tide pool.",
+          "ko": "우리는 조수 웅덩이에서 홍합을 보았다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mussel-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "I had to try at least one mussel at dinner.",
+        "ko": "나는 저녁에 홍합을 하나라도 먹어 봐야 했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mussel-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "I had to try at least one mussel at dinner."
+      }
+    },
+    {
+      "id": "freckle",
+      "word": "freckle",
+      "core": false,
+      "ending": "le",
+      "meaning": {
+        "en": "a small brown spot on the skin",
+        "ko": "피부의 작은 갈색 반점, 주근깨"
+      },
+      "ipa": "/ˈfrɛkəl/",
+      "stress": "FRECK-le",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-le",
+      "examples": [
+        {
+          "en": "A new freckle appeared on his nose.",
+          "ko": "그의 코에 새 주근깨가 생겼다.",
+          "source": "original"
+        },
+        {
+          "en": "Each freckle is a tiny brown spot.",
+          "ko": "주근깨 하나는 작은 갈색 점이다.",
+          "source": "original"
+        },
+        {
+          "en": "She drew a freckle on the cheek.",
+          "ko": "그녀는 볼에 주근깨를 그렸다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/freckle-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "There was a single freckle on the tip of her nose.",
+        "ko": "그녀의 코끝에 주근깨 하나가 있었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/freckle-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "There was a single freckle on the tip of her nose."
+      }
+    },
+    {
+      "id": "arrival",
+      "word": "arrival",
+      "core": false,
+      "ending": "al",
+      "meaning": {
+        "en": "the act or time of reaching a place",
+        "ko": "어떤 장소에 도착함 또는 도착 시각"
+      },
+      "ipa": "/əˈraɪvəl/",
+      "stress": "ar-RI-val",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-al",
+      "examples": [
+        {
+          "en": "After its arrival at the museum, scientific counsel was needed.",
+          "ko": "그 화석이 박물관에 도착한 뒤 과학적 조언이 필요했다.",
+          "source": "textbook",
+          "sourcePage": 47
+        },
+        {
+          "en": "We waited for the train's arrival.",
+          "ko": "우리는 기차가 도착하기를 기다렸다.",
+          "source": "original"
+        },
+        {
+          "en": "Her early arrival surprised us.",
+          "ko": "그녀가 일찍 도착해서 우리는 놀랐다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/arrival-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "I awaited the arrival of the package.",
+        "ko": "나는 소포가 도착하기를 기다렸습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/arrival-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "I awaited the arrival of the package."
+      }
+    },
+    {
+      "id": "stencil",
+      "word": "stencil",
+      "core": false,
+      "ending": "il",
+      "meaning": {
+        "en": "a sheet with cutout shapes used to copy a design",
+        "ko": "무늬를 옮기려고 모양을 오려 낸 판"
+      },
+      "ipa": "/ˈstɛnsəl/",
+      "stress": "STEN-cil",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "familyId": "ending-il",
+      "examples": [
+        {
+          "en": "Use the stencil to draw a star.",
+          "ko": "스텐실로 별을 그리세요.",
+          "source": "original"
+        },
+        {
+          "en": "Paint seeped under the stencil.",
+          "ko": "물감이 스텐실 아래로 스며들었다.",
+          "source": "original"
+        },
+        {
+          "en": "The stencil makes equal letters.",
+          "ko": "스텐실은 같은 크기의 글자를 만든다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/stencil-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "Annie used a stencil to write her name on the paper.",
+        "ko": "Annie는 종이에 이름을 쓰려고 스텐실을 사용했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/stencil-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "Annie used a stencil to write her name on the paper."
+      }
+    },
+    {
+      "id": "possible",
+      "word": "possible",
+      "core": false,
+      "ending": "le",
+      "meaning": {
+        "en": "able to happen or be done",
+        "ko": "일어나거나 할 수 있는, 가능한"
+      },
+      "ipa": "/ˈpɑːsəbəl/",
+      "stress": "POS-si-ble",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "familyId": "ending-le",
+      "examples": [
+        {
+          "en": "Was it possible?",
+          "ko": "그것이 가능했을까?",
+          "source": "textbook",
+          "sourcePage": 47
+        },
+        {
+          "en": "Finish the work as soon as possible.",
+          "ko": "가능한 한 빨리 일을 끝내세요.",
+          "source": "original"
+        },
+        {
+          "en": "It is possible to learn from mistakes.",
+          "ko": "실수에서 배우는 것은 가능하다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/possible-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "Is it possible to play both soccer and baseball this summer?",
+        "ko": "이번 여름에 축구와 야구를 모두 하는 것이 가능할까요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/possible-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "Is it possible to play both soccer and baseball this summer?"
+      }
+    },
+    {
+      "id": "additional",
+      "word": "additional",
+      "core": false,
+      "ending": "al",
+      "meaning": {
+        "en": "added; more than what was already present",
+        "ko": "이미 있는 것에 더한, 추가의"
+      },
+      "ipa": "/əˈdɪʃənəl/",
+      "stress": "ad-DI-tion-al",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "familyId": "ending-al",
+      "examples": [
+        {
+          "en": "Then she looked up and saw additional bones sticking out of the side of the cliff.",
+          "ko": "그때 그녀는 절벽 옆면에서 추가 뼈들이 튀어나온 것을 보았다.",
+          "source": "textbook",
+          "sourcePage": 47
+        },
+        {
+          "en": "We need additional chairs.",
+          "ko": "의자가 더 필요하다.",
+          "source": "original"
+        },
+        {
+          "en": "The teacher gave us additional time.",
+          "ko": "선생님은 우리에게 시간을 더 주었다.",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/additional-g5.mp3",
+        "source": "Publisher"
+      },
+      "publisherSentence": {
+        "en": "We packed an additional water bottle for basketball practice.",
+        "ko": "우리는 농구 연습을 위해 물 한 병을 더 챙겼습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/additional-context-g5.mp3",
+        "source": "publisher-online",
+        "verifiedAt": "2026-11-17",
+        "audioText": "We packed an additional water bottle for basketball practice."
+      }
+    }
+  ],
+  "families": [
+    {
+      "id": "ending-al",
+      "base": "final",
+      "derived": "normal",
+      "focus": {
+        "en": "This sound comparison uses words ending in al.",
+        "ko": "이 소리 비교는 al로 끝나는 단어를 사용합니다."
+      },
+      "changeType": "word-pattern",
+      "baseIPA": "/ˈfaɪnəl/",
+      "derivedIPA": "/ˈnɔːrməl/"
+    },
+    {
+      "id": "ending-el",
+      "base": "angel",
+      "derived": "panel",
+      "focus": {
+        "en": "This sound comparison uses words ending in el.",
+        "ko": "이 소리 비교는 el로 끝나는 단어를 사용합니다."
+      },
+      "changeType": "word-pattern",
+      "baseIPA": "/ˈeɪndʒəl/",
+      "derivedIPA": "/ˈpænəl/"
+    },
+    {
+      "id": "ending-il",
+      "base": "council",
+      "derived": "pupil",
+      "focus": {
+        "en": "This sound comparison uses words ending in il.",
+        "ko": "이 소리 비교는 il로 끝나는 단어를 사용합니다."
+      },
+      "changeType": "word-pattern",
+      "baseIPA": "/ˈkaʊnsəl/",
+      "derivedIPA": "/ˈpjuːpəl/"
+    },
+    {
+      "id": "ending-le",
+      "base": "humble",
+      "derived": "angle",
+      "focus": {
+        "en": "This sound comparison uses words ending in le.",
+        "ko": "이 소리 비교는 le로 끝나는 단어를 사용합니다."
+      },
+      "changeType": "word-pattern",
+      "baseIPA": "/ˈhʌmbəl/",
+      "derivedIPA": "/ˈæŋɡəl/"
+    }
+  ],
+  "lessons": [
+    {
+      "title": {
+        "en": "Hear the weak final syllable",
+        "ko": "약한 마지막 음절 듣기"
+      },
+      "body": {
+        "en": "Say each word naturally. The final /əl/ is unstressed, and l can carry the syllable.",
+        "ko": "각 단어를 자연스럽게 말하세요. 끝의 /əl/에는 강세가 없으며 l이 음절의 중심이 될 수 있습니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Sort four spellings",
+        "ko": "네 가지 철자 분류하기"
+      },
+      "body": {
+        "en": "The same final sound can be spelled al, el, il, or le. Sound alone does not identify the spelling.",
+        "ko": "같은 끝소리를 al, el, il, le로 쓸 수 있습니다. 소리만으로 철자를 정할 수 없습니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Separate angel and angle",
+        "ko": "angel과 angle 구분하기"
+      },
+      "body": {
+        "en": "Angel starts with /eɪn/. Angle starts with /æŋ/. They are not homophones.",
+        "ko": "angel은 /eɪn/으로 시작하고 angle은 /æŋ/으로 시작합니다. 두 단어는 동음이의어가 아닙니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Separate council and counsel",
+        "ko": "council과 counsel 구분하기"
+      },
+      "body": {
+        "en": "Council and counsel sound alike. Council is a group. Counsel means advice or to advise.",
+        "ko": "council과 counsel은 소리가 같습니다. council은 협의회이고 counsel은 조언 또는 조언하다라는 뜻입니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Notice the final e",
+        "ko": "끝의 e가 사라지는 경우"
+      },
+      "body": {
+        "en": "In festive → festival and arrive → arrival, drop the final e before adding -al. Compare the whole word.",
+        "ko": "festive → festival과 arrive → arrival은 끝의 e를 빼고 -al을 붙여요. 단어 전체의 변화를 비교하세요."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "word-clue-1",
+      "section": {
+        "en": "Word Clues",
+        "ko": "단어 단서"
+      },
+      "prompt": {
+        "en": "an army officer: ___",
+        "ko": "군대의 장교: ___"
+      },
+      "answers": [
+        "general"
+      ],
+      "hint": {
+        "en": "Choose the closest Unit 8 word.",
+        "ko": "가장 알맞은 8단원 단어를 고르세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill"
+    },
+    {
+      "id": "word-clue-2",
+      "section": {
+        "en": "Word Clues",
+        "ko": "단어 단서"
+      },
+      "prompt": {
+        "en": "opposite of urban: ___",
+        "ko": "urban의 반대말: ___"
+      },
+      "answers": [
+        "rural"
+      ],
+      "hint": {
+        "en": "Choose the closest Unit 8 word.",
+        "ko": "가장 알맞은 8단원 단어를 고르세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill"
+    },
+    {
+      "id": "word-clue-3",
+      "section": {
+        "en": "Word Clues",
+        "ko": "단어 단서"
+      },
+      "prompt": {
+        "en": "celebration, holiday: ___",
+        "ko": "축하 행사, 휴일: ___"
+      },
+      "answers": [
+        "festival"
+      ],
+      "hint": {
+        "en": "Choose the closest Unit 8 word.",
+        "ko": "가장 알맞은 8단원 단어를 고르세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill"
+    },
+    {
+      "id": "word-clue-4",
+      "section": {
+        "en": "Word Clues",
+        "ko": "단어 단서"
+      },
+      "prompt": {
+        "en": "no more after this: ___",
+        "ko": "이것 뒤에는 더 없음: ___"
+      },
+      "answers": [
+        "final"
+      ],
+      "hint": {
+        "en": "Choose the closest Unit 8 word.",
+        "ko": "가장 알맞은 8단원 단어를 고르세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill"
+    },
+    {
+      "id": "word-clue-5",
+      "section": {
+        "en": "Word Clues",
+        "ko": "단어 단서"
+      },
+      "prompt": {
+        "en": "You do it if you are in a hurry.: ___",
+        "ko": "서두를 때 이렇게 합니다.: ___"
+      },
+      "answers": [
+        "scramble"
+      ],
+      "hint": {
+        "en": "Choose the closest Unit 8 word.",
+        "ko": "가장 알맞은 8단원 단어를 고르세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill"
+    },
+    {
+      "id": "word-clue-6",
+      "section": {
+        "en": "Word Clues",
+        "ko": "단어 단서"
+      },
+      "prompt": {
+        "en": "If you are polite, you are this.: ___",
+        "ko": "예의 바르면 이런 태도입니다.: ___"
+      },
+      "answers": [
+        "civil"
+      ],
+      "hint": {
+        "en": "Choose the closest Unit 8 word.",
+        "ko": "가장 알맞은 8단원 단어를 고르세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill"
+    },
+    {
+      "id": "word-clue-7",
+      "section": {
+        "en": "Word Clues",
+        "ko": "단어 단서"
+      },
+      "prompt": {
+        "en": "faithful to a person or idea: ___",
+        "ko": "사람이나 생각에 충실한: ___"
+      },
+      "answers": [
+        "loyal"
+      ],
+      "hint": {
+        "en": "Choose the closest Unit 8 word.",
+        "ko": "가장 알맞은 8단원 단어를 고르세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill"
+    },
+    {
+      "id": "word-clue-8",
+      "section": {
+        "en": "Word Clues",
+        "ko": "단어 단서"
+      },
+      "prompt": {
+        "en": "opposite of unusual: ___",
+        "ko": "unusual의 반대말: ___"
+      },
+      "answers": [
+        "normal"
+      ],
+      "hint": {
+        "en": "Choose the closest Unit 8 word.",
+        "ko": "가장 알맞은 8단원 단어를 고르세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill"
+    },
+    {
+      "id": "word-clue-9",
+      "section": {
+        "en": "Word Clues",
+        "ko": "단어 단서"
+      },
+      "prompt": {
+        "en": "opposite of good: ___",
+        "ko": "good의 반대말: ___"
+      },
+      "answers": [
+        "evil"
+      ],
+      "hint": {
+        "en": "Choose the closest Unit 8 word.",
+        "ko": "가장 알맞은 8단원 단어를 고르세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill"
+    },
+    {
+      "id": "word-clue-10",
+      "section": {
+        "en": "Word Clues",
+        "ko": "단어 단서"
+      },
+      "prompt": {
+        "en": "part or all of a word: ___",
+        "ko": "단어의 일부 또는 전체: ___"
+      },
+      "answers": [
+        "syllable"
+      ],
+      "hint": {
+        "en": "Choose the closest Unit 8 word.",
+        "ko": "가장 알맞은 8단원 단어를 고르세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill"
+    },
+    {
+      "id": "synonym-11",
+      "section": {
+        "en": "Use Synonyms",
+        "ko": "동의어 사용하기"
+      },
+      "prompt": {
+        "en": "The mail carrier delivered a large package.",
+        "ko": "우편 배달원이 큰 소포를 배달했습니다."
+      },
+      "answers": [
+        "parcel"
+      ],
+      "hint": {
+        "en": "Replace “package” with a spelling word.",
+        "ko": "package 대신 쓸 수 있는 배운 단어를 찾으세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill",
+      "target": "package"
+    },
+    {
+      "id": "synonym-12",
+      "section": {
+        "en": "Use Synonyms",
+        "ko": "동의어 사용하기"
+      },
+      "prompt": {
+        "en": "Every teacher was once a student.",
+        "ko": "모든 선생님도 한때 학생이었습니다."
+      },
+      "answers": [
+        "pupil"
+      ],
+      "hint": {
+        "en": "Replace “student” with a spelling word.",
+        "ko": "student 대신 쓸 수 있는 배운 단어를 찾으세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill",
+      "target": "student"
+    },
+    {
+      "id": "synonym-13",
+      "section": {
+        "en": "Use Synonyms",
+        "ko": "동의어 사용하기"
+      },
+      "prompt": {
+        "en": "Let's cover this wall with an oak board.",
+        "ko": "이 벽을 참나무 판으로 덮읍시다."
+      },
+      "answers": [
+        "panel"
+      ],
+      "hint": {
+        "en": "Replace “board” with a spelling word.",
+        "ko": "board 대신 쓸 수 있는 배운 단어를 찾으세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill",
+      "target": "board"
+    },
+    {
+      "id": "synonym-14",
+      "section": {
+        "en": "Use Synonyms",
+        "ko": "동의어 사용하기"
+      },
+      "prompt": {
+        "en": "In the stone was a trace of a leaf.",
+        "ko": "돌 안에 잎의 흔적이 있었습니다."
+      },
+      "answers": [
+        "fossil"
+      ],
+      "hint": {
+        "en": "Replace “trace” with a spelling word.",
+        "ko": "trace 대신 쓸 수 있는 배운 단어를 찾으세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill",
+      "target": "trace"
+    },
+    {
+      "id": "synonym-15",
+      "section": {
+        "en": "Use Synonyms",
+        "ko": "동의어 사용하기"
+      },
+      "prompt": {
+        "en": "The spirit costume glistened onstage.",
+        "ko": "천사 의상이 무대에서 반짝였습니다."
+      },
+      "answers": [
+        "angel"
+      ],
+      "hint": {
+        "en": "Replace “spirit” with a spelling word.",
+        "ko": "spirit 대신 쓸 수 있는 배운 단어를 찾으세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill",
+      "target": "spirit"
+    },
+    {
+      "id": "synonym-16",
+      "section": {
+        "en": "Use Synonyms",
+        "ko": "동의어 사용하기"
+      },
+      "prompt": {
+        "en": "There is a sharp turn in the road.",
+        "ko": "길에 급한 굽이가 있습니다."
+      },
+      "answers": [
+        "angle"
+      ],
+      "hint": {
+        "en": "Replace “turn” with a spelling word.",
+        "ko": "turn 대신 쓸 수 있는 배운 단어를 찾으세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill",
+      "target": "turn"
+    },
+    {
+      "id": "synonym-17",
+      "section": {
+        "en": "Use Synonyms",
+        "ko": "동의어 사용하기"
+      },
+      "prompt": {
+        "en": "You are modest about your success.",
+        "ko": "당신은 성공을 겸손하게 말합니다."
+      },
+      "answers": [
+        "humble"
+      ],
+      "hint": {
+        "en": "Replace “modest” with a spelling word.",
+        "ko": "modest 대신 쓸 수 있는 배운 단어를 찾으세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill",
+      "target": "modest"
+    },
+    {
+      "id": "synonym-18",
+      "section": {
+        "en": "Use Synonyms",
+        "ko": "동의어 사용하기"
+      },
+      "prompt": {
+        "en": "This giant pumpkin is a miracle.",
+        "ko": "이 거대한 호박은 경이입니다."
+      },
+      "answers": [
+        "marvel"
+      ],
+      "hint": {
+        "en": "Replace “miracle” with a spelling word.",
+        "ko": "miracle 대신 쓸 수 있는 배운 단어를 찾으세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill",
+      "target": "miracle"
+    },
+    {
+      "id": "homophone-19",
+      "section": {
+        "en": "Dictionary Check",
+        "ko": "사전 확인"
+      },
+      "prompt": {
+        "en": "At the ___ meeting, the town leaders decided to build a town pool.",
+        "ko": "___ 회의에서 마을 지도자들은 수영장을 짓기로 했습니다."
+      },
+      "answers": [
+        "council"
+      ],
+      "hint": {
+        "en": "Use the word for a decision-making group.",
+        "ko": "결정하는 집단을 뜻하는 단어를 쓰세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill"
+    },
+    {
+      "id": "homophone-20",
+      "section": {
+        "en": "Dictionary Check",
+        "ko": "사전 확인"
+      },
+      "prompt": {
+        "en": "I always ask for Mom's ___ when making hard choices.",
+        "ko": "어려운 결정을 할 때 나는 항상 엄마의 ___을 구합니다."
+      },
+      "answers": [
+        "counsel"
+      ],
+      "hint": {
+        "en": "Use the word that means advice.",
+        "ko": "조언을 뜻하는 단어를 쓰세요."
+      },
+      "sourcePage": 43,
+      "kind": "fill"
+    },
+    {
+      "id": "analogy-1",
+      "section": {
+        "en": "Complete the Analogies",
+        "ko": "유추 완성하기"
+      },
+      "prompt": {
+        "en": "Glass is to pane as wood is to ___.",
+        "ko": "유리가 pane과 관계있듯 나무는 ___과 관계있습니다."
+      },
+      "answers": [
+        "panel"
+      ],
+      "hint": {
+        "en": "Match the relationship.",
+        "ko": "두 낱말의 관계를 맞추세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "analogy-2",
+      "section": {
+        "en": "Complete the Analogies",
+        "ko": "유추 완성하기"
+      },
+      "prompt": {
+        "en": "Team is to athlete as class is to ___.",
+        "ko": "팀이 선수와 관계있듯 학급은 ___과 관계있습니다."
+      },
+      "answers": [
+        "pupil"
+      ],
+      "hint": {
+        "en": "Match the relationship.",
+        "ko": "두 낱말의 관계를 맞추세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "analogy-3",
+      "section": {
+        "en": "Complete the Analogies",
+        "ko": "유추 완성하기"
+      },
+      "prompt": {
+        "en": "Talk is to speak as advise is to ___.",
+        "ko": "talk가 speak와 관계있듯 advise는 ___과 관계있습니다."
+      },
+      "answers": [
+        "counsel"
+      ],
+      "hint": {
+        "en": "Match the relationship.",
+        "ko": "두 낱말의 관계를 맞추세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "analogy-4",
+      "section": {
+        "en": "Complete the Analogies",
+        "ko": "유추 완성하기"
+      },
+      "prompt": {
+        "en": "Car is to tire track as dinosaur's foot is to ___.",
+        "ko": "자동차가 타이어 자국과 관계있듯 공룡의 발은 ___과 관계있습니다."
+      },
+      "answers": [
+        "fossil"
+      ],
+      "hint": {
+        "en": "Match the relationship.",
+        "ko": "두 낱말의 관계를 맞추세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "analogy-5",
+      "section": {
+        "en": "Complete the Analogies",
+        "ko": "유추 완성하기"
+      },
+      "prompt": {
+        "en": "Paragraph is to sentence as word is to ___.",
+        "ko": "문단이 문장과 관계있듯 단어는 ___과 관계있습니다."
+      },
+      "answers": [
+        "syllable"
+      ],
+      "hint": {
+        "en": "Match the relationship.",
+        "ko": "두 낱말의 관계를 맞추세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "analogy-6",
+      "section": {
+        "en": "Complete the Analogies",
+        "ko": "유추 완성하기"
+      },
+      "prompt": {
+        "en": "Diner is to restaurant as party is to ___.",
+        "ko": "식당 손님이 식당과 관계있듯 파티는 ___과 관계있습니다."
+      },
+      "answers": [
+        "festival"
+      ],
+      "hint": {
+        "en": "Match the relationship.",
+        "ko": "두 낱말의 관계를 맞추세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "analogy-7",
+      "section": {
+        "en": "Complete the Analogies",
+        "ko": "유추 완성하기"
+      },
+      "prompt": {
+        "en": "Part is to whole as particular is to ___.",
+        "ko": "부분이 전체와 관계있듯 particular은 ___과 관계있습니다."
+      },
+      "answers": [
+        "general"
+      ],
+      "hint": {
+        "en": "Match the relationship.",
+        "ko": "두 낱말의 관계를 맞추세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "inference-8",
+      "section": {
+        "en": "Make Inferences",
+        "ko": "추론하기"
+      },
+      "prompt": {
+        "en": "Citizens' liberties are protected by ___ rights.",
+        "ko": "시민의 자유는 ___ 권리로 보호됩니다."
+      },
+      "answers": [
+        "civil"
+      ],
+      "hint": {
+        "en": "Use the sentence meaning.",
+        "ko": "문장 뜻을 이용하세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "inference-9",
+      "section": {
+        "en": "Make Inferences",
+        "ko": "추론하기"
+      },
+      "prompt": {
+        "en": "For once the city ___ members all agreed.",
+        "ko": "이번에는 시 ___ 의원들이 모두 동의했습니다."
+      },
+      "answers": [
+        "council"
+      ],
+      "hint": {
+        "en": "Use the sentence meaning.",
+        "ko": "문장 뜻을 이용하세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "inference-10",
+      "section": {
+        "en": "Make Inferences",
+        "ko": "추론하기"
+      },
+      "prompt": {
+        "en": "The story was about an ___ and a human being.",
+        "ko": "그 이야기는 ___과 인간에 관한 것이었습니다."
+      },
+      "answers": [
+        "angel"
+      ],
+      "hint": {
+        "en": "Use the sentence meaning.",
+        "ko": "문장 뜻을 이용하세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "inference-11",
+      "section": {
+        "en": "Make Inferences",
+        "ko": "추론하기"
+      },
+      "prompt": {
+        "en": "His temperature has returned to ___.",
+        "ko": "그의 체온은 ___으로 돌아왔습니다."
+      },
+      "answers": [
+        "normal"
+      ],
+      "hint": {
+        "en": "Use the sentence meaning.",
+        "ko": "문장 뜻을 이용하세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "inference-12",
+      "section": {
+        "en": "Make Inferences",
+        "ko": "추론하기"
+      },
+      "prompt": {
+        "en": "Two walls meet at a right ___.",
+        "ko": "두 벽은 직___으로 만납니다."
+      },
+      "answers": [
+        "angle"
+      ],
+      "hint": {
+        "en": "Use the sentence meaning.",
+        "ko": "문장 뜻을 이용하세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "inference-13",
+      "section": {
+        "en": "Make Inferences",
+        "ko": "추론하기"
+      },
+      "prompt": {
+        "en": "The team was ___ about winning the game.",
+        "ko": "그 팀은 경기에서 이긴 일을 ___하게 말했습니다."
+      },
+      "answers": [
+        "humble"
+      ],
+      "hint": {
+        "en": "Use the sentence meaning.",
+        "ko": "문장 뜻을 이용하세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "inference-14",
+      "section": {
+        "en": "Make Inferences",
+        "ko": "추론하기"
+      },
+      "prompt": {
+        "en": "People say that an ___ monster once ruled these woods.",
+        "ko": "사람들은 한때 ___ 괴물이 이 숲을 다스렸다고 말합니다."
+      },
+      "answers": [
+        "evil"
+      ],
+      "hint": {
+        "en": "Use the sentence meaning.",
+        "ko": "문장 뜻을 이용하세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "inference-15",
+      "section": {
+        "en": "Make Inferences",
+        "ko": "추론하기"
+      },
+      "prompt": {
+        "en": "They all ___ to the windows to see the snow.",
+        "ko": "그들은 눈을 보려고 모두 창문으로 ___했습니다."
+      },
+      "answers": [
+        "scramble"
+      ],
+      "hint": {
+        "en": "Use the sentence meaning.",
+        "ko": "문장 뜻을 이용하세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "context-16",
+      "section": {
+        "en": "Use Context Clues",
+        "ko": "문맥 단서 사용하기"
+      },
+      "prompt": {
+        "en": "What happens to a letter or ___ at the post office?",
+        "ko": "우체국에서 편지나 ___에는 무슨 일이 일어날까요?"
+      },
+      "answers": [
+        "parcel"
+      ],
+      "hint": {
+        "en": "Use each word from the box once.",
+        "ko": "상자의 각 단어를 한 번씩 쓰세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "context-17",
+      "section": {
+        "en": "Use Context Clues",
+        "ko": "문맥 단서 사용하기"
+      },
+      "prompt": {
+        "en": "You would ___ at the machines and people who keep the mail moving.",
+        "ko": "우편물을 옮기는 기계와 사람들을 보면 ___할 것입니다."
+      },
+      "answers": [
+        "marvel"
+      ],
+      "hint": {
+        "en": "Use each word from the box once.",
+        "ko": "상자의 각 단어를 한 번씩 쓰세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "context-18",
+      "section": {
+        "en": "Use Context Clues",
+        "ko": "문맥 단서 사용하기"
+      },
+      "prompt": {
+        "en": "Postal workers must be ___ and honest employees.",
+        "ko": "우편 직원은 ___하고 정직한 직원이어야 합니다."
+      },
+      "answers": [
+        "loyal"
+      ],
+      "hint": {
+        "en": "Use each word from the box once.",
+        "ko": "상자의 각 단어를 한 번씩 쓰세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "context-19",
+      "section": {
+        "en": "Use Context Clues",
+        "ko": "문맥 단서 사용하기"
+      },
+      "prompt": {
+        "en": "Mail is sorted according to its ___ destination.",
+        "ko": "우편물은 ___ 목적지에 따라 분류됩니다."
+      },
+      "answers": [
+        "final"
+      ],
+      "hint": {
+        "en": "Use each word from the box once.",
+        "ko": "상자의 각 단어를 한 번씩 쓰세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "context-20",
+      "section": {
+        "en": "Use Context Clues",
+        "ko": "문맥 단서 사용하기"
+      },
+      "prompt": {
+        "en": "Mail is delivered to cities and ___ areas.",
+        "ko": "우편물은 도시와 ___ 지역으로 배달됩니다."
+      },
+      "answers": [
+        "rural"
+      ],
+      "hint": {
+        "en": "Use each word from the box once.",
+        "ko": "상자의 각 단어를 한 번씩 쓰세요."
+      },
+      "sourcePage": 44,
+      "kind": "fill"
+    },
+    {
+      "id": "proofread-1",
+      "section": {
+        "en": "Proofread a Tribute",
+        "ko": "헌사 교정하기"
+      },
+      "prompt": {
+        "en": "Correct the misspelled word “pupel.”",
+        "ko": "철자가 틀린 “pupel”을 고치세요."
+      },
+      "answers": [
+        "pupil"
+      ],
+      "hint": {
+        "en": "Use a Unit 8 spelling pattern.",
+        "ko": "8단원 철자 규칙을 사용하세요."
+      },
+      "sourcePage": 45,
+      "kind": "fill"
+    },
+    {
+      "id": "proofread-2",
+      "section": {
+        "en": "Proofread a Tribute",
+        "ko": "헌사 교정하기"
+      },
+      "prompt": {
+        "en": "Correct the misspelled word “generel.”",
+        "ko": "철자가 틀린 “generel”을 고치세요."
+      },
+      "answers": [
+        "general"
+      ],
+      "hint": {
+        "en": "Use a Unit 8 spelling pattern.",
+        "ko": "8단원 철자 규칙을 사용하세요."
+      },
+      "sourcePage": 45,
+      "kind": "fill"
+    },
+    {
+      "id": "proofread-3",
+      "section": {
+        "en": "Proofread a Tribute",
+        "ko": "헌사 교정하기"
+      },
+      "prompt": {
+        "en": "Correct the misspelled word “humbil.”",
+        "ko": "철자가 틀린 “humbil”을 고치세요."
+      },
+      "answers": [
+        "humble"
+      ],
+      "hint": {
+        "en": "Use a Unit 8 spelling pattern.",
+        "ko": "8단원 철자 규칙을 사용하세요."
+      },
+      "sourcePage": 45,
+      "kind": "fill"
+    },
+    {
+      "id": "proofread-4",
+      "section": {
+        "en": "Proofread a Tribute",
+        "ko": "헌사 교정하기"
+      },
+      "prompt": {
+        "en": "Correct the misspelled word “marvul.”",
+        "ko": "철자가 틀린 “marvul”을 고치세요."
+      },
+      "answers": [
+        "marvel"
+      ],
+      "hint": {
+        "en": "Use a Unit 8 spelling pattern.",
+        "ko": "8단원 철자 규칙을 사용하세요."
+      },
+      "sourcePage": 45,
+      "kind": "fill"
+    },
+    {
+      "id": "proofread-5",
+      "section": {
+        "en": "Proofread a Tribute",
+        "ko": "헌사 교정하기"
+      },
+      "prompt": {
+        "en": "Correct the misspelled word “loyil.”",
+        "ko": "철자가 틀린 “loyil”을 고치세요."
+      },
+      "answers": [
+        "loyal"
+      ],
+      "hint": {
+        "en": "Use a Unit 8 spelling pattern.",
+        "ko": "8단원 철자 규칙을 사용하세요."
+      },
+      "sourcePage": 45,
+      "kind": "fill"
+    },
+    {
+      "id": "proofread-6",
+      "section": {
+        "en": "Proofread a Tribute",
+        "ko": "헌사 교정하기"
+      },
+      "prompt": {
+        "en": "Correct the misspelled word “finel.”",
+        "ko": "철자가 틀린 “finel”을 고치세요."
+      },
+      "answers": [
+        "final"
+      ],
+      "hint": {
+        "en": "Use a Unit 8 spelling pattern.",
+        "ko": "8단원 철자 규칙을 사용하세요."
+      },
+      "sourcePage": 45,
+      "kind": "fill"
+    },
+    {
+      "id": "proofread-7",
+      "section": {
+        "en": "Proofread a Tribute",
+        "ko": "헌사 교정하기"
+      },
+      "prompt": {
+        "en": "Correct the misspelled word “councel.”",
+        "ko": "철자가 틀린 “councel”을 고치세요."
+      },
+      "answers": [
+        "counsel"
+      ],
+      "hint": {
+        "en": "Use a Unit 8 spelling pattern.",
+        "ko": "8단원 철자 규칙을 사용하세요."
+      },
+      "sourcePage": 45,
+      "kind": "fill"
+    },
+    {
+      "id": "proofread-8",
+      "section": {
+        "en": "Proofread a Tribute",
+        "ko": "헌사 교정하기"
+      },
+      "prompt": {
+        "en": "Correct the misspelled word “scrambel.”",
+        "ko": "철자가 틀린 “scrambel”을 고치세요."
+      },
+      "answers": [
+        "scramble"
+      ],
+      "hint": {
+        "en": "Use a Unit 8 spelling pattern.",
+        "ko": "8단원 철자 규칙을 사용하세요."
+      },
+      "sourcePage": 45,
+      "kind": "fill"
+    },
+    {
+      "id": "proofread-9",
+      "section": {
+        "en": "Proofread a Tribute",
+        "ko": "헌사 교정하기"
+      },
+      "prompt": {
+        "en": "Correct the misspelled word “normel.”",
+        "ko": "철자가 틀린 “normel”을 고치세요."
+      },
+      "answers": [
+        "normal"
+      ],
+      "hint": {
+        "en": "Use a Unit 8 spelling pattern.",
+        "ko": "8단원 철자 규칙을 사용하세요."
+      },
+      "sourcePage": 45,
+      "kind": "fill"
+    },
+    {
+      "id": "proofread-10",
+      "section": {
+        "en": "Proofread a Tribute",
+        "ko": "헌사 교정하기"
+      },
+      "prompt": {
+        "en": "Correct the misspelled word “angil.”",
+        "ko": "철자가 틀린 “angil”을 고치세요."
+      },
+      "answers": [
+        "angel"
+      ],
+      "hint": {
+        "en": "Use a Unit 8 spelling pattern.",
+        "ko": "8단원 철자 규칙을 사용하세요."
+      },
+      "sourcePage": 45,
+      "kind": "fill"
+    },
+    {
+      "id": "pattern-il-1",
+      "section": {
+        "en": "Pattern Power",
+        "ko": "철자 규칙"
+      },
+      "prompt": {
+        "en": "Write the il word that names a group that makes decisions.",
+        "ko": "결정을 내리는 집단을 뜻하는 il 단어를 쓰세요."
+      },
+      "answers": [
+        "council"
+      ],
+      "hint": {
+        "en": "It sounds like counsel but has a different meaning.",
+        "ko": "counsel과 소리는 같지만 뜻이 다릅니다."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "pattern-il-2",
+      "section": {
+        "en": "Pattern Power",
+        "ko": "철자 규칙"
+      },
+      "prompt": {
+        "en": "Write the il word that can mean a student or part of an eye.",
+        "ko": "학생 또는 눈의 한 부분을 뜻하는 il 단어를 쓰세요."
+      },
+      "answers": [
+        "pupil"
+      ],
+      "hint": {
+        "en": "This word can mean a student or part of an eye.",
+        "ko": "이 단어는 학생 또는 눈의 한 부분을 뜻합니다."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "pattern-il-3",
+      "section": {
+        "en": "Pattern Power",
+        "ko": "철자 규칙"
+      },
+      "prompt": {
+        "en": "Write the il word that is the opposite of good.",
+        "ko": "good의 반대말인 il 단어를 쓰세요."
+      },
+      "answers": [
+        "evil"
+      ],
+      "hint": {
+        "en": "It means very bad or harmful.",
+        "ko": "매우 나쁘거나 해롭다는 뜻입니다."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "pattern-il-4",
+      "section": {
+        "en": "Pattern Power",
+        "ko": "철자 규칙"
+      },
+      "prompt": {
+        "en": "Write the il word for a preserved trace of ancient life.",
+        "ko": "고대 생물의 보존된 흔적을 뜻하는 il 단어를 쓰세요."
+      },
+      "answers": [
+        "fossil"
+      ],
+      "hint": {
+        "en": "It can be found in rock.",
+        "ko": "바위에서 발견할 수 있습니다."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "pattern-il-5",
+      "section": {
+        "en": "Pattern Power",
+        "ko": "철자 규칙"
+      },
+      "prompt": {
+        "en": "Write the il word that can mean polite or related to citizens' rights.",
+        "ko": "예의 바르거나 시민의 권리와 관련된다는 뜻의 il 단어를 쓰세요."
+      },
+      "answers": [
+        "civil"
+      ],
+      "hint": {
+        "en": "Think of a calm debate or citizens' rights.",
+        "ko": "차분한 토론이나 시민의 권리를 생각하세요."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "pattern-il-6",
+      "section": {
+        "en": "Pattern Power",
+        "ko": "철자 규칙"
+      },
+      "prompt": {
+        "en": "Write the il word for a cutout guide used to copy a design.",
+        "ko": "무늬를 옮길 때 쓰는 오려 낸 판을 뜻하는 il 단어를 쓰세요."
+      },
+      "answers": [
+        "stencil"
+      ],
+      "hint": {
+        "en": "Use it to draw repeated shapes.",
+        "ko": "같은 모양을 반복해서 그릴 때 사용합니다."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "word-study-7",
+      "section": {
+        "en": "Word Study",
+        "ko": "단어 관계"
+      },
+      "prompt": {
+        "en": "Write the spelling word related to royalty.",
+        "ko": " royalty와 관련된 철자 단어를 쓰세요."
+      },
+      "answers": [
+        "royal"
+      ],
+      "hint": {
+        "en": "Find the related word in the list.",
+        "ko": "목록에서 관련 단어를 찾으세요."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "word-study-8",
+      "section": {
+        "en": "Word Study",
+        "ko": "단어 관계"
+      },
+      "prompt": {
+        "en": "Write the spelling word related to festive.",
+        "ko": " festive와 관련된 철자 단어를 쓰세요."
+      },
+      "answers": [
+        "festival"
+      ],
+      "hint": {
+        "en": "Drop the final e before adding -al.",
+        "ko": "-al을 붙이기 전에 끝의 e를 빼세요."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "word-study-9",
+      "section": {
+        "en": "Word Study",
+        "ko": "단어 관계"
+      },
+      "prompt": {
+        "en": "Write the spelling word related to finally.",
+        "ko": " finally와 관련된 철자 단어를 쓰세요."
+      },
+      "answers": [
+        "final"
+      ],
+      "hint": {
+        "en": "Find the related word in the list.",
+        "ko": "목록에서 관련 단어를 찾으세요."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "word-study-10",
+      "section": {
+        "en": "Word Study",
+        "ko": "단어 관계"
+      },
+      "prompt": {
+        "en": "Write the spelling word related to loyalty.",
+        "ko": " loyalty와 관련된 철자 단어를 쓰세요."
+      },
+      "answers": [
+        "loyal"
+      ],
+      "hint": {
+        "en": "Find the related word in the list.",
+        "ko": "목록에서 관련 단어를 찾으세요."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "word-study-11",
+      "section": {
+        "en": "Word Study",
+        "ko": "단어 관계"
+      },
+      "prompt": {
+        "en": "Write the spelling word related to normalize.",
+        "ko": " normalize와 관련된 철자 단어를 쓰세요."
+      },
+      "answers": [
+        "normal"
+      ],
+      "hint": {
+        "en": "Find the related word in the list.",
+        "ko": "목록에서 관련 단어를 찾으세요."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "word-study-12",
+      "section": {
+        "en": "Word Study",
+        "ko": "단어 관계"
+      },
+      "prompt": {
+        "en": "Write the spelling word related to arrive.",
+        "ko": " arrive와 관련된 철자 단어를 쓰세요."
+      },
+      "answers": [
+        "arrival"
+      ],
+      "hint": {
+        "en": "Drop the final e before adding -al.",
+        "ko": "-al을 붙이기 전에 끝의 e를 빼세요."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "word-study-13",
+      "section": {
+        "en": "Word Study",
+        "ko": "단어 관계"
+      },
+      "prompt": {
+        "en": "Write the spelling word related to generalization.",
+        "ko": " generalization와 관련된 철자 단어를 쓰세요."
+      },
+      "answers": [
+        "general"
+      ],
+      "hint": {
+        "en": "Find the related word in the list.",
+        "ko": "목록에서 관련 단어를 찾으세요."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "word-study-14",
+      "section": {
+        "en": "Word Study",
+        "ko": "단어 관계"
+      },
+      "prompt": {
+        "en": "Write the spelling word related to addition.",
+        "ko": " addition와 관련된 철자 단어를 쓰세요."
+      },
+      "answers": [
+        "additional"
+      ],
+      "hint": {
+        "en": "Find the related word in the list.",
+        "ko": "목록에서 관련 단어를 찾으세요."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "word-building-15",
+      "section": {
+        "en": "Word Building",
+        "ko": "단어 만들기"
+      },
+      "prompt": {
+        "en": "Change or remove letters in nationality to make a spelling word.",
+        "ko": "nationality의 글자를 바꾸거나 빼서 철자 단어를 만드세요."
+      },
+      "answers": [
+        "rational"
+      ],
+      "hint": {
+        "en": "Use a word from the Unit 8 list.",
+        "ko": "8단원 목록의 단어를 쓰세요."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "word-building-16",
+      "section": {
+        "en": "Word Building",
+        "ko": "단어 만들기"
+      },
+      "prompt": {
+        "en": "Change or remove letters in mural to make a spelling word.",
+        "ko": "mural의 글자를 바꾸거나 빼서 철자 단어를 만드세요."
+      },
+      "answers": [
+        "rural"
+      ],
+      "hint": {
+        "en": "Use a word from the Unit 8 list.",
+        "ko": "8단원 목록의 단어를 쓰세요."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "word-building-17",
+      "section": {
+        "en": "Word Building",
+        "ko": "단어 만들기"
+      },
+      "prompt": {
+        "en": "Change or remove letters in tumble to make a spelling word.",
+        "ko": "tumble의 글자를 바꾸거나 빼서 철자 단어를 만드세요."
+      },
+      "answers": [
+        "humble"
+      ],
+      "hint": {
+        "en": "Use a word from the Unit 8 list.",
+        "ko": "8단원 목록의 단어를 쓰세요."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "word-building-18",
+      "section": {
+        "en": "Word Building",
+        "ko": "단어 만들기"
+      },
+      "prompt": {
+        "en": "Change or remove letters in tangle to make a spelling word.",
+        "ko": "tangle의 글자를 바꾸거나 빼서 철자 단어를 만드세요."
+      },
+      "answers": [
+        "angle"
+      ],
+      "hint": {
+        "en": "Use a word from the Unit 8 list.",
+        "ko": "8단원 목록의 단어를 쓰세요."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "word-building-19",
+      "section": {
+        "en": "Word Building",
+        "ko": "단어 만들기"
+      },
+      "prompt": {
+        "en": "Change or remove letters in cancel to make a spelling word.",
+        "ko": "cancel의 글자를 바꾸거나 빼서 철자 단어를 만드세요."
+      },
+      "answers": [
+        "counsel"
+      ],
+      "hint": {
+        "en": "Use a word from the Unit 8 list.",
+        "ko": "8단원 목록의 단어를 쓰세요."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "word-building-20",
+      "section": {
+        "en": "Word Building",
+        "ko": "단어 만들기"
+      },
+      "prompt": {
+        "en": "Change or remove letters in billable to make a spelling word.",
+        "ko": "billable의 글자를 바꾸거나 빼서 철자 단어를 만드세요."
+      },
+      "answers": [
+        "syllable"
+      ],
+      "hint": {
+        "en": "Use a word from the Unit 8 list.",
+        "ko": "8단원 목록의 단어를 쓰세요."
+      },
+      "sourcePage": 46,
+      "kind": "fill"
+    },
+    {
+      "id": "reading-1",
+      "section": {
+        "en": "Informational Text: Science",
+        "ko": "정보 글: 과학"
+      },
+      "prompt": {
+        "en": "What did Sue Hendrickson first see at the base of the cliff?",
+        "ko": "Sue Hendrickson은 절벽 아래에서 처음 무엇을 보았나요?"
+      },
+      "answers": [
+        "She first saw several pieces of bone."
+      ],
+      "hint": {
+        "en": "Find the first detail after she walked along the cliff.",
+        "ko": "절벽을 따라 걷는 장면의 첫 단서를 찾으세요."
+      },
+      "sourcePage": 47,
+      "kind": "open-response",
+      "modelAnswer": {
+        "en": "She first saw several pieces of bone.",
+        "ko": "그녀는 먼저 여러 뼛조각을 보았습니다."
+      }
+    },
+    {
+      "id": "reading-2",
+      "section": {
+        "en": "Informational Text: Science",
+        "ko": "정보 글: 과학"
+      },
+      "prompt": {
+        "en": "What did a panel of experts agree Sue had found in the cliff?",
+        "ko": "전문가들은 Sue가 절벽에서 무엇을 찾았다고 판단했나요?"
+      },
+      "answers": [
+        "They agreed that she had found a huge, nearly complete Tyrannosaurus rex."
+      ],
+      "hint": {
+        "en": "Use the experts’ conclusion.",
+        "ko": "전문가들의 결론을 사용하세요."
+      },
+      "sourcePage": 47,
+      "kind": "open-response",
+      "modelAnswer": {
+        "en": "They agreed that she had found a huge, nearly complete Tyrannosaurus rex.",
+        "ko": "그들은 그녀가 거의 완전한 거대한 티라노사우루스 렉스를 찾았다고 판단했습니다."
+      }
+    },
+    {
+      "id": "reading-3",
+      "section": {
+        "en": "Informational Text: Science",
+        "ko": "정보 글: 과학"
+      },
+      "prompt": {
+        "en": "Why was scientific counsel needed after the fossil arrived at the museum?",
+        "ko": "화석이 박물관에 도착한 뒤 과학적 조언이 왜 필요했나요?"
+      },
+      "answers": [
+        "It was a huge, nearly complete T. rex, and removing the rock from its bones took about 25,000 hours."
+      ],
+      "hint": {
+        "en": "Explain what made this fossil unusual and difficult to prepare.",
+        "ko": "이 화석이 특별했고 준비하기 어려웠던 이유를 설명하세요."
+      },
+      "sourcePage": 47,
+      "kind": "open-response",
+      "modelAnswer": {
+        "en": "It was a huge, nearly complete T. rex, and removing the rock from its bones took about 25,000 hours.",
+        "ko": "거의 완전한 거대한 티라노사우루스 렉스였고, 뼈에서 바위를 제거하는 데 약 25,000시간이 걸렸기 때문입니다."
+      }
+    }
+  ],
+  "writing": {
+    "sourcePage": 45,
+    "title": {
+      "en": "Literary Text: Proofread a Tribute",
+      "ko": "문학 글: 헌사 교정하기"
+    },
+    "original": {
+      "en": "The newest pupel in my class is Ginny. although in generel she is humbil about it, Ginny is a marvul at math. I needed Tutoring in math, and Ginny was a loyil friend. With her help, I got an A on the finel exam. Ginny's councel helped me scrambel through even the most difficult problems! Friendship is easy when life is normel, but we sometimes a friend has to be more like an angil.",
+      "ko": "우리 반의 새 학생은 Ginny입니다. 대체로 Ginny는 겸손하지만 수학에서는 놀라운 학생입니다. 나는 수학 지도가 필요했고 Ginny는 충실한 친구였습니다. Ginny의 도움으로 기말시험에서 A를 받았습니다. Ginny의 조언 덕분에 매우 어려운 문제도 헤쳐 나갔습니다. 평소에는 우정이 쉽지만 때로는 친구가 천사처럼 도와야 합니다."
+    },
+    "corrected": {
+      "en": "The newest pupil in my class is Ginny. Although in general she is humble about it, Ginny is a marvel at math. I needed tutoring in math, and Ginny was a loyal friend. With her help, I got an A on the final exam. Ginny's counsel helped me scramble through even the most difficult problems! Friendship is easy when life is normal, but sometimes a friend has to be more like an angel.",
+      "ko": "우리 반의 새 학생은 Ginny입니다. 대체로 Ginny는 겸손하지만 수학에서는 놀라운 학생입니다. 나는 수학 지도가 필요했고 Ginny는 충실한 친구였습니다. Ginny의 도움으로 기말시험에서 A를 받았습니다. Ginny의 조언 덕분에 어려운 문제도 헤쳐 나갔습니다. 평소에는 우정이 쉽지만 때로는 친구가 천사처럼 도와야 합니다."
+    },
+    "notes": [
+      {
+        "en": "Correct 10 misspellings: pupel, generel, humbil, marvul, loyil, finel, councel, scrambel, normel, and angil.",
+        "ko": "철자가 틀린 단어 10개를 고치세요: pupel, generel, humbil, marvul, loyil, finel, councel, scrambel, normel, angil."
+      },
+      {
+        "en": "Apply the printed proofreading marks: indent, capitalize Although, lowercase tutoring, delete we, and add the final period.",
+        "ko": "교정 부호에 따라 들여쓰고 Although를 대문자로 시작하세요. Tutoring을 소문자로 고치고 we를 지운 뒤 마지막 마침표를 넣으세요."
+      }
+    ]
+  },
+  "reading": {
+    "title": {
+      "en": "Informational Text: Science — Sue the T. rex",
+      "ko": "정보 글: 과학 — 티라노사우루스 렉스 Sue"
+    },
+    "sourcePage": 47,
+    "text": {
+      "en": "In August 1990, a team of scientists had been hunting for fossils on a parcel of land in South Dakota. When the team went into town for truck repairs one day, Sue Hendrickson stayed behind to continue the search. While walking along the base of a cliff, Sue spotted several pieces of bone. Then she looked up and saw additional bones sticking out of the side of the cliff. She had to scramble up the rocks to get a closer look. She thought the bones were from a Tyrannosaurus rex. Was it possible? A panel of experts said yes. Sue had found a huge, nearly complete T. rex. The Field Museum in Chicago eventually bought the dinosaur fossil. After its arrival at the museum, scientific counsel was needed. This was not a normal fossil—it was a marvel. Removal of the rock attached to the bones took an incredible 25,000 hours of work. The fossil was put on display at the museum. It continues to be the largest, most complete Tyrannosaurus rex specimen ever found.",
+      "ko": "1990년 8월, 과학자 한 팀이 사우스다코타의 한 땅에서 화석을 찾고 있었습니다. 어느 날 팀이 트럭 수리를 위해 마을로 갔을 때 Sue Hendrickson은 남아 수색을 계속했습니다. Sue는 절벽 아래를 걷다가 여러 뼛조각을 발견했습니다. 위를 올려다보니 절벽 옆면에서 추가 뼈들이 튀어나와 있었습니다. 더 가까이 보려고 바위를 기어올라야 했습니다. Sue는 그 뼈들이 티라노사우루스 렉스의 것이라고 생각했습니다. 정말 가능했을까요? 전문가들은 그렇다고 판단했습니다. Sue는 거의 완전한 거대한 티라노사우루스 렉스를 발견했습니다. 시카고 필드 박물관은 나중에 그 공룡 화석을 구입했습니다. 화석이 박물관에 도착한 뒤 과학적 조언이 필요했습니다. 이것은 보통 화석이 아니라 경이로운 화석이었습니다. 뼈에 붙은 바위를 제거하는 데 무려 25,000시간이 걸렸습니다. 화석은 박물관에 전시되었습니다. 교과서는 이 화석을 당시까지 발견된 가장 크고 완전한 티라노사우루스 렉스 표본으로 설명합니다."
+    },
+    "note": {
+      "en": "The final ranking sentence is a historical claim reproduced from the supplied textbook page. This lesson does not present it as a current ranking.",
+      "ko": "마지막 순위 문장은 제공된 교과서의 역사적 서술입니다. 이 수업은 이를 현재 순위로 단정하지 않습니다."
+    }
+  },
+  "presentation": {
+    "hero": {
+      "title": {
+        "en": "One ending sound. Four spellings.",
+        "ko": "하나의 끝소리, 네 가지 철자"
+      },
+      "intro": {
+        "en": "Listen for /əl/, then check al, el, il, or le.",
+        "ko": "/əl/을 듣고 al, el, il, le 중 어떤 철자인지 확인하세요."
+      },
+      "exampleFamily": "ending-el"
+    },
+    "weeklyPlan": [
+      {
+        "en": "Hear and sort the 20 core words",
+        "ko": "기본 단어 20개를 듣고 분류하기"
+      },
+      {
+        "en": "Compare angel, angle, council, and counsel",
+        "ko": "angel, angle, council, counsel 비교하기"
+      },
+      {
+        "en": "Learn 16 extension words",
+        "ko": "확장 단어 16개 배우기"
+      },
+      {
+        "en": "Spell and repeat three expressions",
+        "ko": "철자를 쓰고 표현 3개 따라 말하기"
+      },
+      {
+        "en": "Review textbook activities",
+        "ko": "교과서 활동 복습하기"
+      }
+    ]
+  },
+  "contrasts": [
+    {
+      "id": "angel-angle",
+      "left": "angel",
+      "right": "angle",
+      "title": {
+        "en": "Listen: angel or angle?",
+        "ko": "들어 보세요: 천사일까요, 각일까요?"
+      },
+      "explanation": {
+        "en": "Angel has /eɪ/ and /dʒ/. Angle has /æ/ and /ŋɡ/. Listen to both before you spell.",
+        "ko": "angel은 /eɪ/와 /dʒ/, angle은 /æ/와 /ŋɡ/ 소리가 나요. 두 발음을 듣고 철자를 구분하세요."
+      }
+    },
+    {
+      "id": "council-counsel",
+      "left": "council",
+      "right": "counsel",
+      "title": {
+        "en": "Same sound, different meanings",
+        "ko": "소리는 같고 뜻은 달라요"
+      },
+      "explanation": {
+        "en": "Council is a group of people. Counsel is advice or the action of advising. Use the meaning to choose the spelling.",
+        "ko": "council은 협의회예요. counsel은 조언 또는 조언하다라는 뜻이에요. 뜻을 보고 철자를 고르세요."
+      }
+    }
+  ]
+}

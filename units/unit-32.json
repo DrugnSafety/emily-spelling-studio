@@ -1,0 +1,2425 @@
+{
+  "id": "unit-32",
+  "number": 32,
+  "title": {
+    "en": "Unit 32 Word Study",
+    "ko": "32단원 단어 학습"
+  },
+  "topic": {
+    "en": "Suffixes: -ous, -ish, -ant, -ic",
+    "ko": "접미사: -ous, -ish, -ant, -ic"
+  },
+  "overview": {
+    "en": "Add adjective-forming suffixes and notice spelling changes in the base word.",
+    "ko": "형용사를 만드는 접미사를 붙이고 기본 단어의 철자 변화를 살펴봅니다."
+  },
+  "sourcePages": [
+    178,
+    179,
+    180,
+    181,
+    182,
+    183
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u32r2",
+    "status": "metadata-imported-audio-not-playback-verified",
+    "note": {
+      "en": "Publisher metadata supports word and context matching. Audio playback has not been verified in this draft.",
+      "ko": "출판사 메타데이터로 단어와 문장을 대조했습니다. 이 초안에서는 음원 재생을 검증하지 않았습니다."
+    }
+  },
+  "words": [
+    {
+      "id": "childish",
+      "word": "childish",
+      "core": true,
+      "meaning": {
+        "en": "behaving in an immature way",
+        "ko": "어른답지 못하고 유치하게 행동하는"
+      },
+      "ipa": "/ˈtʃaɪldɪʃ/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "It is childish to stomp off like that.",
+          "ko": "그렇게 발을 구르는 것은 유치하다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "childish behavior",
+          "ko": "유치한 행동",
+          "source": "original"
+        },
+        {
+          "en": "a childish argument",
+          "ko": "유치한 말다툼",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/childish-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "His childish actions made us laugh.",
+        "ko": "그의 유치한 행동은 우리를 웃게 만들었다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/childish-context-g5.mp3",
+        "audioText": "His childish actions made us laugh.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "joyous",
+      "word": "joyous",
+      "core": true,
+      "meaning": {
+        "en": "full of joy",
+        "ko": "기쁨으로 가득한"
+      },
+      "ipa": "/ˈdʒɔɪəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Singing can be a joyous experience.",
+          "ko": "노래하는 것은 즐거운 경험이 될 수 있습니다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "a joyous celebration",
+          "ko": "기쁨에 찬 축하 행사",
+          "source": "original"
+        },
+        {
+          "en": "a joyous experience",
+          "ko": "즐거운 경험",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/joyous-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Singing can be a joyous experience.",
+        "ko": "노래하는 것은 즐거운 경험이 될 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/joyous-context-g5.mp3",
+        "audioText": "Singing can be a joyous experience.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "energetic",
+      "word": "energetic",
+      "core": true,
+      "meaning": {
+        "en": "active and full of energy",
+        "ko": "활동적이고 활기가 넘치는"
+      },
+      "ipa": "/ˌenərˈdʒetɪk/",
+      "stress": "third syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Pip is an active, energetic puppy.",
+          "ko": "핍은 활동적이고 활력이 넘치는 강아지입니다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "an energetic puppy",
+          "ko": "활기찬 강아지",
+          "source": "original"
+        },
+        {
+          "en": "feel energetic today",
+          "ko": "오늘 활력이 넘치다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/energetic-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Hayley is an active, energetic girl.",
+        "ko": "헤일리는 활동적이고 활력이 넘치는 소녀입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/energetic-context-g5.mp3",
+        "audioText": "Hayley is an active, energetic girl.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "bluish",
+      "word": "bluish",
+      "core": true,
+      "meaning": {
+        "en": "slightly blue",
+        "ko": "약간 푸른빛을 띠는"
+      },
+      "ipa": "/ˈbluːɪʃ/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "My lips turned bluish in the icy sea.",
+          "ko": "얼음 바다에 내 입술이 파랗게 변했습니다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "a bluish light",
+          "ko": "푸르스름한 빛",
+          "source": "original"
+        },
+        {
+          "en": "bluish lips",
+          "ko": "푸르스름한 입술",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bluish-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "My lips turned bluish in the icy sea.",
+        "ko": "얼음 바다에 내 입술이 파랗게 변했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bluish-context-g5.mp3",
+        "audioText": "My lips turned bluish in the icy sea.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "pleasant",
+      "word": "pleasant",
+      "core": true,
+      "meaning": {
+        "en": "enjoyable or agreeable",
+        "ko": "즐겁고 기분 좋은"
+      },
+      "ipa": "/ˈplezənt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A springtime stroll is pleasant.",
+          "ko": "봄날의 산책은 즐겁습니다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "pleasant weather",
+          "ko": "쾌적한 날씨",
+          "source": "original"
+        },
+        {
+          "en": "a pleasant walk",
+          "ko": "기분 좋은 산책",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pleasant-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "A springtime stroll is pleasant.",
+        "ko": "봄날의 산책은 즐겁습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pleasant-context-g5.mp3",
+        "audioText": "A springtime stroll is pleasant.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "basic",
+      "word": "basic",
+      "core": true,
+      "meaning": {
+        "en": "forming the simplest or most necessary part",
+        "ko": "가장 단순하거나 필수적인 기초의"
+      },
+      "ipa": "/ˈbeɪsɪk/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We will start with basic algebra.",
+          "ko": "우리는 기본적인 대수부터 시작하겠습니다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "basic algebra",
+          "ko": "기초 대수학",
+          "source": "original"
+        },
+        {
+          "en": "basic skills",
+          "ko": "기초 기술",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/basic-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "We will start with basic algebra.",
+        "ko": "우리는 기본적인 대수부터 시작하겠습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/basic-context-g5.mp3",
+        "audioText": "We will start with basic algebra.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "humorous",
+      "word": "humorous",
+      "core": true,
+      "meaning": {
+        "en": "funny and amusing",
+        "ko": "재미있고 익살스러운"
+      },
+      "ipa": "/ˈhjuːmərəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The humorous book made me laugh.",
+          "ko": "재미있는 책이 나를 웃게 만들었다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "a humorous book",
+          "ko": "유머러스한 책",
+          "source": "original"
+        },
+        {
+          "en": "a humorous story",
+          "ko": "재미있는 이야기",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/humorous-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The humorous book made me laugh.",
+        "ko": "재미있는 책이 나를 웃게 만들었다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/humorous-context-g5.mp3",
+        "audioText": "The humorous book made me laugh.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "stylish",
+      "word": "stylish",
+      "core": true,
+      "meaning": {
+        "en": "fashionable and attractive",
+        "ko": "유행에 맞고 멋스러운"
+      },
+      "ipa": "/ˈstaɪlɪʃ/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "That hat was stylish in the fifties.",
+          "ko": "그 모자는 50년대에 유행했어요.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "a stylish hat",
+          "ko": "멋진 모자",
+          "source": "original"
+        },
+        {
+          "en": "look stylish",
+          "ko": "세련되어 보이다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/stylish-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "That hat was stylish in the fifties.",
+        "ko": "그 모자는 50년대에 유행했어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/stylish-context-g5.mp3",
+        "audioText": "That hat was stylish in the fifties.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "cubic",
+      "word": "cubic",
+      "core": true,
+      "meaning": {
+        "en": "relating to a cube or a unit measured in three dimensions",
+        "ko": "정육면체 또는 세제곱 단위와 관련된"
+      },
+      "ipa": "/ˈkjuːbɪk/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The jar’s volume is a cubic meter.",
+          "ko": "항아리의 부피는 1입방미터입니다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "a cubic meter",
+          "ko": "세제곱미터",
+          "source": "original"
+        },
+        {
+          "en": "cubic volume",
+          "ko": "세제곱 부피",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cubic-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The jar’s volume is a cubic meter.",
+        "ko": "항아리의 부피는 1입방미터입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cubic-context-g5.mp3",
+        "audioText": "The jar’s volume is a cubic meter.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "dramatic",
+      "word": "dramatic",
+      "core": true,
+      "meaning": {
+        "en": "exciting, striking, or related to drama",
+        "ko": "극적이거나 인상적인"
+      },
+      "ipa": "/drəˈmætɪk/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The dramatic scenes were moving.",
+          "ko": "극적인 장면이 감동적이었습니다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "a dramatic scene",
+          "ko": "극적인 장면",
+          "source": "original"
+        },
+        {
+          "en": "a dramatic change",
+          "ko": "큰 변화",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dramatic-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The dramatic scenes were moving.",
+        "ko": "극적인 장면이 감동적이었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dramatic-context-g5.mp3",
+        "audioText": "The dramatic scenes were moving.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "marvelous",
+      "word": "marvelous",
+      "core": true,
+      "meaning": {
+        "en": "extremely good or wonderful",
+        "ko": "매우 훌륭하고 놀라운"
+      },
+      "ipa": "/ˈmɑːrvələs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We had a marvelous time today.",
+          "ko": "오늘 우리는 정말 즐거운 시간을 보냈습니다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "a marvelous time",
+          "ko": "정말 즐거운 시간",
+          "source": "original"
+        },
+        {
+          "en": "a marvelous idea",
+          "ko": "훌륭한 생각",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/marvelous-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Mom and I had a marvelous time.",
+        "ko": "엄마와 나는 정말 즐거운 시간을 보냈어요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/marvelous-context-g5.mp3",
+        "audioText": "Mom and I had a marvelous time.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "famous",
+      "word": "famous",
+      "core": true,
+      "meaning": {
+        "en": "known by many people",
+        "ko": "많은 사람에게 알려진, 유명한"
+      },
+      "ipa": "/ˈfeɪməs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The Mona Lisa is a famous painting.",
+          "ko": "모나리자는 유명한 그림이다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "a famous painting",
+          "ko": "유명한 그림",
+          "source": "original"
+        },
+        {
+          "en": "a famous scientist",
+          "ko": "유명한 과학자",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/famous-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The Mona Lisa is a famous painting.",
+        "ko": "모나리자는 유명한 그림이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/famous-context-g5.mp3",
+        "audioText": "The Mona Lisa is a famous painting.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "adventurous",
+      "word": "adventurous",
+      "core": true,
+      "meaning": {
+        "en": "willing to try new, exciting, or risky things",
+        "ko": "새롭고 흥미롭거나 위험한 일을 기꺼이 해 보는"
+      },
+      "ipa": "/ədˈventʃərəs/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 11,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A sailor needs an adventurous spirit.",
+          "ko": "선원에게는 모험심이 필요합니다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "an adventurous spirit",
+          "ko": "모험심",
+          "source": "original"
+        },
+        {
+          "en": "an adventurous traveler",
+          "ko": "모험을 즐기는 여행자",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/adventurous-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "A sailor needs an adventurous spirit.",
+        "ko": "선원에게는 모험심이 필요합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/adventurous-context-g5.mp3",
+        "audioText": "A sailor needs an adventurous spirit.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "vacant",
+      "word": "vacant",
+      "core": true,
+      "meaning": {
+        "en": "empty and not being used",
+        "ko": "비어 있고 사용되지 않는"
+      },
+      "ipa": "/ˈveɪkənt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "This garden was once a vacant lot.",
+          "ko": "이 정원은 한때 공터였습니다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "a vacant lot",
+          "ko": "빈 땅",
+          "source": "original"
+        },
+        {
+          "en": "a vacant seat",
+          "ko": "빈자리",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vacant-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "This garden was once a vacant lot.",
+        "ko": "이 정원은 한때 공터였습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vacant-context-g5.mp3",
+        "audioText": "This garden was once a vacant lot.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "dangerous",
+      "word": "dangerous",
+      "core": true,
+      "meaning": {
+        "en": "likely to cause harm or injury",
+        "ko": "해나 부상을 일으킬 위험이 있는"
+      },
+      "ipa": "/ˈdeɪndʒərəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Toys on stairs are dangerous.",
+          "ko": "계단 위의 장난감은 위험합니다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "a dangerous road",
+          "ko": "위험한 도로",
+          "source": "original"
+        },
+        {
+          "en": "dangerous chemicals",
+          "ko": "위험한 화학 물질",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dangerous-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Toys on stairs are dangerous.",
+        "ko": "계단 위의 장난감은 위험합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/dangerous-context-g5.mp3",
+        "audioText": "Toys on stairs are dangerous.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "radiant",
+      "word": "radiant",
+      "core": true,
+      "meaning": {
+        "en": "shining brightly or showing great happiness",
+        "ko": "밝게 빛나거나 기쁨이 넘치는"
+      },
+      "ipa": "/ˈreɪdiənt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The sky was radiant over the lake.",
+          "ko": "호수 위로 하늘이 빛났다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "a radiant sky",
+          "ko": "빛나는 하늘",
+          "source": "original"
+        },
+        {
+          "en": "a radiant smile",
+          "ko": "환한 미소",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/radiant-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The bride and groom are radiant.",
+        "ko": "신랑신부가 빛나네요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/radiant-context-g5.mp3",
+        "audioText": "The bride and groom are radiant.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "vigorous",
+      "word": "vigorous",
+      "core": true,
+      "meaning": {
+        "en": "strong, healthy, and energetic",
+        "ko": "강하고 건강하며 활기찬"
+      },
+      "ipa": "/ˈvɪɡərəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I went for a vigorous swim.",
+          "ko": "나는 힘차게 수영했습니다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "vigorous exercise",
+          "ko": "격렬한 운동",
+          "source": "original"
+        },
+        {
+          "en": "a vigorous swim",
+          "ko": "힘찬 수영",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vigorous-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "He is a vigorous man, full of life.",
+        "ko": "그는 활력이 넘치고 활력이 넘치는 사람입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vigorous-context-g5.mp3",
+        "audioText": "He is a vigorous man, full of life.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "foolish",
+      "word": "foolish",
+      "core": true,
+      "meaning": {
+        "en": "showing poor judgment",
+        "ko": "판단이 어리석은"
+      },
+      "ipa": "/ˈfuːlɪʃ/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "It is foolish to destroy a friendship.",
+          "ko": "우정을 파괴하는 것은 어리석은 일입니다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "a foolish mistake",
+          "ko": "어리석은 실수",
+          "source": "original"
+        },
+        {
+          "en": "a foolish decision",
+          "ko": "어리석은 결정",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/foolish-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "It is foolish to destroy a friendship.",
+        "ko": "우정을 파괴하는 것은 어리석은 일입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/foolish-context-g5.mp3",
+        "audioText": "It is foolish to destroy a friendship.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "mysterious",
+      "word": "mysterious",
+      "core": true,
+      "meaning": {
+        "en": "difficult to understand or explain",
+        "ko": "이해하거나 설명하기 어려운 신비한"
+      },
+      "ipa": "/mɪˈstɪriəs/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A mysterious ship appeared at night.",
+          "ko": "밤에 신비한 배가 나타났습니다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "a mysterious ship",
+          "ko": "수수께끼 같은 배",
+          "source": "original"
+        },
+        {
+          "en": "a mysterious sound",
+          "ko": "정체를 알 수 없는 소리",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mysterious-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "A mysterious ship appeared at night.",
+        "ko": "밤에 신비한 배가 나타났습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mysterious-context-g5.mp3",
+        "audioText": "A mysterious ship appeared at night.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "selfish",
+      "word": "selfish",
+      "core": true,
+      "meaning": {
+        "en": "caring only about yourself and not others",
+        "ko": "다른 사람보다 자기만 생각하는 이기적인"
+      },
+      "ipa": "/ˈselfɪʃ/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "They were selfish not to offer help.",
+          "ko": "그들은 도움을 제공하지 않는 이기적이었습니다.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "en": "selfish behavior",
+          "ko": "이기적인 행동",
+          "source": "original"
+        },
+        {
+          "en": "a selfish choice",
+          "ko": "이기적인 선택",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/selfish-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "They were selfish not to offer help.",
+        "ko": "그들은 도움을 제공하지 않는 이기적이었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/selfish-context-g5.mp3",
+        "audioText": "They were selfish not to offer help.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "gigantic",
+      "word": "gigantic",
+      "core": false,
+      "meaning": {
+        "en": "extremely large",
+        "ko": "엄청나게 큰"
+      },
+      "ipa": "/dʒaɪˈɡæntɪk/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I looked up at the gigantic Ferris wheel.",
+          "ko": "나는 거대한 관람차를 올려다보았다.",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "a gigantic wave",
+          "ko": "거대한 파도",
+          "source": "original"
+        },
+        {
+          "en": "a gigantic building",
+          "ko": "엄청나게 큰 건물",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/gigantic-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I looked up at the gigantic Ferris wheel.",
+        "ko": "나는 거대한 관람차를 올려다보았다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/gigantic-context-g5.mp3",
+        "audioText": "I looked up at the gigantic Ferris wheel.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "arctic",
+      "word": "arctic",
+      "core": false,
+      "meaning": {
+        "en": "relating to the very cold region around the North Pole",
+        "ko": "북극 주변의 매우 추운 지역과 관련된"
+      },
+      "ipa": "/ˈɑːrktɪk/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The arctic wind blew nonstop.",
+          "ko": "북극 바람이 쉬지 않고 불었다.",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "arctic weather",
+          "ko": "북극의 날씨",
+          "source": "original"
+        },
+        {
+          "en": "an arctic fox",
+          "ko": "북극여우",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/arctic-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The arctic wind blew nonstop.",
+        "ko": "북극 바람이 쉬지 않고 불었다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/arctic-context-g5.mp3",
+        "audioText": "The arctic wind blew nonstop.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "boyish",
+      "word": "boyish",
+      "core": false,
+      "meaning": {
+        "en": "resembling or typical of a boy",
+        "ko": "소년 같은"
+      },
+      "ipa": "/ˈbɔɪɪʃ/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "His boyish smile made him seem so much younger than his age.",
+          "ko": "그의 소년 같은 미소는 그를 나이보다 훨씬 어려 보이게 만들었다.",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "a boyish smile",
+          "ko": "소년 같은 미소",
+          "source": "original"
+        },
+        {
+          "en": "boyish excitement",
+          "ko": "소년 같은 들뜸",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/boyish-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "His boyish smile made him seem so much younger than his age.",
+        "ko": "그의 소년 같은 미소는 그를 나이보다 훨씬 어려 보이게 만들었다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/boyish-context-g5.mp3",
+        "audioText": "His boyish smile made him seem so much younger than his age.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "historic",
+      "word": "historic",
+      "core": false,
+      "meaning": {
+        "en": "important in history",
+        "ko": "역사적으로 중요한"
+      },
+      "ipa": "/hɪˈstɔːrɪk/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "This plaque is a memorial to the historic event.",
+          "ko": "이 명판은 역사적인 사건을 기념하는 기념물입니다.",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "a historic event",
+          "ko": "역사적인 사건",
+          "source": "original"
+        },
+        {
+          "en": "a historic building",
+          "ko": "역사적으로 중요한 건물",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/historic-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "This plaque is a memorial to the historic event.",
+        "ko": "이 명판은 역사적인 사건을 기념하는 기념물입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/historic-context-g5.mp3",
+        "audioText": "This plaque is a memorial to the historic event.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "british",
+      "word": "British",
+      "core": false,
+      "meaning": {
+        "en": "relating to Great Britain or the United Kingdom",
+        "ko": "영국과 관련된"
+      },
+      "ipa": "/ˈbrɪtɪʃ/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Did you know that the chocolate bar is a British invention?",
+          "ko": "초콜릿바가 영국의 발명품이라는 사실을 알고 계셨나요?",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "British history",
+          "ko": "영국 역사",
+          "source": "original"
+        },
+        {
+          "en": "a British writer",
+          "ko": "영국 작가",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/British-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Did you know that the chocolate bar is a British invention?",
+        "ko": "초콜릿바가 영국의 발명품이라는 사실을 알고 계셨나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/British-context-g5.mp3",
+        "audioText": "Did you know that the chocolate bar is a British invention?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "graphic",
+      "word": "graphic",
+      "core": false,
+      "meaning": {
+        "en": "relating to pictures, diagrams, or visual design",
+        "ko": "그림, 도표 또는 시각 디자인과 관련된"
+      },
+      "ipa": "/ˈɡræfɪk/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The graphic on this page shows all the muscles in the human body.",
+          "ko": "이 페이지의 그래픽은 인체의 모든 근육을 보여줍니다.",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "a graphic design",
+          "ko": "그래픽 디자인",
+          "source": "original"
+        },
+        {
+          "en": "a graphic organizer",
+          "ko": "시각적 구성표",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/graphic-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The graphic on this page shows all the muscles in the human body.",
+        "ko": "이 페이지의 그래픽은 인체의 모든 근육을 보여줍니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/graphic-context-g5.mp3",
+        "audioText": "The graphic on this page shows all the muscles in the human body.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "curious",
+      "word": "curious",
+      "core": false,
+      "meaning": {
+        "en": "eager to know or learn something",
+        "ko": "무언가를 알고 배우고 싶어 하는 호기심 많은"
+      },
+      "ipa": "/ˈkjʊriəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Are you curious about who won the contest?",
+          "ko": "누가 대회에서 우승했는지 궁금하시죠?",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "a curious child",
+          "ko": "호기심 많은 아이",
+          "source": "original"
+        },
+        {
+          "en": "curious about space",
+          "ko": "우주에 대해 궁금한",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/curious-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Are you curious about who won the contest?",
+        "ko": "누가 대회에서 우승했는지 궁금하시죠?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/curious-context-g5.mp3",
+        "audioText": "Are you curious about who won the contest?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "mountainous",
+      "word": "mountainous",
+      "core": false,
+      "meaning": {
+        "en": "having many mountains",
+        "ko": "산이 많은"
+      },
+      "ipa": "/ˈmaʊntənəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 11,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "This mountainous region is a favorite for outdoor enthusiasts.",
+          "ko": "이 산악 지역은 야외 활동을 좋아하는 사람들이 선호하는 곳입니다.",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "a mountainous region",
+          "ko": "산악 지역",
+          "source": "original"
+        },
+        {
+          "en": "mountainous terrain",
+          "ko": "산이 많은 지형",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mountainous-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "This mountainous region is a favorite for outdoor enthusiasts.",
+        "ko": "이 산악 지역은 야외 활동을 좋아하는 사람들이 선호하는 곳입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/mountainous-context-g5.mp3",
+        "audioText": "This mountainous region is a favorite for outdoor enthusiasts.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "fragrant",
+      "word": "fragrant",
+      "core": false,
+      "meaning": {
+        "en": "having a pleasant smell",
+        "ko": "향기로운"
+      },
+      "ipa": "/ˈfreɪɡrənt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Fragrant flowers lined the garden path.",
+          "ko": "정원 길가에 향기로운 꽃이 피어 있었습니다.",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "fragrant flowers",
+          "ko": "향기로운 꽃들",
+          "source": "original"
+        },
+        {
+          "en": "fragrant tea",
+          "ko": "향긋한 차",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/fragrant-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Fragrant flowers lined the garden path.",
+        "ko": "정원 길가에 향기로운 꽃이 피어 있었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/fragrant-context-g5.mp3",
+        "audioText": "Fragrant flowers lined the garden path.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "tremendous",
+      "word": "tremendous",
+      "core": false,
+      "meaning": {
+        "en": "very great in amount, size, or quality",
+        "ko": "양, 크기, 정도가 엄청난"
+      },
+      "ipa": "/trəˈmendəs/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "It took tremendous effort to finish the race.",
+          "ko": "경주를 마치는 데는 엄청난 노력이 필요했습니다.",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "a tremendous effort",
+          "ko": "엄청난 노력",
+          "source": "original"
+        },
+        {
+          "en": "tremendous progress",
+          "ko": "큰 발전",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tremendous-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "It took tremendous effort to finish the race.",
+        "ko": "경주를 마치는 데는 엄청난 노력이 필요했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tremendous-context-g5.mp3",
+        "audioText": "It took tremendous effort to finish the race.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "reluctant",
+      "word": "reluctant",
+      "core": false,
+      "meaning": {
+        "en": "unwilling or hesitant",
+        "ko": "내키지 않거나 망설이는"
+      },
+      "ipa": "/rɪˈlʌktənt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I was reluctant to try the new food.",
+          "ko": "새로운 음식을 먹어보기가 꺼려지더라구요.",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "reluctant to leave",
+          "ko": "떠나기를 꺼리는",
+          "source": "original"
+        },
+        {
+          "en": "a reluctant answer",
+          "ko": "마지못한 대답",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reluctant-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "I was reluctant to try the new food.",
+        "ko": "새로운 음식을 먹어보기가 꺼려지더라구요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/reluctant-context-g5.mp3",
+        "audioText": "I was reluctant to try the new food.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "extravagant",
+      "word": "extravagant",
+      "core": false,
+      "meaning": {
+        "en": "costing or using more than is reasonable",
+        "ko": "지나치게 비싸거나 낭비가 심한"
+      },
+      "ipa": "/ɪkˈstrævəɡənt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 11,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "It seems extravagant for one person to have ten cars!",
+          "ko": "한 사람이 10대의 자동차를 소유한다는 것은 사치스러운 일입니다!",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "an extravagant gift",
+          "ko": "지나치게 비싼 선물",
+          "source": "original"
+        },
+        {
+          "en": "extravagant spending",
+          "ko": "사치스러운 지출",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/extravagant-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "It seems extravagant for one person to have ten cars!",
+        "ko": "한 사람이 10대의 자동차를 소유한다는 것은 사치스러운 일입니다!",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/extravagant-context-g5.mp3",
+        "audioText": "It seems extravagant for one person to have ten cars!",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "thunderous",
+      "word": "thunderous",
+      "core": false,
+      "meaning": {
+        "en": "extremely loud like thunder",
+        "ko": "천둥처럼 매우 큰 소리가 나는"
+      },
+      "ipa": "/ˈθʌndərəs/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 10,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The thunderous noise came from outside.",
+          "ko": "밖에서 굉음이 들려왔다.",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "thunderous applause",
+          "ko": "우레와 같은 박수",
+          "source": "original"
+        },
+        {
+          "en": "a thunderous crash",
+          "ko": "천둥 같은 충돌음",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/thunderous-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The thunderous noise came from outside.",
+        "ko": "밖에서 굉음이 들려왔다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/thunderous-context-g5.mp3",
+        "audioText": "The thunderous noise came from outside.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "terrific",
+      "word": "terrific",
+      "core": false,
+      "meaning": {
+        "en": "extremely good or impressive",
+        "ko": "매우 훌륭하거나 인상적인"
+      },
+      "ipa": "/təˈrɪfɪk/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "She has a terrific singing voice.",
+          "ko": "그녀는 훌륭한 노래 목소리를 가지고 있습니다.",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "a terrific idea",
+          "ko": "아주 훌륭한 생각",
+          "source": "original"
+        },
+        {
+          "en": "a terrific performance",
+          "ko": "멋진 공연",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/terrific-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "She has a terrific singing voice.",
+        "ko": "그녀는 훌륭한 노래 목소리를 가지고 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/terrific-context-g5.mp3",
+        "audioText": "She has a terrific singing voice.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "ticklish",
+      "word": "ticklish",
+      "core": false,
+      "meaning": {
+        "en": "easily made to laugh by light touching",
+        "ko": "살짝 건드리면 간지럼을 잘 타는"
+      },
+      "ipa": "/ˈtɪklɪʃ/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Are you ticklish under your chin?",
+          "ko": "턱 밑이 간지럽나요?",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "ticklish feet",
+          "ko": "간지럼을 잘 타는 발",
+          "source": "original"
+        },
+        {
+          "en": "feel ticklish",
+          "ko": "간지럽게 느끼다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/ticklish-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "Are you ticklish under your chin?",
+        "ko": "턱 밑이 간지럽나요?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/ticklish-context-g5.mp3",
+        "audioText": "Are you ticklish under your chin?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "simultaneous",
+      "word": "simultaneous",
+      "core": false,
+      "meaning": {
+        "en": "happening at the same time",
+        "ko": "동시에 일어나는"
+      },
+      "ipa": "/ˌsaɪməlˈteɪniəs/",
+      "stress": "third syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 9,
+            "end": 12,
+            "kind": "suffix"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 8,
+            "end": 10,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The dancers' leaps were simultaneous.",
+          "ko": "무용수들의 도약은 동시에 이루어졌다.",
+          "source": "publisher-online",
+          "sourcePage": 182
+        },
+        {
+          "en": "simultaneous events",
+          "ko": "동시에 일어난 사건들",
+          "source": "original"
+        },
+        {
+          "en": "simultaneous translation",
+          "ko": "동시통역",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/simultaneous-g5.mp3",
+        "source": "publisher-listing",
+        "verification": "not-playback-verified"
+      },
+      "publisherSentence": {
+        "en": "The dancers' leaps were simultaneous.",
+        "ko": "무용수들의 도약은 동시에 이루어졌다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/simultaneous-context-g5.mp3",
+        "audioText": "The dancers' leaps were simultaneous.",
+        "source": "publisher-online"
+      }
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "title": {
+        "en": "Notice the pattern",
+        "ko": "규칙 찾기"
+      },
+      "body": {
+        "en": "Add adjective-forming suffixes and notice spelling changes in the base word.",
+        "ko": "형용사를 만드는 접미사를 붙이고 기본 단어의 철자 변화를 살펴봅니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Say, mark, and spell",
+        "ko": "말하고 표시하고 철자 쓰기"
+      },
+      "body": {
+        "en": "Say each word, mark the stressed syllable, highlight the focus letters, and spell the word aloud.",
+        "ko": "각 단어를 말하고, 강세 음절과 핵심 철자를 표시한 뒤 철자를 소리 내어 말하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Use meaning and context",
+        "ko": "뜻과 문맥 활용하기"
+      },
+      "body": {
+        "en": "Read the source sentence, explain the word in Korean and English, and use it in a new sentence.",
+        "ko": "출처 문장을 읽고 단어 뜻을 한국어와 영어로 설명한 뒤 새 문장을 만드세요."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "u32-activity-1",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 32 word means “behaving in an immature way”?",
+        "ko": "‘어른답지 못하고 유치하게 행동하는’라는 뜻의 32단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "childish"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 178,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u32-activity-2",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 32 word means “full of joy”?",
+        "ko": "‘기쁨으로 가득한’라는 뜻의 32단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "joyous"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 178,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u32-activity-3",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 32 word means “active and full of energy”?",
+        "ko": "‘활동적이고 활기가 넘치는’라는 뜻의 32단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "energetic"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 178,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u32-activity-4",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 32 word means “slightly blue”?",
+        "ko": "‘약간 푸른빛을 띠는’라는 뜻의 32단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "bluish"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 178,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u32-activity-5",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 32 word means “enjoyable or agreeable”?",
+        "ko": "‘즐겁고 기분 좋은’라는 뜻의 32단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "pleasant"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 178,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u32-activity-6",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 32 word means “forming the simplest or most necessary part”?",
+        "ko": "‘가장 단순하거나 필수적인 기초의’라는 뜻의 32단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "basic"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 178,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u32-activity-7",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 32 word means “funny and amusing”?",
+        "ko": "‘재미있고 익살스러운’라는 뜻의 32단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "humorous"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 178,
+      "kind": "meaning-practice"
+    },
+    {
+      "id": "u32-activity-8",
+      "section": {
+        "en": "Word meaning practice",
+        "ko": "단어 뜻 연습"
+      },
+      "prompt": {
+        "en": "Which Unit 32 word means “fashionable and attractive”?",
+        "ko": "‘유행에 맞고 멋스러운’라는 뜻의 32단원 단어는 무엇인가요?"
+      },
+      "answers": [
+        "stylish"
+      ],
+      "hint": {
+        "en": "Read the meaning, say the word, and spell it aloud.",
+        "ko": "뜻을 읽고 단어를 말한 뒤 철자를 소리 내어 말하세요."
+      },
+      "sourcePage": 178,
+      "kind": "meaning-practice"
+    }
+  ]
+}

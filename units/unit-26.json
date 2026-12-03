@@ -1,0 +1,2712 @@
+{
+  "id": "unit-26",
+  "number": 26,
+  "title": {
+    "en": "Unit 26 Word Study",
+    "ko": "26단원 단어 학습"
+  },
+  "topic": {
+    "en": "Regular and Irregular Plurals",
+    "ko": "규칙·불규칙 복수형"
+  },
+  "overview": {
+    "en": "Form regular plurals and recognize spelling changes and irregular plurals.",
+    "ko": "규칙 복수형의 철자 변화와 불규칙 복수형을 익히세요."
+  },
+  "sourcePages": [
+    144,
+    145,
+    146,
+    147,
+    148,
+    149
+  ],
+  "sourcePdfPages": [
+    147,
+    148,
+    149,
+    150,
+    151,
+    152
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u26r2",
+    "status": "publisher-metadata-crosschecked",
+    "note": {
+      "en": "Publisher metadata is a cross-check; textbook OCR is the source for core order and core sentences.",
+      "ko": "출판사 메타데이터는 교차 확인용이며 기본 단어 순서와 문장은 교과서 OCR을 따릅니다."
+    }
+  },
+  "words": [
+    {
+      "id": "soldiers",
+      "word": "soldiers",
+      "core": true,
+      "meaning": {
+        "en": "people who serve in an army",
+        "ko": "군대에서 복무하는 군인들"
+      },
+      "ipa": "/ˈsoʊldʒərz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Many soldiers defended the country.",
+          "ko": "많은 군인들이 나라를 지켰다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "brave soldiers",
+          "ko": "용감한 군인들",
+          "source": "original"
+        },
+        {
+          "en": "the soldiers defended the country",
+          "ko": "군인들이 나라를 지켰다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/soldiers-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Many soldiers defended the country.",
+        "ko": "많은 군인들이 나라를 지켰다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/soldiers-context-g5.mp3",
+        "audioText": "Many soldiers defended the country.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "pianos",
+      "word": "pianos",
+      "core": true,
+      "meaning": {
+        "en": "musical instruments with black and white keys",
+        "ko": "검은색과 흰색 건반이 있는 피아노들"
+      },
+      "ipa": "/piˈænoʊz/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "These pianos need to be tuned.",
+          "ko": "이 피아노는 조정해야합니다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "two grand pianos",
+          "ko": "그랜드 피아노 두 대",
+          "source": "original"
+        },
+        {
+          "en": "the pianos need tuning",
+          "ko": "피아노들을 조율해야 한다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pianos-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "These pianos need to be tuned.",
+        "ko": "이 피아노는 조정해야합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pianos-context-g5.mp3",
+        "audioText": "These pianos need to be tuned.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "essays",
+      "word": "essays",
+      "core": true,
+      "meaning": {
+        "en": "short pieces of writing about a subject",
+        "ko": "한 주제에 관해 쓴 짧은 글들"
+      },
+      "ipa": "/ˈeseɪz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Sam enjoys essays about nature.",
+          "ko": "샘은 자연에 대한 에세이를 즐긴다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "write two essays",
+          "ko": "에세이 두 편을 쓰다",
+          "source": "original"
+        },
+        {
+          "en": "the essays were clear",
+          "ko": "글들이 명확했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/essays-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Sam enjoys essays about nature.",
+        "ko": "샘은 자연에 대한 에세이를 즐긴다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/essays-context-g5.mp3",
+        "audioText": "Sam enjoys essays about nature.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "chiefs",
+      "word": "chiefs",
+      "core": true,
+      "meaning": {
+        "en": "leaders of groups or organizations",
+        "ko": "집단이나 조직의 지도자들"
+      },
+      "ipa": "/tʃiːfs/",
+      "stress": "one syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Four fire chiefs got awards.",
+          "ko": "4개의 불은 상을 얻었습니다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "tribal chiefs",
+          "ko": "부족장들",
+          "source": "original"
+        },
+        {
+          "en": "the chiefs met together",
+          "ko": "지도자들이 함께 만났다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/chiefs-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Four fire chiefs got awards.",
+        "ko": "4개의 불은 상을 얻었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/chiefs-context-g5.mp3",
+        "audioText": "Four fire chiefs got awards.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "treaties",
+      "word": "treaties",
+      "core": true,
+      "meaning": {
+        "en": "formal agreements between countries",
+        "ko": "국가 사이의 공식 조약들"
+      },
+      "ipa": "/ˈtriːtiz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The treaties were signed in 1918.",
+          "ko": "조약은 1918 년에 서명되었습니다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "peace treaties",
+          "ko": "평화 조약들",
+          "source": "original"
+        },
+        {
+          "en": "the countries signed treaties",
+          "ko": "그 나라들이 조약을 체결했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/treaties-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The treaties were signed in 1918.",
+        "ko": "조약은 1918 년에 서명되었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/treaties-context-g5.mp3",
+        "audioText": "The treaties were signed in 1918.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "countries",
+      "word": "countries",
+      "core": true,
+      "meaning": {
+        "en": "nations with their own governments and territories",
+        "ko": "각자의 정부와 영토를 가진 나라들"
+      },
+      "ipa": "/ˈkʌntriz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The two countries made peace.",
+          "ko": "두 나라는 평화를 만들었습니다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "neighboring countries",
+          "ko": "이웃 나라들",
+          "source": "original"
+        },
+        {
+          "en": "the countries traded goods",
+          "ko": "그 나라들이 상품을 교역했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/countries-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The two countries made peace.",
+        "ko": "두 나라는 평화를 만들었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/countries-context-g5.mp3",
+        "audioText": "The two countries made peace.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "luggage",
+      "word": "luggage",
+      "core": true,
+      "meaning": {
+        "en": "bags and cases used for traveling",
+        "ko": "여행할 때 사용하는 가방과 짐"
+      },
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "uncountable noun",
+        "ko": "불가산 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Karla’s luggage is green plaid.",
+          "ko": "Karla의 여행 짐은 초록색 격자무늬이다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "heavy luggage",
+          "ko": "무거운 여행 짐",
+          "source": "original"
+        },
+        {
+          "en": "check the luggage",
+          "ko": "짐을 부치다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/luggage-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Karla’s luggage is green plaid.",
+        "ko": "Karla의 여행 짐은 초록색 격자무늬이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/luggage-context-g5.mp3",
+        "audioText": "Karla’s luggage is green plaid.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "skis",
+      "word": "skis",
+      "core": true,
+      "meaning": {
+        "en": "long narrow runners worn on the feet for traveling over snow",
+        "ko": "눈 위를 이동할 때 발에 신는 긴 스키 두 짝"
+      },
+      "ipa": "/skiːz/",
+      "stress": "one syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We should wax these skis.",
+          "ko": "우리는이 스키를 왁싱해야합니다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "a pair of skis",
+          "ko": "스키 한 쌍",
+          "source": "original"
+        },
+        {
+          "en": "wax the skis",
+          "ko": "스키에 왁스를 바르다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/skis-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "We should wax these skis.",
+        "ko": "우리는이 스키를 왁싱해야합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/skis-context-g5.mp3",
+        "audioText": "We should wax these skis.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "characters",
+      "word": "characters",
+      "core": true,
+      "meaning": {
+        "en": "people or animals in a story",
+        "ko": "이야기에 등장하는 인물이나 동물들"
+      },
+      "ipa": "/ˈkærəktərz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 9,
+            "end": 10,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The story has two main characters.",
+          "ko": "이 이야기는 두 가지 주요 문자가 있습니다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "the main characters",
+          "ko": "주요 등장인물들",
+          "source": "original"
+        },
+        {
+          "en": "the characters solve a mystery",
+          "ko": "등장인물들이 수수께끼를 푼다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/characters-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "These characters will wear masks.",
+        "ko": "이 문자는 마스크를 착용합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/characters-context-g5.mp3",
+        "audioText": "These characters will wear masks.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "badges",
+      "word": "badges",
+      "core": true,
+      "meaning": {
+        "en": "small signs worn to show membership, rank, or achievement",
+        "ko": "소속, 계급, 성취를 나타내는 작은 배지들"
+      },
+      "ipa": "/ˈbædʒɪz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "You can earn badges in the club.",
+          "ko": "클럽에서 배지를 적립 할 수 있습니다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "earn two badges",
+          "ko": "배지 두 개를 받다",
+          "source": "original"
+        },
+        {
+          "en": "wear the badges",
+          "ko": "배지들을 달다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/badges-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Lars has badges for good deeds.",
+        "ko": "Lars has 배지 용 좋은 deeds.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/badges-context-g5.mp3",
+        "audioText": "Lars has badges for good deeds.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "valleys",
+      "word": "valleys",
+      "core": true,
+      "meaning": {
+        "en": "low areas of land between hills or mountains",
+        "ko": "언덕이나 산 사이의 낮은 골짜기들"
+      },
+      "ipa": "/ˈvæliz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The sheep graze in the valleys.",
+          "ko": "계곡에 양 graze.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "green valleys",
+          "ko": "푸른 골짜기들",
+          "source": "original"
+        },
+        {
+          "en": "rivers cross the valleys",
+          "ko": "강들이 골짜기를 지난다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/valleys-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The sheep graze in the valleys.",
+        "ko": "계곡에 양 graze.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/valleys-context-g5.mp3",
+        "audioText": "The sheep graze in the valleys.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "palaces",
+      "word": "palaces",
+      "core": true,
+      "meaning": {
+        "en": "large grand homes of rulers or royal families",
+        "ko": "통치자나 왕족이 사는 크고 화려한 궁전들"
+      },
+      "ipa": "/ˈpæləsɪz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Most French palaces have fountains.",
+          "ko": "대부분의 프랑스 궁전에는 분수가 있습니다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "ancient palaces",
+          "ko": "고대 궁전들",
+          "source": "original"
+        },
+        {
+          "en": "the palaces have fountains",
+          "ko": "궁전들에 분수가 있다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/palaces-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Most French palaces have fountains.",
+        "ko": "대부분의 프랑스 궁전에는 분수가 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/palaces-context-g5.mp3",
+        "audioText": "Most French palaces have fountains.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "beliefs",
+      "word": "beliefs",
+      "core": true,
+      "meaning": {
+        "en": "ideas that people accept as true",
+        "ko": "사람들이 참이라고 믿는 생각이나 신념들"
+      },
+      "ipa": "/bɪˈliːfs/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Your beliefs may change someday.",
+          "ko": "당신의 믿음은 일상을 바꿀 수 있습니다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "religious beliefs",
+          "ko": "종교적 신념들",
+          "source": "original"
+        },
+        {
+          "en": "respect different beliefs",
+          "ko": "서로 다른 신념을 존중하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/beliefs-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Your beliefs may change someday.",
+        "ko": "당신의 믿음은 일상을 바꿀 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/beliefs-context-g5.mp3",
+        "audioText": "Your beliefs may change someday.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "gentlemen",
+      "word": "gentlemen",
+      "core": true,
+      "meaning": {
+        "en": "polite and considerate men",
+        "ko": "예의 바르고 배려심 있는 남자들, 신사들"
+      },
+      "ipa": "/ˈdʒentəlmən/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "These gentlemen have had dinner.",
+          "ko": "이 신사는 저녁 식사를했습니다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "two elderly gentlemen",
+          "ko": "나이 든 신사 두 명",
+          "source": "original"
+        },
+        {
+          "en": "the gentlemen opened the door",
+          "ko": "신사들이 문을 열어 주었다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/gentlemen-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "These gentlemen have had dinner.",
+        "ko": "이 신사는 저녁 식사를했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/gentlemen-context-g5.mp3",
+        "audioText": "These gentlemen have had dinner.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "latches",
+      "word": "latches",
+      "core": true,
+      "meaning": {
+        "en": "small fasteners that keep doors or lids closed",
+        "ko": "문이나 뚜껑을 닫아 두는 작은 걸쇠들"
+      },
+      "ipa": "/ˈlætʃɪz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Release the latches on that door.",
+          "ko": "그 문에 달린 걸쇠를 푸세요.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "release the latches",
+          "ko": "걸쇠들을 풀다",
+          "source": "original"
+        },
+        {
+          "en": "the latches held the lid shut",
+          "ko": "걸쇠들이 뚜껑을 닫아 두었다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/latches-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Release the latches on that door.",
+        "ko": "그 문에 달린 걸쇠를 푸세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/latches-context-g5.mp3",
+        "audioText": "Release the latches on that door.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "envelopes",
+      "word": "envelopes",
+      "core": true,
+      "meaning": {
+        "en": "paper covers used to hold letters",
+        "ko": "편지를 넣는 종이 봉투들"
+      },
+      "ipa": "/ˈenvəˌloʊps/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Put these letters into envelopes.",
+          "ko": "이 편지를 봉투에 넣어.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "seal the envelopes",
+          "ko": "봉투들을 봉하다",
+          "source": "original"
+        },
+        {
+          "en": "address the envelopes",
+          "ko": "봉투들에 주소를 쓰다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/envelopes-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Robin needs six envelopes.",
+        "ko": "Robin은 6 개의 봉투를 필요로합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/envelopes-context-g5.mp3",
+        "audioText": "Robin needs six envelopes.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "loaves",
+      "word": "loaves",
+      "core": true,
+      "meaning": {
+        "en": "shaped masses of bread baked as single pieces",
+        "ko": "한 덩어리로 구운 빵들"
+      },
+      "ipa": "/loʊvz/",
+      "stress": "one syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The round loaves are wheat bread.",
+          "ko": "둥근 loaves는 밀 빵입니다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "two loaves of bread",
+          "ko": "빵 두 덩이",
+          "source": "original"
+        },
+        {
+          "en": "the loaves cooled on a rack",
+          "ko": "빵 덩이들이 선반에서 식었다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/loaves-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The round loaves are wheat bread.",
+        "ko": "둥근 loaves는 밀 빵입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/loaves-context-g5.mp3",
+        "audioText": "The round loaves are wheat bread.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "groceries",
+      "word": "groceries",
+      "core": true,
+      "meaning": {
+        "en": "food and household items bought at a store",
+        "ko": "가게에서 사는 식료품과 생활용품"
+      },
+      "ipa": "/ˈɡroʊsəriz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We need groceries from the store.",
+          "ko": "우리는 가게에서 식료품을 사야 한다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "buy groceries",
+          "ko": "식료품을 사다",
+          "source": "original"
+        },
+        {
+          "en": "carry the groceries home",
+          "ko": "장 본 물건을 집으로 나르다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/groceries-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "We need groceries from the store.",
+        "ko": "우리는 가게에서 식료품을 사야 한다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/groceries-context-g5.mp3",
+        "audioText": "We need groceries from the store.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "heroes",
+      "word": "heroes",
+      "core": true,
+      "meaning": {
+        "en": "people admired for courage or noble actions",
+        "ko": "용기나 훌륭한 행동으로 존경받는 영웅들"
+      },
+      "ipa": "/ˈhɪroʊz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Legends usually have brave heroes.",
+          "ko": "Legends은 보통 영웅을 놋쇠로 만들었습니다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "local heroes",
+          "ko": "지역의 영웅들",
+          "source": "original"
+        },
+        {
+          "en": "the heroes saved the village",
+          "ko": "영웅들이 마을을 구했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/heroes-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Legends usually have brave heroes.",
+        "ko": "Legends은 보통 영웅을 놋쇠로 만들었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/heroes-context-g5.mp3",
+        "audioText": "Legends usually have brave heroes.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "diaries",
+      "word": "diaries",
+      "core": true,
+      "meaning": {
+        "en": "books in which people record daily experiences",
+        "ko": "날마다 겪은 일을 기록하는 일기장들"
+      },
+      "ipa": "/ˈdaɪəriz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "One day I may publish my diaries.",
+          "ko": "1 일 내 일기를 게시 할 수 있습니다.",
+          "source": "textbook",
+          "sourcePage": 144
+        },
+        {
+          "en": "old diaries",
+          "ko": "오래된 일기장들",
+          "source": "original"
+        },
+        {
+          "en": "the diaries describe the journey",
+          "ko": "일기장들이 여행을 기록한다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/diaries-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "One day I may publish my diaries.",
+        "ko": "1 일 내 일기를 게시 할 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/diaries-context-g5.mp3",
+        "audioText": "One day I may publish my diaries.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "babies",
+      "word": "babies",
+      "core": false,
+      "meaning": {
+        "en": "very young children or animals",
+        "ko": "아주 어린 아이들이나 동물들"
+      },
+      "ipa": "/ˈbeɪbiz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The bird brought food to the nest to feed the babies.",
+          "ko": "새는 아기를 먹이기 위해 둥지에 음식을 가져 왔습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "sleeping babies",
+          "ko": "잠자는 아기들",
+          "source": "original"
+        },
+        {
+          "en": "the babies began to cry",
+          "ko": "아기들이 울기 시작했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/babies-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The bird brought food to the nest to feed the babies.",
+        "ko": "새는 아기를 먹이기 위해 둥지에 음식을 가져 왔습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/babies-context-g5.mp3",
+        "audioText": "The bird brought food to the nest to feed the babies.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "clothes",
+      "word": "clothes",
+      "core": false,
+      "meaning": {
+        "en": "items worn on the body",
+        "ko": "몸에 입는 옷"
+      },
+      "ipa": "/kloʊðz/",
+      "stress": "one syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "When it gets cold, I bring out my winter clothes.",
+          "ko": "추워지면 겨울 옷이 나옵니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "winter clothes",
+          "ko": "겨울옷",
+          "source": "original"
+        },
+        {
+          "en": "fold the clothes",
+          "ko": "옷을 개다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/clothes-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "When it gets cold, I bring out my winter clothes.",
+        "ko": "추워지면 겨울 옷이 나옵니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/clothes-context-g5.mp3",
+        "audioText": "When it gets cold, I bring out my winter clothes.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "monkeys",
+      "word": "monkeys",
+      "core": false,
+      "meaning": {
+        "en": "primates with long arms that often live in trees",
+        "ko": "팔이 길고 흔히 나무에서 사는 원숭이들"
+      },
+      "ipa": "/ˈmʌŋkiz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Did you see the monkeys in the trees?",
+          "ko": "나무에 원숭이를 본 적이 있습니까?",
+          "source": "publisher-online"
+        },
+        {
+          "en": "wild monkeys",
+          "ko": "야생 원숭이들",
+          "source": "original"
+        },
+        {
+          "en": "the monkeys climbed the tree",
+          "ko": "원숭이들이 나무에 올랐다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/monkeys-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Did you see the monkeys in the trees?",
+        "ko": "나무에 원숭이를 본 적이 있습니까?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/monkeys-context-g5.mp3",
+        "audioText": "Did you see the monkeys in the trees?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "pennies",
+      "word": "pennies",
+      "core": false,
+      "meaning": {
+        "en": "one-cent coins",
+        "ko": "1센트짜리 동전들"
+      },
+      "ipa": "/ˈpeniz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I put the pennies and nickels in my pocket.",
+          "ko": "나는 내 주머니에 페니와 니켈을 넣어.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "five pennies",
+          "ko": "페니 동전 다섯 개",
+          "source": "original"
+        },
+        {
+          "en": "save the pennies",
+          "ko": "동전들을 모으다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pennies-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I put the pennies and nickels in my pocket.",
+        "ko": "나는 내 주머니에 페니와 니켈을 넣어.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pennies-context-g5.mp3",
+        "audioText": "I put the pennies and nickels in my pocket.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "teams",
+      "word": "teams",
+      "core": false,
+      "meaning": {
+        "en": "groups of people who work or play together",
+        "ko": "함께 일하거나 경기하는 팀들"
+      },
+      "ipa": "/tiːmz/",
+      "stress": "one syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The teams warmed up on the field.",
+          "ko": "이 팀은 현장에서 따뜻했습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "two soccer teams",
+          "ko": "축구팀 두 팀",
+          "source": "original"
+        },
+        {
+          "en": "the teams practiced together",
+          "ko": "팀들이 함께 연습했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/teams-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The teams warmed up on the field.",
+        "ko": "이 팀은 현장에서 따뜻했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/teams-context-g5.mp3",
+        "audioText": "The teams warmed up on the field.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "castanets",
+      "word": "castanets",
+      "core": false,
+      "meaning": {
+        "en": "small handheld instruments clicked together to make rhythm",
+        "ko": "손에 들고 맞부딪쳐 리듬을 내는 캐스터네츠"
+      },
+      "ipa": "/ˌkæstəˈnets/",
+      "stress": "third syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "To play the castanets, first place them on your fingers.",
+          "ko": "캐서린을 재생하려면 손가락에 먼저 배치하십시오.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "play the castanets",
+          "ko": "캐스터네츠를 연주하다",
+          "source": "original"
+        },
+        {
+          "en": "the castanets clicked loudly",
+          "ko": "캐스터네츠가 크게 딱딱거렸다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/castanets-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "To play the castanets, first place them on your fingers.",
+        "ko": "캐서린을 재생하려면 손가락에 먼저 배치하십시오.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/castanets-context-g5.mp3",
+        "audioText": "To play the castanets, first place them on your fingers.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "ceramics",
+      "word": "ceramics",
+      "core": false,
+      "meaning": {
+        "en": "objects made from clay and hardened by heat",
+        "ko": "점토를 빚어 구워 만든 도자기류"
+      },
+      "ipa": "/səˈræmɪks/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 8,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 5,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "In ceramics class we made a bowl.",
+          "ko": "세라믹스 클래스에서 우리는 그릇을 만들었습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "painted ceramics",
+          "ko": "그림을 그린 도자기",
+          "source": "original"
+        },
+        {
+          "en": "study ceramics",
+          "ko": "도예를 배우다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/ceramics-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "In ceramics class we made a bowl.",
+        "ko": "세라믹스 클래스에서 우리는 그릇을 만들었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/ceramics-context-g5.mp3",
+        "audioText": "In ceramics class we made a bowl.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "linguistics",
+      "word": "linguistics",
+      "core": false,
+      "meaning": {
+        "en": "the scientific study of language",
+        "ko": "언어를 과학적으로 연구하는 언어학"
+      },
+      "ipa": "/lɪŋˈɡwɪstɪks/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 10,
+            "end": 11,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "When studying linguistics, you will learn all about human languages.",
+          "ko": "언어학을 공부할 때 인간 언어에 대해 배울 것입니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "study linguistics",
+          "ko": "언어학을 공부하다",
+          "source": "original"
+        },
+        {
+          "en": "a linguistics course",
+          "ko": "언어학 강좌",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/linguistics-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "When studying linguistics, you will learn all about human languages.",
+        "ko": "언어학을 공부할 때 인간 언어에 대해 배울 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/linguistics-context-g5.mp3",
+        "audioText": "When studying linguistics, you will learn all about human languages.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "multiples",
+      "word": "multiples",
+      "core": false,
+      "meaning": {
+        "en": "numbers produced by multiplying a given number by whole numbers",
+        "ko": "어떤 수에 정수를 곱해 얻는 배수들"
+      },
+      "ipa": "/ˈmʌltəpəlz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 7,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The numbers eight and sixteen are multiples of four.",
+          "ko": "숫자 8 및 6teen은 4의 다수입니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "multiples of five",
+          "ko": "5의 배수들",
+          "source": "original"
+        },
+        {
+          "en": "list the multiples",
+          "ko": "배수들을 적다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/multiples-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The numbers eight and sixteen are multiples of four.",
+        "ko": "숫자 8 및 6teen은 4의 다수입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/multiples-context-g5.mp3",
+        "audioText": "The numbers eight and sixteen are multiples of four.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "tropics",
+      "word": "tropics",
+      "core": false,
+      "meaning": {
+        "en": "the hot region of the earth near the equator",
+        "ko": "적도 가까이의 더운 열대 지방"
+      },
+      "ipa": "/ˈtrɑːpɪks/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "In the tropics, you can expect warm temperatures.",
+          "ko": "tropics에서, 당신은 온난한 온도를 예상할 수 있습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "live in the tropics",
+          "ko": "열대 지방에 살다",
+          "source": "original"
+        },
+        {
+          "en": "plants of the tropics",
+          "ko": "열대 지방의 식물들",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tropics-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "In the tropics, you can expect warm temperatures.",
+        "ko": "tropics에서, 당신은 온난한 온도를 예상할 수 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tropics-context-g5.mp3",
+        "audioText": "In the tropics, you can expect warm temperatures.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "oboes",
+      "word": "oboes",
+      "core": false,
+      "meaning": {
+        "en": "woodwind instruments with double reeds",
+        "ko": "겹리드를 사용하는 목관악기 오보에들"
+      },
+      "ipa": "/ˈoʊboʊz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Clarinets and oboes are on sale at the music store.",
+          "ko": "Clarinets와 oboes는 음악 상점에서 판매됩니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "two oboes",
+          "ko": "오보에 두 대",
+          "source": "original"
+        },
+        {
+          "en": "the oboes played the melody",
+          "ko": "오보에들이 선율을 연주했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/oboes-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Clarinets and oboes are on sale at the music store.",
+        "ko": "Clarinets와 oboes는 음악 상점에서 판매됩니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/oboes-context-g5.mp3",
+        "audioText": "Clarinets and oboes are on sale at the music store.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "orchids",
+      "word": "orchids",
+      "core": false,
+      "meaning": {
+        "en": "flowering plants known for colorful unusual blooms",
+        "ko": "화려하고 독특한 꽃으로 알려진 난초들"
+      },
+      "ipa": "/ˈɔːrkɪdz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Gail planted the orchids in bigger pots.",
+          "ko": "Gail은 더 큰 냄비에 난초를 심었습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "purple orchids",
+          "ko": "보라색 난초들",
+          "source": "original"
+        },
+        {
+          "en": "the orchids need water",
+          "ko": "난초들에 물이 필요하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/orchids-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Gail planted the orchids in bigger pots.",
+        "ko": "Gail은 더 큰 냄비에 난초를 심었습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/orchids-context-g5.mp3",
+        "audioText": "Gail planted the orchids in bigger pots.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "galleries",
+      "word": "galleries",
+      "core": false,
+      "meaning": {
+        "en": "places where works of art are displayed",
+        "ko": "예술 작품을 전시하는 미술관이나 전시실들"
+      },
+      "ipa": "/ˈɡæləriz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "They bought tickets to visit two art galleries.",
+          "ko": "그들은 두 개의 아트 갤러리를 방문 티켓을 구입.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "art galleries",
+          "ko": "미술관들",
+          "source": "original"
+        },
+        {
+          "en": "the galleries opened early",
+          "ko": "전시관들이 일찍 문을 열었다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/galleries-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "They bought tickets to visit two art galleries.",
+        "ko": "그들은 두 개의 아트 갤러리를 방문 티켓을 구입.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/galleries-context-g5.mp3",
+        "audioText": "They bought tickets to visit two art galleries.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "tactics",
+      "word": "tactics",
+      "core": false,
+      "meaning": {
+        "en": "planned methods used to achieve a goal",
+        "ko": "목표를 이루기 위해 계획한 전술이나 방법들"
+      },
+      "ipa": "/ˈtæktɪks/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "What tactics should we use to meet our goals?",
+          "ko": "어떤 전술은 우리가 우리의 목표를 충족하기 위해 사용해야합니까?",
+          "source": "publisher-online"
+        },
+        {
+          "en": "defensive tactics",
+          "ko": "수비 전술",
+          "source": "original"
+        },
+        {
+          "en": "change the tactics",
+          "ko": "전술을 바꾸다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tactics-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "What tactics should we use to meet our goals?",
+        "ko": "어떤 전술은 우리가 우리의 목표를 충족하기 위해 사용해야합니까?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tactics-context-g5.mp3",
+        "audioText": "What tactics should we use to meet our goals?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "teenagers",
+      "word": "teenagers",
+      "core": false,
+      "meaning": {
+        "en": "people between thirteen and nineteen years old",
+        "ko": "13세부터 19세 사이의 청소년들"
+      },
+      "ipa": "/ˈtiːnˌeɪdʒərz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 9,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The group of teenagers made plans to go out for pizza.",
+          "ko": "청소년의 그룹은 피자를 위해 갈 계획.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "local teenagers",
+          "ko": "지역 청소년들",
+          "source": "original"
+        },
+        {
+          "en": "the teenagers joined the club",
+          "ko": "청소년들이 동아리에 가입했다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/teenagers-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The group of teenagers made plans to go out for pizza.",
+        "ko": "청소년의 그룹은 피자를 위해 갈 계획.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/teenagers-context-g5.mp3",
+        "audioText": "The group of teenagers made plans to go out for pizza.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "secretaries",
+      "word": "secretaries",
+      "core": false,
+      "meaning": {
+        "en": "people who organize records, messages, and office work",
+        "ko": "기록, 연락, 사무 업무를 정리하는 비서나 서기들"
+      },
+      "ipa": "/ˈsekrəˌteriz/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 8,
+            "end": 11,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "During one scene in the old movie, a room of secretaries typed out the reports.",
+          "ko": "한 장면에서 오래된 영화, 비밀의 방을 입력 보고서.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "office secretaries",
+          "ko": "사무실 비서들",
+          "source": "original"
+        },
+        {
+          "en": "the secretaries scheduled meetings",
+          "ko": "비서들이 회의 일정을 잡았다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/secretaries-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "During one scene in the old movie, a room of secretaries typed out the reports.",
+        "ko": "한 장면에서 오래된 영화, 비밀의 방을 입력 보고서.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/secretaries-context-g5.mp3",
+        "audioText": "During one scene in the old movie, a room of secretaries typed out the reports.",
+        "source": "publisher-online"
+      }
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "title": {
+        "en": "Regular and Irregular Plurals",
+        "ko": "규칙·불규칙 복수형"
+      },
+      "body": {
+        "en": "Form regular plurals and recognize spelling changes and irregular plurals.",
+        "ko": "규칙 복수형의 철자 변화와 불규칙 복수형을 익히세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Hear, inspect, then spell",
+        "ko": "듣고, 살피고, 철자를 말해요"
+      },
+      "body": {
+        "en": "Say the word slowly, locate the target pattern, and spell the whole word.",
+        "ko": "단어를 천천히 말하고 목표 규칙을 찾은 뒤 전체 철자를 말하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Use meaning to confirm spelling",
+        "ko": "뜻으로 철자를 확인해요"
+      },
+      "body": {
+        "en": "Read the complete sentence before choosing a spelling.",
+        "ko": "철자를 고르기 전에 전체 문장을 읽으세요."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "activity-1",
+      "section": {
+        "en": "Activity 1",
+        "ko": "활동 1"
+      },
+      "prompt": {
+        "en": "Sort and spell these words: soldiers, pianos, essays.",
+        "ko": "다음 단어를 분류하고 철자를 말하세요: soldiers, pianos, essays."
+      },
+      "answers": [
+        "soldiers",
+        "pianos",
+        "essays"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 144,
+      "kind": "sort"
+    },
+    {
+      "id": "activity-2",
+      "section": {
+        "en": "Activity 2",
+        "ko": "활동 2"
+      },
+      "prompt": {
+        "en": "Which spelling word means “musical instruments with black and white keys” ?",
+        "ko": "‘검은색과 흰색 건반이 있는 피아노들’라는 뜻의 철자 단어는 무엇인가요?"
+      },
+      "answers": [
+        "pianos"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 144,
+      "kind": "fill"
+    },
+    {
+      "id": "activity-3",
+      "section": {
+        "en": "Activity 3",
+        "ko": "활동 3"
+      },
+      "prompt": {
+        "en": "Complete the sentence: Sam enjoys ___ about nature.",
+        "ko": "문장을 완성하세요: 샘은 자연에 대한 에세이를 즐긴다."
+      },
+      "answers": [
+        "essays"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 145,
+      "kind": "context"
+    },
+    {
+      "id": "activity-4",
+      "section": {
+        "en": "Activity 4",
+        "ko": "활동 4"
+      },
+      "prompt": {
+        "en": "Mark the Unit 26 spelling pattern in chiefs.",
+        "ko": "chiefs에서 26단원 철자 규칙 부분을 표시하세요."
+      },
+      "answers": [
+        "chiefs"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 145,
+      "kind": "pattern"
+    },
+    {
+      "id": "activity-5",
+      "section": {
+        "en": "Activity 5",
+        "ko": "활동 5"
+      },
+      "prompt": {
+        "en": "Listen, say, and spell treaties; then read its first expression.",
+        "ko": "treaties를 듣고 말하고 철자를 말한 뒤 첫 표현을 읽으세요."
+      },
+      "answers": [
+        "treaties"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 146,
+      "kind": "speaking"
+    },
+    {
+      "id": "activity-6",
+      "section": {
+        "en": "Activity 6",
+        "ko": "활동 6"
+      },
+      "prompt": {
+        "en": "Which spelling word means “nations with their own governments and territories” ?",
+        "ko": "‘각자의 정부와 영토를 가진 나라들’라는 뜻의 철자 단어는 무엇인가요?"
+      },
+      "answers": [
+        "countries"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 146,
+      "kind": "fill"
+    },
+    {
+      "id": "activity-7",
+      "section": {
+        "en": "Activity 7",
+        "ko": "활동 7"
+      },
+      "prompt": {
+        "en": "Sort and spell these words: countries, luggage, skis, babies.",
+        "ko": "다음 단어를 분류하고 철자를 말하세요: countries, luggage, skis, babies."
+      },
+      "answers": [
+        "countries",
+        "luggage",
+        "skis",
+        "babies"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 147,
+      "kind": "sort"
+    },
+    {
+      "id": "activity-8",
+      "section": {
+        "en": "Activity 8",
+        "ko": "활동 8"
+      },
+      "prompt": {
+        "en": "Complete the sentence: We should wax these ___.",
+        "ko": "문장을 완성하세요: 우리는이 스키를 왁싱해야합니다."
+      },
+      "answers": [
+        "skis"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 147,
+      "kind": "context"
+    },
+    {
+      "id": "activity-9",
+      "section": {
+        "en": "Activity 9",
+        "ko": "활동 9"
+      },
+      "prompt": {
+        "en": "Mark the Unit 26 spelling pattern in babies.",
+        "ko": "babies에서 26단원 철자 규칙 부분을 표시하세요."
+      },
+      "answers": [
+        "babies"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 148,
+      "kind": "pattern"
+    },
+    {
+      "id": "activity-10",
+      "section": {
+        "en": "Activity 10",
+        "ko": "활동 10"
+      },
+      "prompt": {
+        "en": "Listen, say, and spell clothes; then read its first expression.",
+        "ko": "clothes를 듣고 말하고 철자를 말한 뒤 첫 표현을 읽으세요."
+      },
+      "answers": [
+        "clothes"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 148,
+      "kind": "speaking"
+    }
+  ],
+  "presentation": {
+    "hero": {
+      "title": {
+        "en": "Regular and Irregular Plurals",
+        "ko": "규칙·불규칙 복수형"
+      },
+      "intro": {
+        "en": "Form regular plurals and recognize spelling changes and irregular plurals.",
+        "ko": "규칙 복수형의 철자 변화와 불규칙 복수형을 익히세요."
+      }
+    },
+    "weeklyPlan": [
+      {
+        "en": "Read and hear the core words",
+        "ko": "기본 단어를 읽고 들어요"
+      },
+      {
+        "en": "Mark the unit spelling pattern",
+        "ko": "단원의 철자 규칙을 표시해요"
+      },
+      {
+        "en": "Study extension or review words",
+        "ko": "확장 또는 복습 단어를 배워요"
+      },
+      {
+        "en": "Spell each word aloud",
+        "ko": "각 단어의 철자를 소리 내어 말해요"
+      },
+      {
+        "en": "Complete source-based activities",
+        "ko": "교과서 기반 활동을 완료해요"
+      }
+    ]
+  }
+}

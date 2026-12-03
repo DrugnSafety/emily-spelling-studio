@@ -1,0 +1,2382 @@
+{
+  "id": "unit-27",
+  "number": 27,
+  "title": {
+    "en": "Unit 27 Word Study",
+    "ko": "27단원 단어 학습"
+  },
+  "topic": {
+    "en": "Prefixes: bi-, mid-, semi-, tri-",
+    "ko": "접두사 bi-, mid-, semi-, tri-"
+  },
+  "overview": {
+    "en": "Use bi-, tri-, semi-, and mid- to express number or position.",
+    "ko": "bi-, tri-, semi-, mid-를 사용하여 수나 위치를 나타내세요."
+  },
+  "sourcePages": [
+    150,
+    151,
+    152,
+    153,
+    154,
+    155
+  ],
+  "sourcePdfPages": [
+    153,
+    154,
+    155,
+    156,
+    157,
+    158
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u27r2",
+    "status": "publisher-metadata-crosschecked",
+    "note": {
+      "en": "Publisher metadata is a cross-check; textbook OCR is the source for core order and core sentences.",
+      "ko": "출판사 메타데이터는 교차 확인용이며 기본 단어 순서와 문장은 교과서 OCR을 따릅니다."
+    }
+  },
+  "words": [
+    {
+      "id": "bimonthly",
+      "word": "bimonthly",
+      "core": true,
+      "meaning": {
+        "en": "happening every two months or twice a month",
+        "ko": "두 달에 한 번 또는 한 달에 두 번 일어나는"
+      },
+      "ipa": "/baɪˈmʌnθli/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I write a bimonthly bulletin.",
+          "ko": "나는 두 달에 한 번 소식지를 쓴다.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "a bimonthly bulletin",
+          "ko": "격월 또는 월 2회 발행 소식지",
+          "source": "original"
+        },
+        {
+          "en": "a bimonthly meeting",
+          "ko": "두 달마다 또는 월 2회 여는 회의",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bimonthly-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I write a bimonthly bulletin.",
+        "ko": "나는 두 달에 한 번 소식지를 쓴다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bimonthly-context-g5.mp3",
+        "audioText": "I write a bimonthly bulletin.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "midday",
+      "word": "midday",
+      "core": true,
+      "meaning": {
+        "en": "the middle of the day; noon",
+        "ko": "하루의 한가운데인 정오"
+      },
+      "ipa": "/ˌmɪdˈdeɪ/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "By midday the bud had opened.",
+          "ko": "새싹이 열렸다.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "at midday",
+          "ko": "정오에",
+          "source": "original"
+        },
+        {
+          "en": "the midday sun",
+          "ko": "한낮의 태양",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midday-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "By midday the bud had opened.",
+        "ko": "새싹이 열렸다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midday-context-g5.mp3",
+        "audioText": "By midday the bud had opened.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "semicircle",
+      "word": "semicircle",
+      "core": true,
+      "meaning": {
+        "en": "half of a circle",
+        "ko": "원의 절반인 반원"
+      },
+      "ipa": "/ˈsemɪˌsɜːrkəl/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We sat in a semicircle.",
+          "ko": "우리는 반원 모양으로 앉았다.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "sit in a semicircle",
+          "ko": "반원 모양으로 앉다",
+          "source": "original"
+        },
+        {
+          "en": "draw a semicircle",
+          "ko": "반원을 그리다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/semicircle-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "We sat in a semicircle.",
+        "ko": "우리는 반원 모양으로 앉았다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/semicircle-context-g5.mp3",
+        "audioText": "We sat in a semicircle.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "trisect",
+      "word": "trisect",
+      "core": true,
+      "meaning": {
+        "en": "to divide something into three parts",
+        "ko": "무언가를 세 부분으로 나누다"
+      },
+      "ipa": "/traɪˈsekt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I will trisect the angle into parts.",
+          "ko": "나는 부속으로 각을 삼일 것입니다.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "trisect the angle",
+          "ko": "각을 세 등분하다",
+          "source": "original"
+        },
+        {
+          "en": "trisect the line",
+          "ko": "선을 세 부분으로 나누다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/trisect-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "I will trisect the angle into parts.",
+        "ko": "나는 부속으로 각을 삼일 것입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/trisect-context-g5.mp3",
+        "audioText": "I will trisect the angle into parts.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "bicycle",
+      "word": "bicycle",
+      "core": true,
+      "meaning": {
+        "en": "a two-wheeled vehicle moved by pedals",
+        "ko": "페달을 밟아 움직이는 두 바퀴 자전거"
+      },
+      "ipa": "/ˈbaɪsɪkəl/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Did you ride a bicycle to school?",
+          "ko": "당신은 학교에 자전거를 타고?",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "ride a bicycle",
+          "ko": "자전거를 타다",
+          "source": "original"
+        },
+        {
+          "en": "repair the bicycle",
+          "ko": "자전거를 수리하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bicycle-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Miguel’s bicycle is metallic red.",
+        "ko": "Miguel의 자전거는 금속 빨간색입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bicycle-context-g5.mp3",
+        "audioText": "Miguel’s bicycle is metallic red.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "midterm",
+      "word": "midterm",
+      "core": true,
+      "meaning": {
+        "en": "an examination or point in the middle of a term",
+        "ko": "학기 중간의 시험 또는 중간 시점"
+      },
+      "ipa": "/ˈmɪdˌtɜːrm/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The class had midterm exams.",
+          "ko": "수업은 중간 시험이었다.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "study for the midterm",
+          "ko": "중간고사를 공부하다",
+          "source": "original"
+        },
+        {
+          "en": "the midterm exam",
+          "ko": "중간고사",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midterm-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Gina passed her midterm exam.",
+        "ko": "Gina는 그녀의 중간 시험을 통과했습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midterm-context-g5.mp3",
+        "audioText": "Gina passed her midterm exam.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "semifinal",
+      "word": "semifinal",
+      "core": true,
+      "meaning": {
+        "en": "a contest held just before the final",
+        "ko": "결승전 바로 전에 치르는 준결승"
+      },
+      "ipa": "/ˌsemɪˈfaɪnəl/",
+      "stress": "third syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Amir won the semifinal meet.",
+          "ko": "Amir는 준결승 경기에서 이겼다.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "win the semifinal",
+          "ko": "준결승에서 이기다",
+          "source": "original"
+        },
+        {
+          "en": "a semifinal match",
+          "ko": "준결승 경기",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/semifinal-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Amir won the semifinal meet.",
+        "ko": "Amir는 준결승 경기에서 이겼다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/semifinal-context-g5.mp3",
+        "audioText": "Amir won the semifinal meet.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "midair",
+      "word": "midair",
+      "core": true,
+      "meaning": {
+        "en": "a point in the air away from the ground",
+        "ko": "지면에서 떨어진 공중"
+      },
+      "ipa": "/ˌmɪdˈer/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "An eagle dived in midair.",
+          "ko": "독수리 중반에서 다이빙.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "catch it in midair",
+          "ko": "공중에서 그것을 잡다",
+          "source": "original"
+        },
+        {
+          "en": "hang in midair",
+          "ko": "공중에 떠 있다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midair-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "An eagle dived in midair.",
+        "ko": "독수리 중반에서 다이빙.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midair-context-g5.mp3",
+        "audioText": "An eagle dived in midair.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "semiannual",
+      "word": "semiannual",
+      "core": true,
+      "meaning": {
+        "en": "happening twice each year",
+        "ko": "일 년에 두 번 열리는"
+      },
+      "ipa": "/ˌsemiˈænjuəl/",
+      "stress": "third syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "It’s a semiannual sale!",
+          "ko": "그것은 준설 판매!",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "a semiannual sale",
+          "ko": "연 2회 할인 행사",
+          "source": "original"
+        },
+        {
+          "en": "a semiannual report",
+          "ko": "반기 보고서",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/semiannual-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "It’s a semiannual sale!",
+        "ko": "그것은 준설 판매!",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/semiannual-context-g5.mp3",
+        "audioText": "It’s a semiannual sale!",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "midafternoon",
+      "word": "midafternoon",
+      "core": true,
+      "meaning": {
+        "en": "the middle part of the afternoon",
+        "ko": "오후의 중간 무렵"
+      },
+      "ipa": "/ˌmɪdˌæftərˈnuːn/",
+      "stress": "fourth syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 11,
+            "end": 13,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The rain came in midafternoon.",
+          "ko": "비는 중간에왔다.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "by midafternoon",
+          "ko": "오후 중반까지",
+          "source": "original"
+        },
+        {
+          "en": "a midafternoon snack",
+          "ko": "오후 중반 간식",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midafternoon-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The rain came in midafternoon.",
+        "ko": "비는 중간에왔다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midafternoon-context-g5.mp3",
+        "audioText": "The rain came in midafternoon.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "semicolon",
+      "word": "semicolon",
+      "core": true,
+      "meaning": {
+        "en": "the punctuation mark ; used to connect closely related clauses",
+        "ko": "밀접한 두 절을 잇는 문장 부호 쌍반점(;)"
+      },
+      "ipa": "/ˈsemɪˌkoʊlən/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A semicolon connects sentences.",
+          "ko": "반콜론은 문장을 연결합니다.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "use a semicolon",
+          "ko": "쌍반점을 사용하다",
+          "source": "original"
+        },
+        {
+          "en": "place a semicolon here",
+          "ko": "여기에 쌍반점을 넣다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/semicolon-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "A semicolon connects sentences.",
+        "ko": "반콜론은 문장을 연결합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/semicolon-context-g5.mp3",
+        "audioText": "A semicolon connects sentences.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "bisect",
+      "word": "bisect",
+      "core": true,
+      "meaning": {
+        "en": "to divide something into two equal parts",
+        "ko": "무언가를 똑같은 두 부분으로 나누다"
+      },
+      "ipa": "/baɪˈsekt/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "To bisect the circle, draw a line.",
+          "ko": "원을 비스듬히, 선을 그릴.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "bisect the angle",
+          "ko": "각을 이등분하다",
+          "source": "original"
+        },
+        {
+          "en": "bisect the shape",
+          "ko": "도형을 둘로 똑같이 나누다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bisect-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "To bisect the circle, draw a line.",
+        "ko": "원을 비스듬히, 선을 그릴.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bisect-context-g5.mp3",
+        "audioText": "To bisect the circle, draw a line.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "tricycle",
+      "word": "tricycle",
+      "core": true,
+      "meaning": {
+        "en": "a three-wheeled vehicle moved by pedals",
+        "ko": "페달을 밟아 움직이는 세 바퀴 자전거"
+      },
+      "ipa": "/ˈtraɪsɪkəl/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The tricycle was his favorite gift.",
+          "ko": "트리 사이클은 그의 좋아하는 선물이었다.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "ride a tricycle",
+          "ko": "세발자전거를 타다",
+          "source": "original"
+        },
+        {
+          "en": "a red tricycle",
+          "ko": "빨간 세발자전거",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tricycle-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The tricycle was his favorite gift.",
+        "ko": "트리 사이클은 그의 좋아하는 선물이었다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tricycle-context-g5.mp3",
+        "audioText": "The tricycle was his favorite gift.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "midnight",
+      "word": "midnight",
+      "core": true,
+      "meaning": {
+        "en": "twelve o'clock at night",
+        "ko": "밤 열두 시인 자정"
+      },
+      "ipa": "/ˈmɪdˌnaɪt/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "At midnight a new year begins.",
+          "ko": "새 해가 시작됩니다.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "at midnight",
+          "ko": "자정에",
+          "source": "original"
+        },
+        {
+          "en": "the midnight sky",
+          "ko": "한밤중의 하늘",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midnight-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "At midnight a new year begins.",
+        "ko": "새 해가 시작됩니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midnight-context-g5.mp3",
+        "audioText": "At midnight a new year begins.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "bifocals",
+      "word": "bifocals",
+      "core": true,
+      "meaning": {
+        "en": "glasses with separate sections for near and far vision",
+        "ko": "가까운 곳과 먼 곳을 모두 보게 하는 이중초점 안경"
+      },
+      "ipa": "/baɪˈfoʊkəlz/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "plural noun",
+        "ko": "복수 명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "She stared over her bifocals.",
+          "ko": "그녀는 이중초점 안경 너머로 바라보았다.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "wear bifocals",
+          "ko": "이중초점 안경을 쓰다",
+          "source": "original"
+        },
+        {
+          "en": "look over the bifocals",
+          "ko": "이중초점 안경 너머로 보다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bifocals-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "She stared over her bifocals.",
+        "ko": "그녀는 이중초점 안경 너머로 바라보았다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bifocals-context-g5.mp3",
+        "audioText": "She stared over her bifocals.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "semisweet",
+      "word": "semisweet",
+      "core": true,
+      "meaning": {
+        "en": "slightly sweet, especially describing chocolate",
+        "ko": "특히 초콜릿이 약간 단맛이 나는"
+      },
+      "ipa": "/ˌsemiˈswiːt/",
+      "stress": "third syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Taste this semisweet chocolate.",
+          "ko": "이 반 달콤한 초콜릿 맛.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "semisweet chocolate",
+          "ko": "약간 단 초콜릿",
+          "source": "original"
+        },
+        {
+          "en": "semisweet chocolate chips",
+          "ko": "세미스위트 초콜릿 칩",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/semisweet-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Taste this semisweet chocolate.",
+        "ko": "이 반 달콤한 초콜릿 맛.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/semisweet-context-g5.mp3",
+        "audioText": "Taste this semisweet chocolate.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "triangle",
+      "word": "triangle",
+      "core": true,
+      "meaning": {
+        "en": "a shape with three straight sides and three angles",
+        "ko": "세 변과 세 각을 가진 삼각형"
+      },
+      "ipa": "/ˈtraɪˌæŋɡəl/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The flag is folded into a triangle.",
+          "ko": "깃발은 삼각형으로 접힙니다.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "draw a triangle",
+          "ko": "삼각형을 그리다",
+          "source": "original"
+        },
+        {
+          "en": "a right triangle",
+          "ko": "직각삼각형",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/triangle-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The flag is folded into a triangle.",
+        "ko": "깃발은 삼각형으로 접힙니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/triangle-context-g5.mp3",
+        "audioText": "The flag is folded into a triangle.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "biweekly",
+      "word": "biweekly",
+      "core": true,
+      "meaning": {
+        "en": "happening every two weeks or twice a week",
+        "ko": "2주에 한 번 또는 일주일에 두 번 일어나는"
+      },
+      "ipa": "/baɪˈwiːkli/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We have gym class biweekly.",
+          "ko": "우리는 체육관 클래스 biweekly.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "a biweekly newsletter",
+          "ko": "격주 또는 주 2회 소식지",
+          "source": "original"
+        },
+        {
+          "en": "a biweekly practice",
+          "ko": "격주 또는 주 2회 연습",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/biweekly-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "He does gymnastics biweekly.",
+        "ko": "그는 Gymnastics biweekly를 사용합니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/biweekly-context-g5.mp3",
+        "audioText": "He does gymnastics biweekly.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "midland",
+      "word": "midland",
+      "core": true,
+      "meaning": {
+        "en": "the central region of a country or area",
+        "ko": "나라나 지역의 중앙부"
+      },
+      "ipa": "/ˈmɪdˌlænd/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The midland has no seashore.",
+          "ko": "미드랜드에는 바다가 없습니다.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "the fertile midland",
+          "ko": "비옥한 중앙 지역",
+          "source": "original"
+        },
+        {
+          "en": "travel through the midland",
+          "ko": "중앙 지역을 여행하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midland-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The midland has no seashore.",
+        "ko": "미드랜드에는 바다가 없습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midland-context-g5.mp3",
+        "audioText": "The midland has no seashore.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "semiformal",
+      "word": "semiformal",
+      "core": true,
+      "meaning": {
+        "en": "moderately formal but not fully formal",
+        "ko": "완전한 정장은 아니지만 어느 정도 격식을 갖춘"
+      },
+      "ipa": "/ˌsemiˈfɔːrməl/",
+      "stress": "third syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "It was a semiformal event.",
+          "ko": "반구적인 행사였습니다.",
+          "source": "textbook",
+          "sourcePage": 150
+        },
+        {
+          "en": "semiformal clothes",
+          "ko": "약식 정장",
+          "source": "original"
+        },
+        {
+          "en": "a semiformal event",
+          "ko": "어느 정도 격식을 갖춘 행사",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/semiformal-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Her semiformal dress is velvet.",
+        "ko": "그녀의 세미 성형 드레스는 벨벳입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/semiformal-context-g5.mp3",
+        "audioText": "Her semiformal dress is velvet.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "bilingual",
+      "word": "bilingual",
+      "core": false,
+      "meaning": {
+        "en": "able to use two languages",
+        "ko": "두 언어를 사용할 수 있는"
+      },
+      "ipa": "/baɪˈlɪŋɡwəl/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "My French teacher is bilingual.",
+          "ko": "내 프랑스어 교사는 이중 언어입니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a bilingual teacher",
+          "ko": "이중 언어를 쓰는 교사",
+          "source": "original"
+        },
+        {
+          "en": "a bilingual sign",
+          "ko": "두 언어로 된 표지판",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bilingual-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "My French teacher is bilingual.",
+        "ko": "내 프랑스어 교사는 이중 언어입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bilingual-context-g5.mp3",
+        "audioText": "My French teacher is bilingual.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "midsummer",
+      "word": "midsummer",
+      "core": false,
+      "meaning": {
+        "en": "the middle part of summer",
+        "ko": "여름의 한가운데"
+      },
+      "ipa": "/ˌmɪdˈsʌmər/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "They planned a midsummer vacation.",
+          "ko": "그들은 여름 휴가 계획.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a midsummer vacation",
+          "ko": "한여름 휴가",
+          "source": "original"
+        },
+        {
+          "en": "the midsummer heat",
+          "ko": "한여름의 더위",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midsummer-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "They planned a midsummer vacation.",
+        "ko": "그들은 여름 휴가 계획.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midsummer-context-g5.mp3",
+        "audioText": "They planned a midsummer vacation.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "midway",
+      "word": "midway",
+      "core": false,
+      "meaning": {
+        "en": "in or toward the middle of a distance or time",
+        "ko": "거리나 시간의 중간에 또는 중간을 향해"
+      },
+      "ipa": "/ˌmɪdˈweɪ/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adverb",
+        "ko": "부사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The library is midway between the school and the courthouse.",
+          "ko": "도서관은 학교와 법정 사이에 중간입니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "stop midway",
+          "ko": "중간에 멈추다",
+          "source": "original"
+        },
+        {
+          "en": "midway through the book",
+          "ko": "책의 중간쯤에서",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midway-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The library is midway between the school and the courthouse.",
+        "ko": "도서관은 학교와 법정 사이에 중간입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midway-context-g5.mp3",
+        "audioText": "The library is midway between the school and the courthouse.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "trilogy",
+      "word": "trilogy",
+      "core": false,
+      "meaning": {
+        "en": "a group of three related books, films, or works",
+        "ko": "서로 관련된 세 권의 책이나 세 작품으로 된 3부작"
+      },
+      "ipa": "/ˈtrɪlədʒi/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The author is planning to write a trilogy about two best friends.",
+          "ko": "저자는 두 가지 최고의 친구에 대한 재판을 작성하는 계획이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a fantasy trilogy",
+          "ko": "판타지 3부작",
+          "source": "original"
+        },
+        {
+          "en": "finish the trilogy",
+          "ko": "3부작을 끝내다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/trilogy-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The author is planning to write a trilogy about two best friends.",
+        "ko": "저자는 두 가지 최고의 친구에 대한 재판을 작성하는 계획이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/trilogy-context-g5.mp3",
+        "audioText": "The author is planning to write a trilogy about two best friends.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "tripod",
+      "word": "tripod",
+      "core": false,
+      "meaning": {
+        "en": "a three-legged stand for a camera or other device",
+        "ko": "카메라 등을 받치는 세 다리 받침대"
+      },
+      "ipa": "/ˈtraɪˌpɑːd/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "How do I adjust the height of the tripod?",
+          "ko": "삼각의 높이를 어떻게 조정합니까?",
+          "source": "publisher-online"
+        },
+        {
+          "en": "set up the tripod",
+          "ko": "삼각대를 세우다",
+          "source": "original"
+        },
+        {
+          "en": "mount the camera on a tripod",
+          "ko": "카메라를 삼각대에 장착하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tripod-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "How do I adjust the height of the tripod?",
+        "ko": "삼각의 높이를 어떻게 조정합니까?",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tripod-context-g5.mp3",
+        "audioText": "How do I adjust the height of the tripod?",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "bilateral",
+      "word": "bilateral",
+      "core": false,
+      "meaning": {
+        "en": "involving two sides, groups, or countries",
+        "ko": "두 편, 두 집단 또는 두 나라가 관련된"
+      },
+      "ipa": "/baɪˈlætərəl/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The bilateral agreement was beneficial for both parties.",
+          "ko": "양측 계약은 두 당사자에게 유리했다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a bilateral agreement",
+          "ko": "양자 협정",
+          "source": "original"
+        },
+        {
+          "en": "bilateral talks",
+          "ko": "양자 회담",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bilateral-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The bilateral agreement was beneficial for both parties.",
+        "ko": "양측 계약은 두 당사자에게 유리했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bilateral-context-g5.mp3",
+        "audioText": "The bilateral agreement was beneficial for both parties.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "midfield",
+      "word": "midfield",
+      "core": false,
+      "meaning": {
+        "en": "the middle part of a sports field",
+        "ko": "운동장의 중앙 부분"
+      },
+      "ipa": "/ˈmɪdˌfiːld/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The marching band lined up perfectly at midfield.",
+          "ko": "미드 필드에 완벽하게 줄이는 놀라운 밴드.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "pass at midfield",
+          "ko": "중앙선 부근에서 패스하다",
+          "source": "original"
+        },
+        {
+          "en": "control the midfield",
+          "ko": "중원을 장악하다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midfield-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The marching band lined up perfectly at midfield.",
+        "ko": "미드 필드에 완벽하게 줄이는 놀라운 밴드.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midfield-context-g5.mp3",
+        "audioText": "The marching band lined up perfectly at midfield.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "tricornered",
+      "word": "tricornered",
+      "core": false,
+      "meaning": {
+        "en": "having three corners or involving three sides",
+        "ko": "세 모서리가 있거나 세 편이 관련된"
+      },
+      "ipa": "/traɪˈkɔːrnərd/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 5,
+            "end": 7,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The tricornered hat is no longer in style.",
+          "ko": "tricornered 모자는 작풍에서 더 이상 없습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a tricornered hat",
+          "ko": "세 모서리 모자",
+          "source": "original"
+        },
+        {
+          "en": "a tricornered contest",
+          "ko": "세 편이 겨루는 경쟁",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tricornered-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The tricornered hat is no longer in style.",
+        "ko": "tricornered 모자는 작풍에서 더 이상 없습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/tricornered-context-g5.mp3",
+        "audioText": "The tricornered hat is no longer in style.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "bicoastal",
+      "word": "bicoastal",
+      "core": false,
+      "meaning": {
+        "en": "connected with both coasts of a country",
+        "ko": "한 나라의 양쪽 해안과 관련된"
+      },
+      "ipa": "/baɪˈkoʊstəl/",
+      "stress": "second syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 6,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Since I have one house in California and one house in New Jersey, I am bicoastal.",
+          "ko": "나는 캘리포니아에서 한 집과 뉴저지의 한 집, 나는 bicoastal입니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a bicoastal business",
+          "ko": "양쪽 해안에서 운영하는 사업",
+          "source": "original"
+        },
+        {
+          "en": "a bicoastal family",
+          "ko": "양쪽 해안에 나뉘어 사는 가족",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bicoastal-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "Since I have one house in California and one house in New Jersey, I am bicoastal.",
+        "ko": "나는 캘리포니아에서 한 집과 뉴저지의 한 집, 나는 bicoastal입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/bicoastal-context-g5.mp3",
+        "audioText": "Since I have one house in California and one house in New Jersey, I am bicoastal.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "midsection",
+      "word": "midsection",
+      "core": false,
+      "meaning": {
+        "en": "the middle part of a body or object",
+        "ko": "몸이나 물체의 가운데 부분"
+      },
+      "ipa": "/ˈmɪdˌsekʃən/",
+      "stress": "first syllable",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "My midsection is sore after lifting weights.",
+          "ko": "내 중간 부분은 리프팅 무게 후 sore입니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "the body's midsection",
+          "ko": "몸의 중앙부",
+          "source": "original"
+        },
+        {
+          "en": "hold the rope at its midsection",
+          "ko": "밧줄의 가운데를 잡다",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midsection-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "My midsection is sore after lifting weights.",
+        "ko": "내 중간 부분은 리프팅 무게 후 sore입니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/midsection-context-g5.mp3",
+        "audioText": "My midsection is sore after lifting weights.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "semiweekly",
+      "word": "semiweekly",
+      "core": false,
+      "meaning": {
+        "en": "happening twice a week",
+        "ko": "일주일에 두 번 일어나는"
+      },
+      "ipa": "/ˌsemiˈwiːkli/",
+      "stress": "third syllable",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 6,
+            "end": 8,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The semiweekly karate class is very popular.",
+          "ko": "Semiweekly karate 클래스는 매우 인기가 있습니다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a semiweekly class",
+          "ko": "주 2회 수업",
+          "source": "original"
+        },
+        {
+          "en": "a semiweekly newspaper",
+          "ko": "주 2회 발행 신문",
+          "source": "original"
+        }
+      ],
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/semiweekly-g5.mp3",
+        "source": "publisher"
+      },
+      "publisherSentence": {
+        "en": "The semiweekly karate class is very popular.",
+        "ko": "Semiweekly karate 클래스는 매우 인기가 있습니다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/semiweekly-context-g5.mp3",
+        "audioText": "The semiweekly karate class is very popular.",
+        "source": "publisher-online"
+      }
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "title": {
+        "en": "Prefixes: bi-, mid-, semi-, tri-",
+        "ko": "접두사 bi-, mid-, semi-, tri-"
+      },
+      "body": {
+        "en": "Use bi-, tri-, semi-, and mid- to express number or position.",
+        "ko": "bi-, tri-, semi-, mid-를 사용하여 수나 위치를 나타내세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Hear, inspect, then spell",
+        "ko": "듣고, 살피고, 철자를 말해요"
+      },
+      "body": {
+        "en": "Say the word slowly, locate the target pattern, and spell the whole word.",
+        "ko": "단어를 천천히 말하고 목표 규칙을 찾은 뒤 전체 철자를 말하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Use meaning to confirm spelling",
+        "ko": "뜻으로 철자를 확인해요"
+      },
+      "body": {
+        "en": "Read the complete sentence before choosing a spelling.",
+        "ko": "철자를 고르기 전에 전체 문장을 읽으세요."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "activity-1",
+      "section": {
+        "en": "Activity 1",
+        "ko": "활동 1"
+      },
+      "prompt": {
+        "en": "Sort and spell these words: bimonthly, midday, semicircle.",
+        "ko": "다음 단어를 분류하고 철자를 말하세요: bimonthly, midday, semicircle."
+      },
+      "answers": [
+        "bimonthly",
+        "midday",
+        "semicircle"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 150,
+      "kind": "sort"
+    },
+    {
+      "id": "activity-2",
+      "section": {
+        "en": "Activity 2",
+        "ko": "활동 2"
+      },
+      "prompt": {
+        "en": "Which spelling word means “the middle of the day; noon” ?",
+        "ko": "‘하루의 한가운데인 정오’라는 뜻의 철자 단어는 무엇인가요?"
+      },
+      "answers": [
+        "midday"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 150,
+      "kind": "fill"
+    },
+    {
+      "id": "activity-3",
+      "section": {
+        "en": "Activity 3",
+        "ko": "활동 3"
+      },
+      "prompt": {
+        "en": "Complete the sentence: We sat in a ___.",
+        "ko": "문장을 완성하세요: 우리는 반원 모양으로 앉았다."
+      },
+      "answers": [
+        "semicircle"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 151,
+      "kind": "context"
+    },
+    {
+      "id": "activity-4",
+      "section": {
+        "en": "Activity 4",
+        "ko": "활동 4"
+      },
+      "prompt": {
+        "en": "Mark the Unit 27 spelling pattern in trisect.",
+        "ko": "trisect에서 27단원 철자 규칙 부분을 표시하세요."
+      },
+      "answers": [
+        "trisect"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 151,
+      "kind": "pattern"
+    },
+    {
+      "id": "activity-5",
+      "section": {
+        "en": "Activity 5",
+        "ko": "활동 5"
+      },
+      "prompt": {
+        "en": "Listen, say, and spell bicycle; then read its first expression.",
+        "ko": "bicycle를 듣고 말하고 철자를 말한 뒤 첫 표현을 읽으세요."
+      },
+      "answers": [
+        "bicycle"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 152,
+      "kind": "speaking"
+    },
+    {
+      "id": "activity-6",
+      "section": {
+        "en": "Activity 6",
+        "ko": "활동 6"
+      },
+      "prompt": {
+        "en": "Which spelling word means “an examination or point in the middle of a term” ?",
+        "ko": "‘학기 중간의 시험 또는 중간 시점’라는 뜻의 철자 단어는 무엇인가요?"
+      },
+      "answers": [
+        "midterm"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 152,
+      "kind": "fill"
+    },
+    {
+      "id": "activity-7",
+      "section": {
+        "en": "Activity 7",
+        "ko": "활동 7"
+      },
+      "prompt": {
+        "en": "Sort and spell these words: midterm, semifinal, midair, bilingual.",
+        "ko": "다음 단어를 분류하고 철자를 말하세요: midterm, semifinal, midair, bilingual."
+      },
+      "answers": [
+        "midterm",
+        "semifinal",
+        "midair",
+        "bilingual"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 153,
+      "kind": "sort"
+    },
+    {
+      "id": "activity-8",
+      "section": {
+        "en": "Activity 8",
+        "ko": "활동 8"
+      },
+      "prompt": {
+        "en": "Complete the sentence: An eagle dived in ___.",
+        "ko": "문장을 완성하세요: 독수리 중반에서 다이빙."
+      },
+      "answers": [
+        "midair"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 153,
+      "kind": "context"
+    },
+    {
+      "id": "activity-9",
+      "section": {
+        "en": "Activity 9",
+        "ko": "활동 9"
+      },
+      "prompt": {
+        "en": "Mark the Unit 27 spelling pattern in bilingual.",
+        "ko": "bilingual에서 27단원 철자 규칙 부분을 표시하세요."
+      },
+      "answers": [
+        "bilingual"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 154,
+      "kind": "pattern"
+    },
+    {
+      "id": "activity-10",
+      "section": {
+        "en": "Activity 10",
+        "ko": "활동 10"
+      },
+      "prompt": {
+        "en": "Listen, say, and spell midsummer; then read its first expression.",
+        "ko": "midsummer를 듣고 말하고 철자를 말한 뒤 첫 표현을 읽으세요."
+      },
+      "answers": [
+        "midsummer"
+      ],
+      "hint": {
+        "en": "Use the textbook word bank and unit pattern.",
+        "ko": "교과서 단어 목록과 단원 규칙을 사용하세요."
+      },
+      "sourcePage": 154,
+      "kind": "speaking"
+    }
+  ],
+  "presentation": {
+    "hero": {
+      "title": {
+        "en": "Prefixes: bi-, mid-, semi-, tri-",
+        "ko": "접두사 bi-, mid-, semi-, tri-"
+      },
+      "intro": {
+        "en": "Use bi-, tri-, semi-, and mid- to express number or position.",
+        "ko": "bi-, tri-, semi-, mid-를 사용하여 수나 위치를 나타내세요."
+      }
+    },
+    "weeklyPlan": [
+      {
+        "en": "Read and hear the core words",
+        "ko": "기본 단어를 읽고 들어요"
+      },
+      {
+        "en": "Mark the unit spelling pattern",
+        "ko": "단원의 철자 규칙을 표시해요"
+      },
+      {
+        "en": "Study extension or review words",
+        "ko": "확장 또는 복습 단어를 배워요"
+      },
+      {
+        "en": "Spell each word aloud",
+        "ko": "각 단어의 철자를 소리 내어 말해요"
+      },
+      {
+        "en": "Complete source-based activities",
+        "ko": "교과서 기반 활동을 완료해요"
+      }
+    ]
+  }
+}

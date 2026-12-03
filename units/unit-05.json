@@ -1,0 +1,3265 @@
+{
+  "id": "unit-05",
+  "number": 5,
+  "title": {
+    "en": "Unit 5 Word Study",
+    "ko": "5단원 단어 학습"
+  },
+  "topic": {
+    "en": "Short Vowel Sounds",
+    "ko": "짧은 모음"
+  },
+  "overview": {
+    "en": "Listen to the stressed syllable and identify short a, e, i, o, or u.",
+    "ko": "강세가 있는 음절을 듣고 짧은 a, e, i, o, u를 찾으세요."
+  },
+  "sourcePages": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "publisherResource": {
+    "url": "https://r.z-b.com/q/spcn2020/g5u5r2",
+    "status": "pending-audio-review",
+    "note": {
+      "en": "Publisher word and context audio links remain pending listening review.",
+      "ko": "출판사 단어·문장 음원 링크는 청취 검수 대기 상태입니다."
+    }
+  },
+  "words": [
+    {
+      "id": "magic",
+      "word": "magic",
+      "core": true,
+      "meaning": {
+        "en": "special power that seems impossible",
+        "ko": "마법"
+      },
+      "ipa": "/ˈmædʒɪk/",
+      "stress": "Primary stress shown by ˈ in /ˈmædʒɪk/",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "This book shows how to do magic tricks.",
+          "ko": "이 책은 마술을 하는 방법을 보여 준다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "magic tricks",
+          "ko": "마술",
+          "source": "original"
+        },
+        {
+          "en": "a magic show",
+          "ko": "마술 쇼",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/magic-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "credit",
+      "word": "credit",
+      "core": true,
+      "meaning": {
+        "en": "praise or recognition for work",
+        "ko": "공로, 신용"
+      },
+      "ipa": "/ˈkrɛdət/",
+      "stress": "Primary stress shown by ˈ in /ˈkrɛdət/",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "They all got credit for the discovery.",
+          "ko": "그들은 모두 그 발견의 공로를 인정받았다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "get credit",
+          "ko": "공로를 인정받다",
+          "source": "original"
+        },
+        {
+          "en": "give credit",
+          "ko": "공로를 인정하다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/credit-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "exist",
+      "word": "exist",
+      "core": true,
+      "meaning": {
+        "en": "to be real or present",
+        "ko": "존재하다"
+      },
+      "ipa": "/ɪɡˈzɪst/",
+      "stress": "Primary stress shown by ˈ in /ɪɡˈzɪst/",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          },
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 32,
+            "end": 33,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Turtles can exist on land or in water.",
+          "ko": "거북이는 땅이나 물에서 살 수 있다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "exist on land",
+          "ko": "육지에 존재하다",
+          "source": "original"
+        },
+        {
+          "en": "still exist",
+          "ko": "아직 존재하다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/exist-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "deposit",
+      "word": "deposit",
+      "core": true,
+      "meaning": {
+        "en": "to put money in a bank",
+        "ko": "예금하다"
+      },
+      "ipa": "/dəˈpɑzɪt/",
+      "stress": "Primary stress shown by ˈ in /dəˈpɑzɪt/",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          },
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 32,
+            "end": 33,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We can deposit the money at the bank.",
+          "ko": "우리는 은행에 돈을 예금할 수 있다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "deposit money",
+          "ko": "돈을 예금하다",
+          "source": "original"
+        },
+        {
+          "en": "a bank deposit",
+          "ko": "은행 예금",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/deposit-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "staff",
+      "word": "staff",
+      "core": true,
+      "meaning": {
+        "en": "the people who work for an organization",
+        "ko": "직원"
+      },
+      "ipa": "/stæf/",
+      "stress": "One main beat: STAFF",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 15,
+            "end": 20,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Five new nurses joined the staff.",
+          "ko": "새 간호사 5명이 직원에 합류했다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "hospital staff",
+          "ko": "병원 직원",
+          "source": "original"
+        },
+        {
+          "en": "join the staff",
+          "ko": "직원이 되다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/staff-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "direct",
+      "word": "direct",
+      "core": true,
+      "meaning": {
+        "en": "going straight without stopping",
+        "ko": "직행의, 직접적인"
+      },
+      "ipa": "/dɚˈɛkt/",
+      "stress": "Primary stress shown by ˈ in /dɚˈɛkt/",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 32,
+            "end": 33,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "There is a direct flight to Nigeria.",
+          "ko": "나이지리아로 가는 직항편이 있다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "a direct flight",
+          "ko": "직항편",
+          "source": "original"
+        },
+        {
+          "en": "a direct answer",
+          "ko": "직접적인 답",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/direct-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "splendid",
+      "word": "splendid",
+      "core": true,
+      "meaning": {
+        "en": "very impressive or beautiful",
+        "ko": "훌륭한"
+      },
+      "ipa": "/ˈsplɛndɪd/",
+      "stress": "Primary stress shown by ˈ in /ˈsplɛndɪd/",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "A splendid rainbow framed the falls.",
+          "ko": "훌륭한 무지개가 폭포를 둘러쌌다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "a splendid rainbow",
+          "ko": "훌륭한 무지개",
+          "source": "original"
+        },
+        {
+          "en": "a splendid idea",
+          "ko": "멋진 생각",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/splendid-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "business",
+      "word": "business",
+      "core": true,
+      "meaning": {
+        "en": "work involving buying or selling",
+        "ko": "사업"
+      },
+      "ipa": "/ˈbɪznəs/",
+      "stress": "Primary stress shown by ˈ in /ˈbɪznəs/",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "They are business partners.",
+          "ko": "그들은 사업 파트너다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "a family business",
+          "ko": "가족 사업",
+          "source": "original"
+        },
+        {
+          "en": "do business",
+          "ko": "사업을 하다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/business-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "sense",
+      "word": "sense",
+      "core": true,
+      "meaning": {
+        "en": "to notice or detect something",
+        "ko": "감지하다"
+      },
+      "ipa": "/sɛns/",
+      "stress": "One main beat: SENSE",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 15,
+            "end": 20,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "My dog can sense a storm coming.",
+          "ko": "내 개는 폭풍우가 다가오는 것을 감지할 수 있다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "sense a storm",
+          "ko": "폭풍을 감지하다",
+          "source": "original"
+        },
+        {
+          "en": "sense danger",
+          "ko": "위험을 감지하다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/sense-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "discuss",
+      "word": "discuss",
+      "core": true,
+      "meaning": {
+        "en": "to talk about something",
+        "ko": "논의하다"
+      },
+      "ipa": "/dɪˈskʌs/",
+      "stress": "Primary stress shown by ˈ in /dɪˈskʌs/",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          },
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 32,
+            "end": 33,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Can we discuss the problem calmly?",
+          "ko": "우리가 문제를 차분하게 논의할 수 있을까?",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "discuss a problem",
+          "ko": "문제를 논의하다",
+          "source": "original"
+        },
+        {
+          "en": "discuss calmly",
+          "ko": "차분하게 논의하다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/discuss-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "contest",
+      "word": "contest",
+      "core": true,
+      "meaning": {
+        "en": "a competition",
+        "ko": "대회"
+      },
+      "ipa": "/ˈkɑntɛst/",
+      "stress": "Primary stress shown by ˈ in /ˈkɑntɛst/",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Claire won the spelling contest.",
+          "ko": "Claire는 철자 대회에서 우승했다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "a spelling contest",
+          "ko": "철자 대회",
+          "source": "original"
+        },
+        {
+          "en": "win the contest",
+          "ko": "대회에서 이기다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/contest-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "building",
+      "word": "building",
+      "core": true,
+      "meaning": {
+        "en": "a structure with walls and a roof",
+        "ko": "건물"
+      },
+      "ipa": "/ˈbɪldɪŋ/",
+      "stress": "Primary stress shown by ˈ in /ˈbɪldɪŋ/",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Landscaping surrounded the building.",
+          "ko": "조경이 건물을 둘러쌌다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "an office building",
+          "ko": "사무용 건물",
+          "source": "original"
+        },
+        {
+          "en": "enter the building",
+          "ko": "건물에 들어가다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/building-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "swift",
+      "word": "swift",
+      "core": true,
+      "meaning": {
+        "en": "moving very fast",
+        "ko": "빠른"
+      },
+      "ipa": "/swɪft/",
+      "stress": "One main beat: SWIFT",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 15,
+            "end": 20,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The deer made a swift departure.",
+          "ko": "사슴은 빠르게 떠났다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "a swift departure",
+          "ko": "빠른 출발",
+          "source": "original"
+        },
+        {
+          "en": "swift action",
+          "ko": "신속한 행동",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/swift-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "interest",
+      "word": "interest",
+      "core": true,
+      "meaning": {
+        "en": "a feeling of wanting to know more",
+        "ko": "관심"
+      },
+      "ipa": "/ˈɪntrəst/",
+      "stress": "Primary stress shown by ˈ in /ˈɪntrəst/",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Marcus has no interest in football.",
+          "ko": "Marcus는 축구에 관심이 없다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "show interest",
+          "ko": "관심을 보이다",
+          "source": "original"
+        },
+        {
+          "en": "lose interest",
+          "ko": "관심을 잃다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/interest-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "exact",
+      "word": "exact",
+      "core": true,
+      "meaning": {
+        "en": "completely correct",
+        "ko": "정확한"
+      },
+      "ipa": "/ɪɡˈzækt/",
+      "stress": "Primary stress shown by ˈ in /ɪɡˈzækt/",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          },
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 32,
+            "end": 33,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "At that exact moment, the bell rang.",
+          "ko": "바로 그 순간에 종이 울렸다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "the exact time",
+          "ko": "정확한 시간",
+          "source": "original"
+        },
+        {
+          "en": "an exact answer",
+          "ko": "정확한 답",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/exact-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "promise",
+      "word": "promise",
+      "core": true,
+      "meaning": {
+        "en": "to say firmly that one will do something",
+        "ko": "약속하다"
+      },
+      "ipa": "/ˈprɑməs/",
+      "stress": "Primary stress shown by ˈ in /ˈprɑməs/",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do you promise not to tell anyone?",
+          "ko": "아무에게도 말하지 않겠다고 약속하나요?",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "make a promise",
+          "ko": "약속하다",
+          "source": "original"
+        },
+        {
+          "en": "keep a promise",
+          "ko": "약속을 지키다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/promise-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "habit",
+      "word": "habit",
+      "core": true,
+      "meaning": {
+        "en": "something done regularly",
+        "ko": "습관"
+      },
+      "ipa": "/ˈhæbət/",
+      "stress": "Primary stress shown by ˈ in /ˈhæbət/",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "It’s a good habit to exercise daily.",
+          "ko": "매일 운동하는 것은 좋은 습관이다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "a good habit",
+          "ko": "좋은 습관",
+          "source": "original"
+        },
+        {
+          "en": "break a habit",
+          "ko": "습관을 고치다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/habit-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "thus",
+      "word": "thus",
+      "core": true,
+      "meaning": {
+        "en": "therefore",
+        "ko": "그러므로"
+      },
+      "ipa": "/ðʌs/",
+      "stress": "One main beat: THUS",
+      "partOfSpeech": {
+        "en": "adverb",
+        "ko": "부사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 15,
+            "end": 19,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I just ate. Thus, I am not hungry.",
+          "ko": "나는 방금 먹었다. 그러므로 배고프지 않다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "and thus",
+          "ko": "그리하여",
+          "source": "original"
+        },
+        {
+          "en": "thus far",
+          "ko": "지금까지",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/thus-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "active",
+      "word": "active",
+      "core": true,
+      "meaning": {
+        "en": "busy or moving",
+        "ko": "활발한"
+      },
+      "ipa": "/ˈæktɪv/",
+      "stress": "Primary stress shown by ˈ in /ˈæktɪv/",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Granddad remained active by cycling.",
+          "ko": "할아버지는 자전거를 타며 활발하게 지내셨다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "remain active",
+          "ko": "활발하게 지내다",
+          "source": "original"
+        },
+        {
+          "en": "an active member",
+          "ko": "활발한 회원",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/active-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "solve",
+      "word": "solve",
+      "core": true,
+      "meaning": {
+        "en": "to find the answer to a problem",
+        "ko": "해결하다"
+      },
+      "ipa": "/sɑlv/",
+      "stress": "One main beat: SOLVE",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 15,
+            "end": 20,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Sherlock Holmes can solve the case.",
+          "ko": "Sherlock Holmes는 사건을 해결할 수 있다.",
+          "source": "textbook",
+          "sourcePage": 26
+        },
+        {
+          "en": "solve a case",
+          "ko": "사건을 해결하다",
+          "source": "original"
+        },
+        {
+          "en": "solve the puzzle",
+          "ko": "퍼즐을 풀다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/solve-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      }
+    },
+    {
+      "id": "brick",
+      "word": "brick",
+      "core": false,
+      "meaning": {
+        "en": "a hard block used in building",
+        "ko": "벽돌"
+      },
+      "ipa": "/brɪk/",
+      "stress": "One main beat: BRICK",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 15,
+            "end": 20,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Mark replaced the broken brick in the sidewalk.",
+          "ko": "Mark는 보도의 깨진 벽돌을 새것으로 바꾸었다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a red brick",
+          "ko": "빨간 벽돌",
+          "source": "original"
+        },
+        {
+          "en": "a brick wall",
+          "ko": "벽돌벽",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/brick-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "Mark replaced the broken brick in the sidewalk.",
+        "ko": "Mark는 보도의 깨진 벽돌을 새것으로 바꾸었다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/brick-context-g5.mp3",
+        "audioText": "Mark replaced the broken brick in the sidewalk.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "collar",
+      "word": "collar",
+      "core": false,
+      "meaning": {
+        "en": "the part of clothing around the neck",
+        "ko": "깃"
+      },
+      "ipa": "/ˈkɑlɚ/",
+      "stress": "Primary stress shown by ˈ in /ˈkɑlɚ/",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "She embroidered the collar of her shirt with her initials.",
+          "ko": "그녀는 셔츠 깃에 자신의 이니셜을 수놓았다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a shirt collar",
+          "ko": "셔츠 깃",
+          "source": "original"
+        },
+        {
+          "en": "a white collar",
+          "ko": "흰 깃",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/collar-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "She embroidered the collar of her shirt with her initials.",
+        "ko": "그녀는 셔츠 깃에 자신의 이니셜을 수놓았다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/collar-context-g5.mp3",
+        "audioText": "She embroidered the collar of her shirt with her initials.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "edge",
+      "word": "edge",
+      "core": false,
+      "meaning": {
+        "en": "the outer limit of something",
+        "ko": "가장자리"
+      },
+      "ipa": "/ɛdʒ/",
+      "stress": "One main beat: EDGE",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 15,
+            "end": 19,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We saw a skunk at the edge of the woods.",
+          "ko": "우리는 숲 가장자리에서 스컹크를 보았다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "the edge of the woods",
+          "ko": "숲 가장자리",
+          "source": "original"
+        },
+        {
+          "en": "a sharp edge",
+          "ko": "날카로운 가장자리",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/edge-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "We saw a skunk at the edge of the woods.",
+        "ko": "우리는 숲 가장자리에서 스컹크를 보았다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/edge-context-g5.mp3",
+        "audioText": "We saw a skunk at the edge of the woods.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "pass",
+      "word": "pass",
+      "core": false,
+      "meaning": {
+        "en": "to go by or hand something to someone",
+        "ko": "지나가다, 건네다"
+      },
+      "ipa": "/pæs/",
+      "stress": "One main beat: PASS",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 15,
+            "end": 19,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "We will pass Lisa's house on the way to school.",
+          "ko": "우리는 학교에 가는 길에 Lisa의 집을 지나갈 것이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "pass the house",
+          "ko": "집을 지나가다",
+          "source": "original"
+        },
+        {
+          "en": "pass the ball",
+          "ko": "공을 건네다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pass-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "We will pass Lisa's house on the way to school.",
+        "ko": "우리는 학교에 가는 길에 Lisa의 집을 지나갈 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/pass-context-g5.mp3",
+        "audioText": "We will pass Lisa's house on the way to school.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "trust",
+      "word": "trust",
+      "core": false,
+      "meaning": {
+        "en": "to believe someone is honest or reliable",
+        "ko": "믿다"
+      },
+      "ipa": "/trʌst/",
+      "stress": "One main beat: TRUST",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 15,
+            "end": 20,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I trust you to watch my dog while I'm out of town.",
+          "ko": "내가 도시를 비운 동안 네가 내 개를 잘 돌봐 줄 것이라고 믿는다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "trust a friend",
+          "ko": "친구를 믿다",
+          "source": "original"
+        },
+        {
+          "en": "earn trust",
+          "ko": "신뢰를 얻다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/trust-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "I trust you to watch my dog while I'm out of town.",
+        "ko": "내가 도시를 비운 동안 네가 내 개를 잘 돌봐 줄 것이라고 믿는다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/trust-context-g5.mp3",
+        "audioText": "I trust you to watch my dog while I'm out of town.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "consider",
+      "word": "consider",
+      "core": false,
+      "meaning": {
+        "en": "to think carefully about",
+        "ko": "고려하다"
+      },
+      "ipa": "/kənˈsɪdɚ/",
+      "stress": "Primary stress shown by ˈ in /kənˈsɪdɚ/",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          },
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 33,
+            "end": 34,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please consider recycling your trash.",
+          "ko": "쓰레기를 재활용하는 것을 생각해 보세요.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "consider a choice",
+          "ko": "선택을 고려하다",
+          "source": "original"
+        },
+        {
+          "en": "carefully consider",
+          "ko": "신중하게 고려하다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/consider-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "Please consider recycling your trash.",
+        "ko": "쓰레기를 재활용하는 것을 생각해 보세요.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/consider-context-g5.mp3",
+        "audioText": "Please consider recycling your trash.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "excellent",
+      "word": "excellent",
+      "core": false,
+      "meaning": {
+        "en": "extremely good",
+        "ko": "훌륭한"
+      },
+      "ipa": "/ˈɛksələnt/",
+      "stress": "Primary stress shown by ˈ in /ˈɛksələnt/",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 0,
+            "end": 1,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Having a picnic is an excellent way to spend a sunny day.",
+          "ko": "소풍은 화창한 날을 보내는 훌륭한 방법이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "an excellent idea",
+          "ko": "훌륭한 생각",
+          "source": "original"
+        },
+        {
+          "en": "excellent work",
+          "ko": "훌륭한 작품",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/excellent-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "Having a picnic is an excellent way to spend a sunny day.",
+        "ko": "소풍은 화창한 날을 보내는 훌륭한 방법이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/excellent-context-g5.mp3",
+        "audioText": "Having a picnic is an excellent way to spend a sunny day.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "invisible",
+      "word": "invisible",
+      "core": false,
+      "meaning": {
+        "en": "unable to be seen",
+        "ko": "보이지 않는"
+      },
+      "ipa": "/ˌɪnˈvɪzəbəl/",
+      "stress": "Primary stress shown by ˈ in /ˌɪnˈvɪzəbəl/",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "stress"
+          },
+          {
+            "start": 6,
+            "end": 7,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          },
+          {
+            "start": 33,
+            "end": 34,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "She used invisible ink to draw the treasure map.",
+          "ko": "그녀는 보이지 않는 잉크로 보물 지도를 그렸다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "invisible ink",
+          "ko": "보이지 않는 잉크",
+          "source": "original"
+        },
+        {
+          "en": "nearly invisible",
+          "ko": "거의 보이지 않는",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/invisible-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "She used invisible ink to draw the treasure map.",
+        "ko": "그녀는 보이지 않는 잉크로 보물 지도를 그렸다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/invisible-context-g5.mp3",
+        "audioText": "She used invisible ink to draw the treasure map.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "rapid",
+      "word": "rapid",
+      "core": false,
+      "meaning": {
+        "en": "very fast",
+        "ko": "빠른"
+      },
+      "ipa": "/ˈræpəd/",
+      "stress": "Primary stress shown by ˈ in /ˈræpəd/",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The machine moved at a rapid pace.",
+          "ko": "그 기계는 빠른 속도로 움직였다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "rapid growth",
+          "ko": "급속한 성장",
+          "source": "original"
+        },
+        {
+          "en": "a rapid pace",
+          "ko": "빠른 속도",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/rapid-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "The machine moved at a rapid pace.",
+        "ko": "그 기계는 빠른 속도로 움직였다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/rapid-context-g5.mp3",
+        "audioText": "The machine moved at a rapid pace.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "stubborn",
+      "word": "stubborn",
+      "core": false,
+      "meaning": {
+        "en": "unwilling to change one's mind",
+        "ko": "고집 센"
+      },
+      "ipa": "/ˈstʌbɚn/",
+      "stress": "Primary stress shown by ˈ in /ˈstʌbɚn/",
+      "partOfSpeech": {
+        "en": "adjective",
+        "ko": "형용사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "I can be stubborn when I don't want to do something.",
+          "ko": "나는 하기 싫은 일이 있을 때 고집을 부릴 수 있다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "a stubborn child",
+          "ko": "고집 센 아이",
+          "source": "original"
+        },
+        {
+          "en": "remain stubborn",
+          "ko": "고집을 부리다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/stubborn-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "I can be stubborn when I don't want to do something.",
+        "ko": "나는 하기 싫은 일이 있을 때 고집을 부릴 수 있다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/stubborn-context-g5.mp3",
+        "audioText": "I can be stubborn when I don't want to do something.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "secretary",
+      "word": "secretary",
+      "core": false,
+      "meaning": {
+        "en": "a person who handles records or office tasks",
+        "ko": "서기, 비서"
+      },
+      "ipa": "/ˈsɛkrəˌtɛri/",
+      "stress": "Primary stress shown by ˈ in /ˈsɛkrəˌtɛri/",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          },
+          {
+            "start": 7,
+            "end": 8,
+            "kind": "stress"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          },
+          {
+            "start": 36,
+            "end": 37,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "Hannah was voted secretary in the class election.",
+          "ko": "Hannah는 학급 선거에서 서기로 뽑혔다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "class secretary",
+          "ko": "학급 서기",
+          "source": "original"
+        },
+        {
+          "en": "elect a secretary",
+          "ko": "서기를 뽑다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/secretary-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "Hannah was voted secretary in the class election.",
+        "ko": "Hannah는 학급 선거에서 서기로 뽑혔다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/secretary-context-g5.mp3",
+        "audioText": "Hannah was voted secretary in the class election.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "treasurer",
+      "word": "treasurer",
+      "core": false,
+      "meaning": {
+        "en": "a person who manages money",
+        "ko": "회계 담당자"
+      },
+      "ipa": "/ˈtrɛʒɚɚ/",
+      "stress": "Primary stress shown by ˈ in /ˈtrɛʒɚɚ/",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 2,
+            "end": 3,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The treasurer handles all the money in the club.",
+          "ko": "회계 담당자는 동아리의 모든 돈을 관리한다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "club treasurer",
+          "ko": "회계 담당자",
+          "source": "original"
+        },
+        {
+          "en": "elect a treasurer",
+          "ko": "회계를 뽑다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/treasurer-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "The treasurer handles all the money in the club.",
+        "ko": "회계 담당자는 동아리의 모든 돈을 관리한다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/treasurer-context-g5.mp3",
+        "audioText": "The treasurer handles all the money in the club.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "senate",
+      "word": "senate",
+      "core": false,
+      "meaning": {
+        "en": "a group of elected lawmakers",
+        "ko": "상원"
+      },
+      "ipa": "/ˈsɛnət/",
+      "stress": "Primary stress shown by ˈ in /ˈsɛnət/",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The senate will vote on the bill next month.",
+          "ko": "상원은 다음 달에 그 법안에 대해 투표할 것이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "the state senate",
+          "ko": "주 상원",
+          "source": "original"
+        },
+        {
+          "en": "a senate vote",
+          "ko": "상원 투표",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/senate-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "The senate will vote on the bill next month.",
+        "ko": "상원은 다음 달에 그 법안에 대해 투표할 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/senate-context-g5.mp3",
+        "audioText": "The senate will vote on the bill next month.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "cashier",
+      "word": "cashier",
+      "core": false,
+      "meaning": {
+        "en": "a person who receives payments in a store",
+        "ko": "계산원"
+      },
+      "ipa": "/kæˈʃɪr/",
+      "stress": "Primary stress shown by ˈ in /kæˈʃɪr/",
+      "partOfSpeech": {
+        "en": "noun",
+        "ko": "명사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 4,
+            "end": 5,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "stress"
+          },
+          {
+            "start": 5,
+            "end": 6,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 32,
+            "end": 33,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The cashier was friendly when she rang up our groceries.",
+          "ko": "계산원은 우리의 식료품을 계산할 때 친절했다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "ask the cashier",
+          "ko": "계산원에게 묻다",
+          "source": "original"
+        },
+        {
+          "en": "a friendly cashier",
+          "ko": "친절한 계산원",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cashier-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "The cashier was friendly when she rang up our groceries.",
+        "ko": "계산원은 우리의 식료품을 계산할 때 친절했다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/cashier-context-g5.mp3",
+        "audioText": "The cashier was friendly when she rang up our groceries.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "summon",
+      "word": "summon",
+      "core": false,
+      "meaning": {
+        "en": "to call someone to come",
+        "ko": "부르다"
+      },
+      "ipa": "/ˈsʌmən/",
+      "stress": "Primary stress shown by ˈ in /ˈsʌmən/",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "The bell will summon us to class.",
+          "ko": "종소리가 우리를 교실로 부를 것이다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "summon the class",
+          "ko": "반 학생들을 부르다",
+          "source": "original"
+        },
+        {
+          "en": "summon help",
+          "ko": "도움을 요청하다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/summon-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "The bell will summon us to class.",
+        "ko": "종소리가 우리를 교실로 부를 것이다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/summon-context-g5.mp3",
+        "audioText": "The bell will summon us to class.",
+        "source": "publisher-online"
+      }
+    },
+    {
+      "id": "vanish",
+      "word": "vanish",
+      "core": false,
+      "meaning": {
+        "en": "to disappear suddenly",
+        "ko": "사라지다"
+      },
+      "ipa": "/ˈvænɪʃ/",
+      "stress": "Primary stress shown by ˈ in /ˈvænɪʃ/",
+      "partOfSpeech": {
+        "en": "verb",
+        "ko": "동사"
+      },
+      "learningFocus": {
+        "spelling": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "contrast"
+          }
+        ],
+        "ipa": [
+          {
+            "start": 1,
+            "end": 2,
+            "kind": "stress"
+          },
+          {
+            "start": 3,
+            "end": 4,
+            "kind": "contrast"
+          }
+        ],
+        "stress": [
+          {
+            "start": 24,
+            "end": 25,
+            "kind": "stress"
+          },
+          {
+            "start": 30,
+            "end": 31,
+            "kind": "stress"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "en": "In the play, I pretend to vanish behind the curtain.",
+          "ko": "연극에서 나는 커튼 뒤로 사라지는 척한다.",
+          "source": "publisher-online"
+        },
+        {
+          "en": "vanish from sight",
+          "ko": "시야에서 사라지다",
+          "source": "original"
+        },
+        {
+          "en": "seem to vanish",
+          "ko": "사라지는 듯하다",
+          "source": "original"
+        }
+      ],
+      "pronunciationSource": {
+        "source": "CMU Pronouncing Dictionary with IPA conversion",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "checkedAt": "2026-12-02",
+        "note": {
+          "en": "US phonemes and stress were converted to IPA. No audio is attached or marked verified.",
+          "ko": "미국식 음소와 강세를 IPA로 변환했습니다. 음원은 첨부하거나 검증 완료로 표시하지 않았습니다."
+        }
+      },
+      "audio": {
+        "word": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vanish-g5.mp3",
+        "source": "Publisher",
+        "sourceURL": "https://r.z-b.com/q/spcn2020/g5u5r2",
+        "status": "pending-audio-review"
+      },
+      "publisherSentence": {
+        "en": "In the play, I pretend to vanish behind the curtain.",
+        "ko": "연극에서 나는 커튼 뒤로 사라지는 척한다.",
+        "audio": "https://tutor.myzbportal.com/assets/spcn/2020/grade5/word_audio/vanish-context-g5.mp3",
+        "audioText": "In the play, I pretend to vanish behind the curtain.",
+        "source": "publisher-online"
+      }
+    }
+  ],
+  "families": [],
+  "lessons": [
+    {
+      "title": {
+        "en": "Find the stressed syllable",
+        "ko": "강세 음절 찾기"
+      },
+      "body": {
+        "en": "Short vowels are easiest to hear in the syllable spoken with the most force.",
+        "ko": "짧은 모음은 가장 세게 말하는 음절에서 가장 잘 들립니다."
+      }
+    },
+    {
+      "title": {
+        "en": "Compare five vowels",
+        "ko": "다섯 모음 비교"
+      },
+      "body": {
+        "en": "Compare magic, splendid, building, promise, and discuss.",
+        "ko": "magic, splendid, building, promise, discuss의 강세 모음을 비교하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Do not trust spelling alone",
+        "ko": "철자만 믿지 않기"
+      },
+      "body": {
+        "en": "The same vowel letter can represent different sounds. Listen and use stress.",
+        "ko": "같은 모음 글자도 다른 소리를 낼 수 있습니다. 듣고 강세를 활용하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Build from base words",
+        "ko": "기본 단어에서 만들기"
+      },
+      "body": {
+        "en": "Swift becomes swiftness, magic becomes magical, habit becomes habitual, active becomes activation, and exist becomes existence.",
+        "ko": "swift-swiftness, magic-magical, habit-habitual, active-activation, exist-existence를 비교하세요."
+      }
+    },
+    {
+      "title": {
+        "en": "Use precise meaning",
+        "ko": "정확한 뜻 활용"
+      },
+      "body": {
+        "en": "Some activities ask for both a meaning and a vowel sound. Check both before answering.",
+        "ko": "일부 활동은 뜻과 모음 소리를 모두 묻습니다. 답하기 전에 둘 다 확인하세요."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "page-27-1",
+      "section": {
+        "en": "Connect to Vocabulary",
+        "ko": "어휘와 연결하기"
+      },
+      "prompt": {
+        "en": "Write the word meaning “interest or attention.”",
+        "ko": "“관심이나 주의”를 나타내는 단어를 쓰세요."
+      },
+      "answers": [
+        "interest"
+      ],
+      "hint": {
+        "en": "It begins inter-.",
+        "ko": "inter-로 시작합니다."
+      },
+      "sourcePage": 27,
+      "kind": "fill"
+    },
+    {
+      "id": "page-27-2",
+      "section": {
+        "en": "Connect to Vocabulary",
+        "ko": "어휘와 연결하기"
+      },
+      "prompt": {
+        "en": "Write the word for a shelter or structure made by people.",
+        "ko": "사람이 만든 피난처나 구조물을 나타내는 단어를 쓰세요."
+      },
+      "answers": [
+        "building"
+      ],
+      "hint": {
+        "en": "It ends in ing.",
+        "ko": "마지막은 ing입니다."
+      },
+      "sourcePage": 27,
+      "kind": "fill"
+    },
+    {
+      "id": "page-27-3",
+      "section": {
+        "en": "Connect to Vocabulary",
+        "ko": "어휘와 연결하기"
+      },
+      "prompt": {
+        "en": "Write the word for recognition given for work or service.",
+        "ko": "일이나 봉사에 대해 받는 인정을 나타내는 단어를 쓰세요."
+      },
+      "answers": [
+        "credit"
+      ],
+      "hint": {
+        "en": "It begins cr-.",
+        "ko": "cr-로 시작합니다."
+      },
+      "sourcePage": 27,
+      "kind": "fill"
+    },
+    {
+      "id": "page-27-4",
+      "section": {
+        "en": "Connect to Vocabulary",
+        "ko": "어휘와 연결하기"
+      },
+      "prompt": {
+        "en": "Write the word meaning “very fast.”",
+        "ko": "“매우 빠른”이라는 뜻의 단어를 쓰세요."
+      },
+      "answers": [
+        "swift"
+      ],
+      "hint": {
+        "en": "It has one syllable.",
+        "ko": "한 음절 단어입니다."
+      },
+      "sourcePage": 27,
+      "kind": "fill"
+    },
+    {
+      "id": "page-27-5",
+      "section": {
+        "en": "Connect to Vocabulary",
+        "ko": "어휘와 연결하기"
+      },
+      "prompt": {
+        "en": "Write the word that is the opposite of nonsense.",
+        "ko": "“말이 안 됨”의 반대를 나타내는 단어를 쓰세요."
+      },
+      "answers": [
+        "sense"
+      ],
+      "hint": {
+        "en": "Use the phrase make sense.",
+        "ko": "“말이 된다”라는 표현을 생각하세요."
+      },
+      "sourcePage": 27,
+      "kind": "fill"
+    },
+    {
+      "id": "page-27-6",
+      "section": {
+        "en": "Connect to Vocabulary",
+        "ko": "어휘와 연결하기"
+      },
+      "prompt": {
+        "en": "Write the word meaning “to clear up a mystery.”",
+        "ko": "“미스터리를 풀다”라는 뜻의 단어를 쓰세요."
+      },
+      "answers": [
+        "solve"
+      ],
+      "hint": {
+        "en": "The final e is silent.",
+        "ko": "마지막 e는 묵음입니다."
+      },
+      "sourcePage": 27,
+      "kind": "fill"
+    },
+    {
+      "id": "page-27-7",
+      "section": {
+        "en": "Connect to Vocabulary",
+        "ko": "어휘와 연결하기"
+      },
+      "prompt": {
+        "en": "Write the word that can also mean “a walking stick.”",
+        "ko": "“지팡이”라는 뜻도 가진 단어를 쓰세요."
+      },
+      "answers": [
+        "staff"
+      ],
+      "hint": {
+        "en": "It ends in double f.",
+        "ko": "마지막은 ff입니다."
+      },
+      "sourcePage": 27,
+      "kind": "fill"
+    },
+    {
+      "id": "page-27-8",
+      "section": {
+        "en": "Connect to Vocabulary",
+        "ko": "어휘와 연결하기"
+      },
+      "prompt": {
+        "en": "Change them by removing em and adding us. What word results?",
+        "ko": "them에서 em을 빼고 us를 붙이면 어떤 단어가 되나요?"
+      },
+      "answers": [
+        "thus"
+      ],
+      "hint": {
+        "en": "Check every letter.",
+        "ko": "모든 글자를 확인하세요."
+      },
+      "sourcePage": 27,
+      "kind": "fill"
+    },
+    {
+      "id": "page-27-9",
+      "section": {
+        "en": "Connect to Vocabulary",
+        "ko": "어휘와 연결하기"
+      },
+      "prompt": {
+        "en": "Change disc by adding uss. What word results?",
+        "ko": "disc에 uss를 붙이면 어떤 단어가 되나요?"
+      },
+      "answers": [
+        "discuss"
+      ],
+      "hint": {
+        "en": "The result ends in ss.",
+        "ko": "결과는 ss로 끝납니다."
+      },
+      "sourcePage": 27,
+      "kind": "fill"
+    },
+    {
+      "id": "page-27-10",
+      "section": {
+        "en": "Connect to Vocabulary",
+        "ko": "어휘와 연결하기"
+      },
+      "prompt": {
+        "en": "Write the base word for existence.",
+        "ko": "파생어 existence의 기본 단어를 쓰세요."
+      },
+      "answers": [
+        "exist"
+      ],
+      "hint": {
+        "en": "Remove ence.",
+        "ko": "마지막 ence를 빼세요."
+      },
+      "sourcePage": 27,
+      "kind": "fill"
+    }
+  ],
+  "presentation": {
+    "hero": {
+      "title": {
+        "en": "Short Vowel Sounds",
+        "ko": "짧은 모음"
+      },
+      "intro": {
+        "en": "Listen to the stressed syllable and identify short a, e, i, o, or u.",
+        "ko": "강세가 있는 음절을 듣고 짧은 a, e, i, o, u를 찾으세요."
+      }
+    },
+    "weeklyPlan": [
+      {
+        "en": "Hear and sort the target patterns",
+        "ko": "목표 규칙을 듣고 분류하기"
+      },
+      {
+        "en": "Study each meaning and pronunciation",
+        "ko": "각 단어의 뜻과 발음 학습하기"
+      },
+      {
+        "en": "Practice two useful expressions",
+        "ko": "유용한 표현 두 개 연습하기"
+      },
+      {
+        "en": "Complete textbook-based activities",
+        "ko": "교과서 기반 활동 풀기"
+      },
+      {
+        "en": "Spell from sound and meaning",
+        "ko": "소리와 뜻을 듣고 철자 말하기"
+      }
+    ]
+  }
+}
